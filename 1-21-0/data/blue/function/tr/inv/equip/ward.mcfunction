@@ -1,3 +1,5 @@
-scoreboard players operation #.ward.health blue.misc = @s blue.health
-scoreboard players set @s[tag=blue.tr.ward] blue.tr.current_trim 14
+scoreboard players set @s blue.tr.current_trim 14
+execute if score #.tr.ownership_system blue.config matches 1 run scoreboard players set @s[tag=!blue.tr.ward] blue.tr.current_trim 0
 tag @s add blue.tr.trim.ward
+scoreboard players operation @s[scores={blue.tr.current_trim=14}] blue.tr.secondary_data = @s blue.health
+scoreboard objectives add blue.tr.damage_blocked custom:damage_blocked_by_shield

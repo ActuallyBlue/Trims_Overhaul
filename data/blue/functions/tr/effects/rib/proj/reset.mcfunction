@@ -1,2 +1,3 @@
-scoreboard players reset #.rib.was_sneaking blue.misc
-kill @e[tag=blue.tr.rib.hitbox,type=interaction]
+tag @s remove blue.tr.sneaking
+scoreboard players operation #.link blue.id = @s blue.id
+kill @e[tag=blue.tr.rib.hitbox,predicate=blue:shared/id_link,type=interaction]

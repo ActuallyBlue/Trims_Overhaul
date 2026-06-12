@@ -22,21 +22,10 @@
             }
           },
           {
-            "condition": "any_of",
-            "terms": [
-              {
-                "condition": "location_check",
-                "predicate": {
-                  "structures": "#blue:all_structures"
-                }
-              },
-              {
-                "condition": "location_check",
-                "predicate": {
-                  "biomes": "minecraft:mushroom_fields"
-                }
-              }
-            ]
+            "condition": "location_check",
+            "predicate": {
+              "structures": "#blue:all_structures"
+            }
           },
           {"condition":"value_check","value":{"type":"score","target":{"type":"fixed","name":"#.tr.objective_type"},"score":"blue.config"},"range":1},
           {"condition":"value_check","value":{"type":"score","target":{"type":"fixed","name":"#.tr.require_unlock"},"score":"blue.config"},"range":1}
@@ -62,21 +51,10 @@
             }
           },
           {
-            "condition": "any_of",
-            "terms": [
-              {
-                "condition": "location_check",
-                "predicate": {
-                  "structures": "#blue:all_structures"
-                }
-              },
-              {
-                "condition": "location_check",
-                "predicate": {
-                  "biomes": "minecraft:mushroom_fields"
-                }
-              }
-            ]
+            "condition": "location_check",
+            "predicate": {
+              "structures": "#blue:all_structures"
+            }
           },
           {"condition":"value_check","value":{"type":"score","target":{"type":"fixed","name":"#.tr.objective_type"},"score":"blue.config"},"range":1},
           {"condition":"value_check","value":{"type":"score","target":{"type":"fixed","name":"#.tr.require_unlock"},"score":"blue.config"},"range":0}

@@ -4,7 +4,7 @@
   "max_cost": {"base":0,"per_level_above_first":0},
   "weight":1,"anvil_cost":0,"max_level":1,
   "supported_items": "air",
-  "slots": ["legs"],
+  "slots": ["head"],
   "effects": {
     "minecraft:tick": [
       {

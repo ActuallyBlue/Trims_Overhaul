@@ -1,10 +1,1 @@
-{
-  "asset_name": "nautilus_shell",
-  "description": {
-    "color": "#CBBDA4",
-    "translate": "trim_material.blue.nautilus_shell",
-    "fallback": "Nautilus Material"
-  },
-  "ingredient": "minecraft:nautilus_shell",
-  "item_model_index": 0.0003
-}
+{"asset_name":"nautilus_shell","description":{"translate":"argument.time.invalid_unit","color":"red"},"ingredient":"structure_void","item_model_index":0.040609}

@@ -1,0 +1,17 @@
+{
+  "values": [
+    {"id":"boat","required":false},
+    {"id":"#boat","required":false},
+    {"id":"chest_boat","required":false},
+    {"id":"oak_chest_boat","required":false},
+    {"id":"spruce_chest_boat","required":false},
+    {"id":"birch_chest_boat","required":false},
+    {"id":"jungle_chest_boat","required":false},
+    {"id":"acacia_chest_boat","required":false},
+    {"id":"dark_oak_chest_boat","required":false},
+    {"id":"mangrove_chest_boat","required":false},
+    {"id":"cherry_chest_boat","required":false},
+    {"id":"pale_oak_chest_boat","required":false},
+    {"id":"bamboo_chest_raft","required":false}
+  ]
+}

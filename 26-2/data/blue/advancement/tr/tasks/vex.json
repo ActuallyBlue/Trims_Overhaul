@@ -1,0 +1,78 @@
+{
+  "criteria": {
+    "generic": {
+      "trigger": "player_killed_entity",
+      "conditions": {
+        "player": [
+          {"condition":"value_check","value":{"type":"score","target":{"type":"fixed","name":"#.tr.objective_type"},"score":"blue.config"},"range":2},
+          {"condition":"inverted","term":{"condition":"value_check","value":{"type":"score","target":{"type":"fixed","name":"#.tr.vex_completed"},"score":"blue.config"},"range":1}},
+          {"condition":"entity_properties","entity":"this","predicate":{"type_specific/player":{"advancements":{"blue:tr/blacklist":{"vex":false}}}}}
+        ],
+        "entity": [
+          {
+            "condition": "inverted",
+            "term": {
+              "condition": "entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "minecraft:silverfish"
+              }
+            }
+          },
+          {
+            "condition": "inverted",
+            "term": {
+              "condition": "entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "minecraft:warden"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "vex": {
+      "trigger": "player_killed_entity",
+      "conditions": {
+        "entity": {
+          "entity_type": "minecraft:vex"
+        },
+        "player": [
+          {"condition":"value_check","value":{"type":"score","target":{"type":"fixed","name":"#.tr.objective_type"},"score":"blue.config"},"range":2},
+          {"condition":"inverted","term":{"condition":"value_check","value":{"type":"score","target":{"type":"fixed","name":"#.tr.vex_completed"},"score":"blue.config"},"range":1}},
+          {"condition":"entity_properties","entity":"this","predicate":{"type_specific/player":{"advancements":{"blue:tr/blacklist":{"vex":false}}}}}
+        ]
+      }
+    },
+    "player": {
+      "trigger": "player_killed_entity",
+      "conditions": {
+        "entity": {
+          "entity_type": "player"
+        },
+        "player": [
+          {"condition":"value_check","value":{"type":"score","target":{"type":"fixed","name":"#.tr.objective_type"},"score":"blue.config"},"range":2},
+          {"condition":"inverted","term":{"condition":"value_check","value":{"type":"score","target":{"type":"fixed","name":"#.tr.vex_completed"},"score":"blue.config"},"range":1}},
+          {"condition":"entity_properties","entity":"this","predicate":{"type_specific/player":{"advancements":{"blue:tr/blacklist":{"vex":false}}}}}
+        ]
+      }
+    },
+    "tick": {
+      "trigger": "tick"
+    }
+  },
+  "requirements": [
+    [
+      "generic",
+      "player",
+      "vex"
+    ],
+    [
+      "tick"
+    ]
+  ],
+  "rewards": {
+    "function": "blue:tr/tasks/vex"
+  }
+}

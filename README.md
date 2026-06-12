@@ -1,6 +1,6 @@
 ![](https://cdn.modrinth.com/data/cached_images/edc7b63bd1a8673cc36f1a3902fee1a3b1faa228.png)
 
-> #### Lightweight datapack that gives every trim unique powers, obtainable through one-time objectives.
+> #### Lightweight datapack that gives every trim unique powers, with an optional questing system.
 
 ### Join the [Discord](https://discord.gg/TsC8AnaZeV) for any help or issues - Check out the [Wiki](https://github.com/ActuallyBlue/Trims_Overhaul/wiki) for more information whenever
 

@@ -1,3 +1,4 @@
-execute if entity @s[tag=blue.tr.silence] if data storage blue:trims armor{feet:{material:"minecraft:echo_shard"},legs:{material:"minecraft:echo_shard"},chest:{material:"minecraft:echo_shard"},head:{material:"minecraft:echo_shard"}} run function blue:tr/inv/equip/shard
-scoreboard players set @s[tag=blue.tr.silence] blue.tr.current_trim 9
+scoreboard players set @s blue.tr.current_trim 9
+execute if score #.tr.ownership_system blue.config matches 1 run scoreboard players set @s[tag=!blue.tr.silence] blue.tr.current_trim 0
 tag @s add blue.tr.trim.silence
+team add blue.tr.silence

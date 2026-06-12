@@ -1,0 +1,66 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "source_entity": {
+            "entity_type": "player"
+          }
+        },
+        "player": [
+          {
+            "condition": "entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific/player": {
+                "advancements": {
+                  "blue:tr/display/guides/ownership": true
+                }
+              }
+            }
+          },
+          {
+            "condition": "entity_scores",
+            "entity": "this",
+            "scores": {
+              "blue.health": {
+                "max": 9
+              }
+            }
+          },
+          {
+            "condition": "value_check",
+            "range": {
+              "min": 1,
+              "max": 100
+            },
+            "value": {
+              "type": "minecraft:score",
+              "target": {
+                "type": "minecraft:fixed",
+                "name": "#.tr.death_transfer_amount"
+              },
+              "score": "blue.config"
+            }
+          },
+          {
+            "condition": "value_check",
+            "range": 1,
+            "value": {
+              "type": "minecraft:score",
+              "target": {
+                "type": "minecraft:fixed",
+                "name": "#.tr.ownership_system"
+              },
+              "score": "blue.config"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "blue:tr/inv/died/tutorial"
+  }
+}

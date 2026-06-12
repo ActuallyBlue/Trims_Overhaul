@@ -1,5 +1,6 @@
-execute as @a[tag=blue.tr.vex,limit=1] at @s run tp @s @s
-damage @s 2 blue:tr/lunge by @a[tag=blue.tr.vex,limit=1]
-scoreboard players set #.vex.sneak blue.misc -100
-particle sweep_attack ~ ~1 ~ 0.1 0.5 0.1 2 6
 playsound entity.phantom.bite player @a
+particle sweep_attack ~ ~1 ~ 0.1 0.5 0.1 2 6
+execute if score #.temp blue.misc matches -51235..-51234 run return run function blue:tr/quests/vex/slash
+execute as @a[tag=blue.tr.current_tick,limit=1] at @s run tp @s @s
+scoreboard players set @a[tag=blue.tr.current_tick,limit=1] blue.tr.primary_data -110
+damage @s 2 blue:tr/lunge by @a[tag=blue.tr.current_tick,limit=1]

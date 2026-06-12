@@ -1,0 +1,16 @@
+{
+  "display": {
+      "icon": {
+         "id": "barrier"
+      },
+      "title": [{"translate":"blue.tr.adv.optional.title","fallback":"Optional Guides"}],
+      "description": {"translate":"blue.tr.adv.optional.desc","fallback":"The following guides only apply if the server isn't using default settings"},
+      "announce_to_chat": false
+  },
+  "parent": "blue:tr/display/guides/combat",
+  "criteria": {
+    "req": {
+      "trigger": "impossible"
+    }
+  }
+}

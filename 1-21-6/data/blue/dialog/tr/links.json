@@ -10,7 +10,7 @@
     {
       "type": "minecraft:plain_message",
       "contents": [
-        {"text": "/     v3.2.3     \\\n","color":"gray"},
+        {"text": "/     v4.0.0     \\\n","color":"gray"},
         {"translate":"blue.pack_credit","fallback":"By ActuallyBlue"}
     ]
     },

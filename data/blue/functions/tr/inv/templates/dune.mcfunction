@@ -7,7 +7,7 @@ execute store result score #.clear_temp blue.misc run clear @s dune_armor_trim_s
 clear @s dune_armor_trim_smithing_template
 scoreboard players operation #.dune_stored blue.misc += #.clear_temp blue.misc
 scoreboard players operation #.template_loot blue.misc = #.dune_stored blue.misc
-execute at @a[tag=blue.tr.dune,limit=1] run loot spawn ~ ~0.5 ~ loot blue:tr/dune
+execute at @p[tag=blue.tr.dune] run loot spawn ~ ~0.5 ~ loot blue:tr/dune
 scoreboard players set #.template_loot blue.misc 1
 execute if entity @a[tag=blue.tr.dune,limit=1] run scoreboard players reset #.dune_stored blue.misc
 scoreboard players reset #.clear_temp blue.misc

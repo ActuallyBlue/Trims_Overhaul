@@ -1,4 +1,4 @@
-scoreboard players set @s blue.tr.current_trim 0
-tag @s[tag=blue.tr.mats.powder] remove blue.tr.mats.powder
+function blue:tr/inv/unequip/scores
 tag @s remove blue.tr.trim.shaper
-execute if score #.tr.armor_ownership blue.config matches 1 run function blue:tr/debug/revoke/shaper
+tag @s remove blue.tr.shaper.absorption
+tag @s remove blue.tr.shaper.falling

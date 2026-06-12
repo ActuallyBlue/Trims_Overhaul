@@ -1,2 +1,3 @@
-effect give @a[tag=blue.tr.dune,limit=1] slow_falling 1 0
-schedule function blue:tr/effects/dune/raisure/clear 10t
+execute store result score #.temp blue.misc run time query gametime
+execute as @a[scores={blue.tr.current_trim=2}] if score @s blue.tr.schedule_context = #.temp blue.misc run effect give @s slow_falling 1 0
+execute as @a[scores={blue.tr.current_trim=2}] if score @s blue.tr.schedule_context = #.temp blue.misc store result score @s blue.tr.schedule_context run schedule function blue:tr/effects/dune/raisure/clear 10t append

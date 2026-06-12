@@ -1,0 +1,26 @@
+execute summon area_effect_cloud run data modify storage blue:shared Pos set from entity @s Pos
+execute store result score #x blue.misc run data get storage blue:shared Pos[0] 1000
+execute store result score #y blue.misc run data get storage blue:shared Pos[1] 1000
+execute store result score #z blue.misc run data get storage blue:shared Pos[2] 1000
+scoreboard players operation #x blue.misc += #y blue.misc
+scoreboard players operation #x blue.misc += #z blue.misc
+scoreboard players operation #z blue.misc = @s blue.tr.fourth_data
+execute unless score #x blue.misc = #z blue.misc run scoreboard players operation @s blue.tr.fourth_data = #x blue.misc
+execute unless score #x blue.misc = #z blue.misc run return 0
+execute align xyz positioned ~0.5 ~-1.25 ~0.5 if entity @e[tag=blue.tr.wild.trap,distance=..2,limit=1,type=marker] run title @s actionbar {"translate":"blue.tr.too_close","fallback":"Too close to another trap","color":"dark_green"}
+execute align xyz positioned ~0.5 ~-1.25 ~0.5 if entity @e[tag=blue.tr.wild.trap,distance=..2,limit=1,type=marker] run return 0
+scoreboard players add @s blue.tr.primary_data 2
+execute if score @s blue.tr.combat matches ..0 run scoreboard players remove @s blue.tr.primary_data 1
+tag @s add blue.tr.wild.placing
+execute align xyz run particle falling_spore_blossom ~0.5 ~0.2 ~0.5 0.25 0 0.25 0 2
+execute if score @s blue.tr.primary_data matches 20 run title @s actionbar [{"translate":"blue.gap.1","fallback":""},{"text":"       ||","color":"green"},{"text":"||||||||||||||||||","color":"dark_green"},{"translate":" (%s/%s)","color":"dark_gray","with":[{"score":{"name":"@s","objective":"blue.tr.secondary_data"}},{"score":{"name":"#.wild.trap_limit","objective":"blue.config"}}]}]
+execute if score @s blue.tr.primary_data matches 40 run title @s actionbar [{"translate":"blue.gap.1","fallback":""},{"text":"       ||||","color":"green"},{"text":"||||||||||||||||","color":"dark_green"},{"translate":" (%s/%s)","color":"dark_gray","with":[{"score":{"name":"@s","objective":"blue.tr.secondary_data"}},{"score":{"name":"#.wild.trap_limit","objective":"blue.config"}}]}]
+execute if score @s blue.tr.primary_data matches 60 run title @s actionbar [{"translate":"blue.gap.1","fallback":""},{"text":"       ||||||","color":"green"},{"text":"||||||||||||||","color":"dark_green"},{"translate":" (%s/%s)","color":"dark_gray","with":[{"score":{"name":"@s","objective":"blue.tr.secondary_data"}},{"score":{"name":"#.wild.trap_limit","objective":"blue.config"}}]}]
+execute if score @s blue.tr.primary_data matches 80 run title @s actionbar [{"translate":"blue.gap.1","fallback":""},{"text":"       ||||||||","color":"green"},{"text":"||||||||||||","color":"dark_green"},{"translate":" (%s/%s)","color":"dark_gray","with":[{"score":{"name":"@s","objective":"blue.tr.secondary_data"}},{"score":{"name":"#.wild.trap_limit","objective":"blue.config"}}]}]
+execute if score @s blue.tr.primary_data matches 100 run title @s actionbar [{"translate":"blue.gap.1","fallback":""},{"text":"       ||||||||||","color":"green"},{"text":"||||||||||","color":"dark_green"},{"translate":" (%s/%s)","color":"dark_gray","with":[{"score":{"name":"@s","objective":"blue.tr.secondary_data"}},{"score":{"name":"#.wild.trap_limit","objective":"blue.config"}}]}]
+execute if score @s blue.tr.primary_data matches 120 run title @s actionbar [{"translate":"blue.gap.1","fallback":""},{"text":"       ||||||||||||","color":"green"},{"text":"||||||||","color":"dark_green"},{"translate":" (%s/%s)","color":"dark_gray","with":[{"score":{"name":"@s","objective":"blue.tr.secondary_data"}},{"score":{"name":"#.wild.trap_limit","objective":"blue.config"}}]}]
+execute if score @s blue.tr.primary_data matches 140 run title @s actionbar [{"translate":"blue.gap.1","fallback":""},{"text":"       ||||||||||||||","color":"green"},{"text":"||||||","color":"dark_green"},{"translate":" (%s/%s)","color":"dark_gray","with":[{"score":{"name":"@s","objective":"blue.tr.secondary_data"}},{"score":{"name":"#.wild.trap_limit","objective":"blue.config"}}]}]
+execute if score @s blue.tr.primary_data matches 160 run title @s actionbar [{"translate":"blue.gap.1","fallback":""},{"text":"       ||||||||||||||||","color":"green"},{"text":"||||","color":"dark_green"},{"translate":" (%s/%s)","color":"dark_gray","with":[{"score":{"name":"@s","objective":"blue.tr.secondary_data"}},{"score":{"name":"#.wild.trap_limit","objective":"blue.config"}}]}]
+execute if score @s blue.tr.primary_data matches 180 run title @s actionbar [{"translate":"blue.gap.1","fallback":""},{"text":"       ||||||||||||||||||","color":"green"},{"text":"||","color":"dark_green"},{"translate":" (%s/%s)","color":"dark_gray","with":[{"score":{"name":"@s","objective":"blue.tr.secondary_data"}},{"score":{"name":"#.wild.trap_limit","objective":"blue.config"}}]}]
+execute if score @s blue.tr.primary_data matches 200.. align xyz positioned ~0.5 ~ ~0.5 run function blue:tr/effects/wild/trap/place
+execute if score @s blue.tr.primary_data matches 100.. align xyz run particle composter ~0.5 ~ ~0.5 0.25 0 0.25 0 1

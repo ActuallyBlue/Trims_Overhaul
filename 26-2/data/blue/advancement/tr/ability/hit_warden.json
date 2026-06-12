@@ -1,0 +1,25 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "player_hurt_entity",
+      "conditions": {
+        "player": [
+          {
+            "condition": "entity_scores",
+            "entity": "this",
+            "scores": {
+              "blue.tr.current_trim": 9
+            }
+          }
+        ],
+        "entity": {
+          "entity_type": "minecraft:warden",
+          "team": "blue.tr.silence"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "blue:tr/effects/silence/hit_warden"
+  }
+}

@@ -7,7 +7,7 @@ execute store result score #.clear_temp blue.misc run clear @s eye_armor_trim_sm
 clear @s eye_armor_trim_smithing_template
 scoreboard players operation #.eye_stored blue.misc += #.clear_temp blue.misc
 scoreboard players operation #.template_loot blue.misc = #.eye_stored blue.misc
-execute at @a[tag=blue.tr.eye,limit=1] run loot spawn ~ ~0.5 ~ loot blue:tr/eye
+execute at @p[tag=blue.tr.eye] run loot spawn ~ ~0.5 ~ loot blue:tr/eye
 scoreboard players set #.template_loot blue.misc 1
 execute if entity @a[tag=blue.tr.eye,limit=1] run scoreboard players reset #.eye_stored blue.misc
 scoreboard players reset #.clear_temp blue.misc

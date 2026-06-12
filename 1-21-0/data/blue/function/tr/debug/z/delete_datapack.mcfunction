@@ -46,6 +46,14 @@ scoreboard players reset #.tr.eye_completed blue.config
 scoreboard players reset #.tr.rib_completed blue.config
 scoreboard players reset #.tr.vex_completed blue.config
 scoreboard players reset #.Trims_Overhaul blue.misc
+scoreboard objectives remove blue.tr.primary_data
+scoreboard objectives remove blue.tr.primary_cooldown
+scoreboard objectives remove blue.tr.secondary_data
+scoreboard objectives remove blue.tr.secondary_cooldown
+scoreboard objectives remove blue.tr.third_data
+scoreboard objectives remove blue.tr.fourth_data
+scoreboard objectives remove blue.tr.ambient
+scoreboard objectives remove blue.tr.schedule_context
 scoreboard objectives remove blue.tr.swim
 scoreboard objectives remove blue.tr.blocks_swam
 scoreboard objectives remove blue.tr.walk
@@ -82,44 +90,40 @@ scoreboard objectives remove blue.tr.used_pearl
 scoreboard objectives remove blue.tr.salmon_cooldown
 team remove blue.tr.rib
 team remove blue.tr.silence
-execute as @a run function blue:tr/inv/equip/remove_owner
-tag @a remove blue.tr.ignore_first
+tag @a remove blue.tr.wayfinder
+tag @a remove blue.tr.silence
+tag @a remove blue.tr.shaper
+tag @a remove blue.tr.sentry
+tag @a remove blue.tr.raiser
+tag @a remove blue.tr.coast
+tag @a remove blue.tr.snout
+tag @a remove blue.tr.spire
+tag @a remove blue.tr.dune
+tag @a remove blue.tr.ward
+tag @a remove blue.tr.host
+tag @a remove blue.tr.flow
+tag @a remove blue.tr.tide
+tag @a remove blue.tr.bolt
+tag @a remove blue.tr.eye
+tag @a remove blue.tr.vex
+tag @a remove blue.tr.wild
+tag @a remove blue.tr.rib
 tag @e remove blue.tr.armor
 tag @e remove blue.tr.checked
 tag @e remove blue.tr.return
-tag @e remove blue.tr.snout.checked
 tag @a remove blue.tr.coast.propel
 kill @e[tag=blue.tr.wild.trap]
 kill b163102f-0-0-0-1
-kill b163102f-0-1-0-1
-kill b163102f-0-2-0-1
-kill @e[tag=blue.tr.wayfinder.warp,type=marker,limit=1]
-kill b163102f-0-4-0-1
-kill b163102f-0-5-0-1
-kill b163102f-0-6-0-1
-kill b163102f-0-7-0-1
-kill b163102f-0-8-0-1
-kill b163102f-0-9-0-1
-kill b163102f-0-a-0-1
-kill b163102f-0-b-0-1
-kill b163102f-0-c-0-1
-kill b163102f-0-d-0-1
-kill b163102f-0-e-0-1
-kill b163102f-0-f-0-1
-kill b163102f-0-10-0-1
-kill b163102f-0-11-0-1
-function blue:tr/effects/spire/check_remove
-function blue:tr/effects/silence/check_remove
 tellraw @a {"translate":"blue.tr.delete_success","fallback":"\nYou have disabled ActuallyBlue's %s datapack, and it has removed most of its data from your world.\n\n - Please confirm the datapack is disabled by confirming it doesn't appear in %s\n - If you wish to re-enable the datapack, just run: %s\n\n   (the `trims...` is a placeholder. Fill in whatever looks correct)","color":"gray","with":[{"translate":"blue.tr.trims_overhaul","fallback":"Trims Overhaul","color":"#3aa56a"},{"text":"/datapack disable \"file/trims...\"","color":"white"},{"text":"/datapack enable \"file/trims...\"","color":"white"}]}
 playsound block.bell.use master @a 0 -128 0 0 0.75 1
-datapack disable "file/CUSTOM_trims_overhaul-MOD-v3.2.3.jar"
-datapack disable "file/CUSTOM_trims_overhaul-DP_RP-v3.2.3.zip"
-datapack disable "file/CUSTOM_trims_overhaul-DP-v3.2.3"
-datapack disable "file/trims_overhaul-MOD-v3.2.3.jar"
-datapack disable "file/trims_overhaul-DP_RP-v3.2.3.zip"
-datapack disable "file/trims_overhaul-DP_RP-v3.2.3"
-datapack disable "file/trims_overhaul-MOD-v3.2.3.jar"
-datapack disable "file/trims_overhaul-DP_RP-v3.2.3.zip"
-datapack disable "file/trims_overhaul-DP_RP-v3.2.3"
-datapack disable "file/trims_overhaul-dp-rp-v3.2.3.zip"
-datapack disable "file/trims_overhaul-dp-rp-v3.2.3"
+datapack disable "file/CUSTOM_trims_overhaul-MOD-v4.0.0.jar"
+datapack disable "file/CUSTOM_trims_overhaul-DP_RP-v4.0.0.zip"
+datapack disable "file/CUSTOM_trims_overhaul-DP-v4.0.0"
+datapack disable "file/trims_overhaul-MOD-v4.0.0.jar"
+datapack disable "file/trims_overhaul-DP_RP-v4.0.0.zip"
+datapack disable "file/trims_overhaul-DP_RP-v4.0.0"
+datapack disable "file/trims_overhaul-MOD-v4.0.0.jar"
+datapack disable "file/trims_overhaul-DP_RP-v4.0.0.zip"
+datapack disable "file/trims_overhaul-DP_RP-v4.0.0"
+datapack disable "file/trims_overhaul-dp-rp-v4.0.0.zip"
+datapack disable "file/trims_overhaul-dp-rp-v4.0.0"

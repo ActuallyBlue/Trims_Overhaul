@@ -1,3 +1,4 @@
+schedule function blue:tr/effects/dune/geyser/checks 1t
 execute positioned ~-0.5 ~-4 ~-0.5 run kill @e[dy=8,tag=blue.tr.dune.geyser,type=area_effect_cloud]
 summon area_effect_cloud ~ ~ ~ {Rotation:[0,180],Duration:80,Tags:["blue.tr.dune.geyser"]}
-schedule function blue:tr/effects/dune/geyser/checks 1t
+execute as @e[tag=blue.tr.dune.geyser,type=area_effect_cloud,distance=..2] unless score @s blue.id matches 1.. run scoreboard players operation @s blue.id = #.link blue.id

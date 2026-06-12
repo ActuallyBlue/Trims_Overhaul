@@ -1,0 +1,37 @@
+{
+  "condition": "any_of",
+  "terms": [
+    {
+      "condition": "location_check",
+      "predicate": {
+        "structures": "shipwreck",
+        "structure": "shipwreck"
+      }
+    },
+    {
+      "condition": "location_check",
+      "predicate": {
+        "structures": "shipwreck_beached",
+        "structure": "shipwreck_beached"
+      }
+    },
+    {
+      "condition": "entity_properties",
+      "entity": "this",
+      "predicate": {
+        "vehicle": {
+          "type": "boat"
+        }
+      }
+    },
+    {
+      "condition": "entity_properties",
+      "entity": "this",
+      "predicate": {
+        "vehicle": {
+          "type": "chest_boat"
+        }
+      }
+    }
+  ]
+}

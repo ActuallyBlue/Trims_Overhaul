@@ -1,0 +1,24 @@
+{
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:score",
+        "target": {
+          "type": "minecraft:fixed",
+          "name": "#.silence.max_shards"
+        },
+        "score": "blue.config"
+      },
+      "entries": [
+        {
+          "type": "minecraft:empty"
+        },
+        {
+          "type": "item",
+          "name": "echo_shard",
+          "quality": 2
+        }
+      ]
+    }
+  ]
+}

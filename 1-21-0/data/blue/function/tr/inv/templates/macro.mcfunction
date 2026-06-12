@@ -7,7 +7,7 @@ $clear @s $(trim)_armor_trim_smithing_template
 execute if score #.clear_temp blue.misc matches 0 run return fail
 $scoreboard players operation #.$(trim)_stored blue.misc += #.clear_temp blue.misc
 $scoreboard players operation #.template_loot blue.misc = #.$(trim)_stored blue.misc
-$execute at @a[tag=blue.tr.$(trim),limit=1] run loot spawn ~ ~0.5 ~ loot blue:tr/$(trim)
+$execute at @p[tag=blue.tr.$(trim)] run loot spawn ~ ~0.5 ~ loot blue:tr/$(trim)
 scoreboard players set #.template_loot blue.misc 1
 $execute if entity @a[tag=blue.tr.$(trim),limit=1] run scoreboard players reset #.$(trim)_stored blue.misc
 scoreboard players reset #.clear_temp blue.misc

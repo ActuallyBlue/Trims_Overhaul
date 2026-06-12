@@ -1,0 +1,1 @@
+$damage @s $(double) blue:tr/vortex by b163102f-0-6-0-1 from @a[tag=blue.tr.current_tick,limit=1]

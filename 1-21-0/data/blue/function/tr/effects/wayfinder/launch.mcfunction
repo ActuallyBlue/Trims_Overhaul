@@ -1,3 +1,4 @@
+execute if score #.wayfinder.grapple_halt blue.config matches 1 run tp @s @s
 scoreboard players reset #.temp blue.misc
 execute if entity @s[gamemode=survival] run scoreboard players set #.temp blue.misc -1
 execute if entity @s[gamemode=adventure] run scoreboard players set #.temp blue.misc -2
@@ -9,7 +10,7 @@ tp @s ~ ~0.5 ~
 execute if score #.temp blue.misc matches -1 run gamemode survival
 execute if score #.temp blue.misc matches -2 run gamemode adventure
 playsound entity.leash_knot.place player @s ~ ~ ~ 2 0.5
-schedule function blue:tr/effects/wayfinder/sound 2t
+execute store result score @s blue.tr.schedule_context run schedule function blue:tr/effects/wayfinder/sound 2t append
 execute unless items entity @s weapon fishing_rod[enchantments~[{enchantments:unbreaking}]] run scoreboard players set #.temp blue.misc -7500
 execute if items entity @s weapon fishing_rod[enchantments~[{enchantments:unbreaking,levels:1}]] run scoreboard players set #.temp blue.misc -5625
 execute if items entity @s weapon fishing_rod[enchantments~[{enchantments:unbreaking,levels:2}]] run scoreboard players set #.temp blue.misc -3750

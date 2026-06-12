@@ -9,13 +9,13 @@
      "item": "tide_armor_trim_smithing_template",
      "id": "tide_armor_trim_smithing_template"
     },
-    "title": [{"translate":"blue.tr.trims_overhaul","fallback":"Trims Overhaul"}," v3.2.3"],
+    "title": [{"translate":"blue.tr.trims_overhaul","fallback":"Trims Overhaul"}," v4.0.0"],
     "description": {"translate":"blue.tr.adv.root.desc","fallback":"Give each trim unique powers while making them only obtainable via quests"},
     "frame": "goal",
     "announce_to_chat": false
   },
   "parent": "blue:shared/root_hidden",
   "rewards": {
-    "function": "blue:tr/first_join"
+    "function": "blue:tr/delayed/first_join"
   }
 }

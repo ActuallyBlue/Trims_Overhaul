@@ -1,2 +1,2 @@
-execute on target if score @s blue.tr.current_trim matches 6 run scoreboard players set #.rib.was_sneaking blue.misc 3
-execute on attacker if score @s blue.tr.current_trim matches 6 run scoreboard players set #.rib.was_sneaking blue.misc 2
+execute on target if entity @s[tag=blue.tr.current_tick] run scoreboard players set #.temp blue.misc 3
+execute on attacker if entity @s[tag=blue.tr.current_tick] run scoreboard players set #.temp blue.misc 2

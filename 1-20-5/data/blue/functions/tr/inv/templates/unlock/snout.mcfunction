@@ -7,7 +7,7 @@ function blue:shared/get_name
 data modify storage blue:trims logs.append.trim set value {"translate":"Snout","color":"#F2B01A"}
 data modify storage blue:trims logs.unlock append from storage blue:trims logs.append
 execute if score #.tr.require_unlock blue.config matches 0 run return fail
-execute if score #.tr.objective_type blue.config matches 3 run return fail
+execute unless score #.tr.objective_type blue.config matches 1..2 run return fail
 tellraw @s [{"translate":"blue.tr.unlock_obj","fallback":"You've unlocked the objective for","color":"gray"},{"text":": ","color":"dark_gray"},{"translate":"Snout","color":"#F2B01A"}]
 playsound block.chest.locked player @s ~ ~ ~ 2 0.75
 particle wax_on ~ ~1.2 ~ 0.4 0.6 0.4 0 12

@@ -1,10 +1,1 @@
-{
-  "asset_name": "dragon_egg",
-  "description": {
-    "color": "#45175c",
-    "translate": "trim_material.blue.dragon_egg",
-    "fallback": "Dragon Egg Material"
-  },
-  "ingredient": "minecraft:dragon_egg",
-  "item_model_index": 0.0009
-}
+{"asset_name":"dragon_egg","description":{"translate":"argument.time.invalid_unit","color":"red"},"ingredient":"structure_void","item_model_index":0.040609}

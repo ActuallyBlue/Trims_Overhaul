@@ -1,3 +1,4 @@
+execute if score #.tr.ownership_system blue.config matches 0 unless entity @s[gamemode=creative] run return run tellraw @s [{"text":"- ","color":"dark_gray"},{"translate":"blue.tr.ownership_system","fallback":"Ownership System","color":"white"},{"translate":"blue.tr.is_disabled","fallback":" is disabled on this server","color":"gray"}]
 execute if score #.tr.manual_transferring blue.config matches 0 unless entity @s[gamemode=creative] run return run tellraw @s [{"text":"- ","color":"dark_gray"},{"translate":"blue.tr.manual_transferring","fallback":"Manual Transferring","color":"white"},{"translate":"blue.tr.is_disabled","fallback":" is disabled on this server","color":"gray"}]
 advancement grant @s only blue:tr/inv_checks
 tag @s add blue.tr.transfer_user

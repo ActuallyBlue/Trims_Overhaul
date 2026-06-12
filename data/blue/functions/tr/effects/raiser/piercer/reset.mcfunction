@@ -1,2 +1,6 @@
-scoreboard players set #.raiser.piercer blue.misc -20
-scoreboard players set #.raiser.charge blue.misc 0
+scoreboard players set @s blue.tr.primary_cooldown 100
+execute if score @s blue.tr.primary_data matches 48.. run playsound block.moss.break player @a ~ ~ ~ 0.5 1
+execute if score @s blue.tr.primary_data matches 48.. run playsound block.moss.break player @a ~ ~ ~ 0.5 1
+execute if score @s blue.tr.primary_data matches 48.. run playsound block.moss.break player @a ~ ~ ~ 0.5 1
+execute if score @s blue.tr.primary_data matches 48.. run playsound block.moss.break player @a ~ ~ ~ 0.5 1
+scoreboard players reset @s blue.tr.primary_data

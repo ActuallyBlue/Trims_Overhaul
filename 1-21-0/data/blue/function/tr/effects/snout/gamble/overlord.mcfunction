@@ -9,8 +9,8 @@ particle dripping_dripstone_lava ~ ~1 ~ 5 3 5 0 128 normal @a[scores={blue.parti
 particle instant_effect ~ ~0.5 ~ 0.3 0.6 0.3 1 64 force
 particle lava ~ ~1 ~ 5 3 5 0 128 force @a[scores={blue.particles=2..}]
 particle lava ~ ~1 ~ 5 3 5 0 128 force
-scoreboard players set #.snout.overlord_duration blue.misc 400
-function blue:tr/effects/snout/gamble/overlord_loop
+scoreboard players set @s blue.tr.third_data 400
+schedule function blue:tr/effects/snout/gamble/overlord_loop 1t
 effect give @s fire_resistance 60 0
 effect give @s instant_health 20 0
 effect give @s health_boost 20 9

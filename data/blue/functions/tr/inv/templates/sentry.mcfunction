@@ -7,7 +7,7 @@ execute store result score #.clear_temp blue.misc run clear @s sentry_armor_trim
 clear @s sentry_armor_trim_smithing_template
 scoreboard players operation #.sentry_stored blue.misc += #.clear_temp blue.misc
 scoreboard players operation #.template_loot blue.misc = #.sentry_stored blue.misc
-execute at @a[tag=blue.tr.sentry,limit=1] run loot spawn ~ ~0.5 ~ loot blue:tr/sentry
+execute at @p[tag=blue.tr.sentry] run loot spawn ~ ~0.5 ~ loot blue:tr/sentry
 scoreboard players set #.template_loot blue.misc 1
 execute if entity @a[tag=blue.tr.sentry,limit=1] run scoreboard players reset #.sentry_stored blue.misc
 scoreboard players reset #.clear_temp blue.misc

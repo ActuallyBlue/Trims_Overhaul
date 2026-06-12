@@ -1,0 +1,24 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "fishing_rod_hooked",
+      "conditions": {
+        "entity": {
+          "entity_type": "fishing_bobber"
+        },
+        "player": [
+          {
+            "condition": "entity_scores",
+            "entity": "this",
+            "scores": {
+              "blue.tr.current_trim": 1
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "blue:tr/effects/coast/fisher"
+  }
+}

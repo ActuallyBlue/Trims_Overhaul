@@ -1,0 +1,1 @@
+execute unless score #.tr.no_wither_message blue.config matches 1 run tellraw @s [{"text":"- ","color":"dark_gray"},{"translate":"blue.tr.killed_wither","fallback":"Killing a Wither has unlocked trim synergies (material pairs)","color":"gray","italic":true}]

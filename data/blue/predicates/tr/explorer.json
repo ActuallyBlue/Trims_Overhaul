@@ -2,14 +2,20 @@
   "condition": "any_of",
   "terms": [
     {
-      "condition": "location_check",
+      "condition": "entity_properties",
+      "entity": "this",
       "predicate": {
-        "block": {
-          "blocks": [
-            "minecraft:dirt_path",
-            "minecraft:gravel",
-            "minecraft:coarse_dirt"
+        "stepping_on": {
+          "block": {
+            "blocks": [
+              "minecraft:dirt_path",
+              "minecraft:gravel",
+              "minecraft:coarse_dirt",
+              "minecraft:rooted_dirt",
+              "minecraft:cobblestone",
+              "minecraft:andesite"
           ]
+          }
         }
       }
     },
@@ -21,6 +27,8 @@
           "mainhand": {
             "items": [
               "minecraft:filled_map",
+              "recovery_compass",
+              "compass",
               "map"
             ]
           }
@@ -35,6 +43,8 @@
           "offhand": {
             "items": [
               "minecraft:filled_map",
+              "recovery_compass",
+              "compass",
               "map"
             ]
           }

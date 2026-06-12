@@ -7,7 +7,7 @@ execute store result score #.clear_temp blue.misc run clear @s silence_armor_tri
 clear @s silence_armor_trim_smithing_template
 scoreboard players operation #.silence_stored blue.misc += #.clear_temp blue.misc
 scoreboard players operation #.template_loot blue.misc = #.silence_stored blue.misc
-execute at @a[tag=blue.tr.silence,limit=1] run loot spawn ~ ~0.5 ~ loot blue:tr/silence
+execute at @p[tag=blue.tr.silence] run loot spawn ~ ~0.5 ~ loot blue:tr/silence
 scoreboard players set #.template_loot blue.misc 1
 execute if entity @a[tag=blue.tr.silence,limit=1] run scoreboard players reset #.silence_stored blue.misc
 scoreboard players reset #.clear_temp blue.misc

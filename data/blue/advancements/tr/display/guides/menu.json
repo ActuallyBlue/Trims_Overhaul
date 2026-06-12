@@ -5,11 +5,11 @@
          "id": "command_block"
       },
       "title": {"text":"/trigger Trims_Menu.BLUE"},
-      "description": {"translate":"blue.tr.adv.menu.desc","fallback":"Opens the main menu, where you can then view server settings, transfer trims, view all trim owners, and more."},
+      "description": {"translate":"blue.tr.adv.menu.desc","fallback":"Opens the main menu, where you can then view server settings, trim abilities, objectives, owners, and more."},
       "announce_to_chat": false,
       "show_toast": false
   },
-  "parent": "blue:tr/display/guides/protection",
+  "parent": "blue:tr/display/hidden/0",
   "criteria": {
     "req": {
       "trigger": "impossible"

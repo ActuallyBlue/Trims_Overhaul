@@ -1,3 +1,4 @@
+execute if score #.wayfinder.grapple_halt blue.config matches 1 run tp @s @s
 scoreboard players reset #.temp blue.misc
 execute if entity @s[gamemode=survival] run scoreboard players set #.temp blue.misc -1
 execute if entity @s[gamemode=adventure] run scoreboard players set #.temp blue.misc -2
@@ -9,7 +10,7 @@ tp @s ~ ~0.5 ~
 execute if score #.temp blue.misc matches -1 run gamemode survival
 execute if score #.temp blue.misc matches -2 run gamemode adventure
 playsound entity.leash_knot.place player @s ~ ~ ~ 2 0.5
-schedule function blue:tr/effects/wayfinder/sound 2t
+execute store result score @s blue.tr.schedule_context run schedule function blue:tr/effects/wayfinder/sound 2t append
 item replace entity b163102f-0-0-0-100000000 weapon from entity @s weapon
 execute store result score #.temp blue.misc run data get entity b163102f-0-0-0-100000000 HandItems[0].tag.Enchantments[{id:"minecraft:unbreaking"}].lvl
 execute if score #.temp blue.misc matches ..0 run scoreboard players set #.temp blue.misc -7500

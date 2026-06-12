@@ -1,4 +1,4 @@
-advancement revoke @s only blue:tr/kill_raider req
+advancement revoke @s only blue:tr/ability/kill_raider req
 execute unless entity @e[type=villager,distance=..100,limit=1] run return 0
 execute if entity @e[distance=..24,limit=1,type=ravager] run effect give @s resistance 5 1
 execute if entity @e[distance=..24,limit=1,type=ravager] run effect give @s resistance 2 2

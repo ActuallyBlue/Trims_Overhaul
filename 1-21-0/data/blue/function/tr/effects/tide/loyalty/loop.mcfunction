@@ -1,0 +1,1 @@
+execute as @e[tag=blue.tr.tide.owned,type=trident] at @s run function blue:tr/effects/tide/loyalty/entity

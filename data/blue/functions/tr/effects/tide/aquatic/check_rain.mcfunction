@@ -1,0 +1,1 @@
+execute as @a[tag=blue.tr.tide.in_rain] run function blue:tr/effects/tide/aquatic/speed

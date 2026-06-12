@@ -9,7 +9,7 @@
       "announce_to_chat": false,
       "show_toast": false
   },
-  "parent": "blue:tr/display/hidden/9",
+  "parent": "blue:tr/display/hidden/3-2",
   "criteria": {
     "req": {
       "trigger": "impossible"

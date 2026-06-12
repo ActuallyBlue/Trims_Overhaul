@@ -1,3 +1,3 @@
-execute if entity @s[tag=blue.tr.tide] if data storage blue:trims armor{feet:{material:"minecraft:heart_of_the_sea"},legs:{material:"minecraft:heart_of_the_sea"},chest:{material:"minecraft:heart_of_the_sea"},head:{material:"minecraft:heart_of_the_sea"}} run function blue:tr/inv/equip/heart
-scoreboard players set @s[tag=blue.tr.tide] blue.tr.current_trim 12
+scoreboard players set @s blue.tr.current_trim 12
+execute if score #.tr.ownership_system blue.config matches 1 run scoreboard players set @s[tag=!blue.tr.tide] blue.tr.current_trim 0
 tag @s add blue.tr.trim.tide

@@ -1,5 +1,16 @@
-function blue:tr/quests/wayfinder_grant
-execute if score #.tr.objective_type blue.config matches 3 run function blue:tr/debug/cheat_wayfinder
-execute if score #.tr.armor_ownership blue.config matches 1 run function blue:tr/debug/cheat_wayfinder
-execute if entity @s[advancements={blue:tr/has_template=true}] run function blue:tr/debug/cheat_wayfinder
-execute unless score #.tr.objective_type blue.config matches 3 unless score #.tr.armor_ownership blue.config matches 1 unless entity @s[advancements={blue:tr/has_template=true}] run tellraw @s {"translate":"blue.tr.cheat_wayfinder","fallback":" To give yourself max Wayfinder progression, you'll also need to run %s","color":"gray","with":[{"text":"/function blue:tr/debug/cheat_wayfinder","color":"white"}]}
+scoreboard players set @s blue.tr.blocks_walked 0
+tag @s add blue.tr.wayfinder
+advancement grant @a only blue:tr/display/wayfinder
+execute if score #.tr.objective_completion blue.config matches 1 run scoreboard players set #.tr.wayfinder_completed blue.config 1
+data modify storage blue:trims logs.append.trim set value {"translate":"Wayfinder","color":"#F1FFC8"}
+function blue:tr/completion/z/setup
+data modify storage blue:trims wayfinder.owner.text set from storage blue:shared player_name
+data modify storage blue:trims wayfinder.owner.color set value "#F1FFC8"
+execute if score #.tr.objective_announcements blue.config matches 1 run tellraw @a [{"text":"- ","color":"dark_gray"},{"selector":"@s","color":"#F1FFC8"}," ",{"translate":"blue.tr.announce_completion","fallback":"has completed the objective for","color":"gray"}," ",{"translate":"Wayfinder","color":"#F1FFC8"}]
+scoreboard players set #.temp blue.misc 15
+function blue:tr/delayed/cmd/trim_messages
+scoreboard players set #.template_loot blue.misc 4
+loot spawn ~ ~0.5 ~ loot blue:tr/wayfinder
+scoreboard players set #.template_loot blue.misc 1
+playsound block.end_portal.spawn player @a ~ ~ ~ 1.2 1.6
+particle enchant ~ ~2 ~ 0.4 0.6 0.4 10 640

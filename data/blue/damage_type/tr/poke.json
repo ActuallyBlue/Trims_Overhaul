@@ -1,6 +1,6 @@
 {
-  "scaling": "when_caused_by_living_non_player",
-  "message_id": "sting",
   "effects": "poking",
-  "exhaustion": 4
+  "exhaustion": 4,
+  "message_id": "sting",
+  "scaling": "never"
 }

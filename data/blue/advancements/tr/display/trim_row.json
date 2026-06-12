@@ -5,7 +5,7 @@
          "id": "smithing_table"
       },
       "title": {"translate":"blue.tr.adv.trim_sets.title","fallback":"Trimmed Sets"},
-      "description": {"translate":"blue.tr.adv.trim_sets.desc","fallback":"Wearing the full set of a trim will grant multiple unique passives and abilities (if owned)"},
+      "description": {"translate":"blue.tr.adv.trim_sets.desc","fallback":"Wearing the entire set of a trim will grant its unique set of abilities and passives"},
       "announce_to_chat": false,
       "show_toast": false
   },

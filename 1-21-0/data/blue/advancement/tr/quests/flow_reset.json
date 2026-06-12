@@ -46,18 +46,6 @@
                 }
               }
             }
-          },
-          {
-            "condition": "inverted",
-            "term": {
-              "condition": "location_check",
-              "offsetY": -2,
-              "predicate": {
-                "block": {
-                  "blocks": "#blue:shared/passable"
-                }
-              }
-            }
           }
         ]
       }

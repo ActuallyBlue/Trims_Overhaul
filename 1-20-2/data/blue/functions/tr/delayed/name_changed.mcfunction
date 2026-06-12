@@ -14,3 +14,4 @@ $scoreboard players operation @s blue.tr.items_fished = $(name) blue.tr.items_fi
 $scoreboard players operation @s blue.tr.items_enchanted = $(name) blue.tr.items_enchanted
 $scoreboard players operation @s blue.tr.raids_won = $(name) blue.tr.raids_won
 $scoreboard players operation @s blue.tr.lava_seconds = $(name) blue.tr.lava_seconds
+$scoreboard players operation @s blue.tr.structures = $(name) blue.tr.structures

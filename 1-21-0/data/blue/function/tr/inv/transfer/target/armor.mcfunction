@@ -3,8 +3,6 @@ execute unless score #.temp0 blue.misc matches 4 run return fail
 execute unless score #.temp blue.misc matches 0 run return fail
 $tag @a[tag=blue.tr.transfer_user,limit=1] remove blue.tr.$(trim)
 $tag @s add blue.tr.$(trim)
-$advancement grant @s only blue:tr/trust $(trim)
-tag @s add blue.tr.ignore_first
 function blue:tr/inv/transfer/target/change
 function blue:shared/get_name
 $data modify storage blue:trims $(trim).owner.text set from storage blue:shared player_name

@@ -1,0 +1,49 @@
+{
+  "criteria": {
+    "place": {
+      "trigger": "placed_block",
+      "conditions": {
+        "player": {
+          "type_specific/player": {
+            "advancements": {
+              "blue:tr/display/guides/objectives": true
+            }
+          }
+        },
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "minecraft:smithing_table"
+          }
+        ]
+      }
+    },
+    "use": {
+      "trigger": "default_block_use",
+      "conditions": {
+        "player": {
+          "type_specific/player": {
+            "advancements": {
+              "blue:tr/display/guides/objectives": true
+            }
+          }
+        },
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "minecraft:smithing_table"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "place",
+      "use"
+    ]
+  ],
+  "rewards": {
+    "function": "blue:tr/inv/untrim/tutorial"
+  }
+}

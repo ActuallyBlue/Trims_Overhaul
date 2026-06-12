@@ -18,6 +18,14 @@
         }
       }
     },
+    "blocked_hit": {
+      "trigger": "entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "blocked": true
+        }
+      }
+    },
     "heavy_hit": {
       "trigger": "entity_hurt_player",
       "conditions": {
@@ -91,9 +99,6 @@
     "tutorial_transfer": {
       "trigger": "impossible"
     },
-    "tutorial_resource_pack": {
-      "trigger": "impossible"
-    },
     "tutorial_piercer": {
       "trigger": "impossible"
     },
@@ -113,6 +118,9 @@
       "trigger": "impossible"
     },
     "tutorial_defender": {
+      "trigger": "impossible"
+    },
+    "can_inflict": {
       "trigger": "impossible"
     }
   }

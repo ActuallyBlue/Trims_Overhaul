@@ -1,1 +1,2 @@
-stopsound @a[tag=blue.tr.wayfinder,limit=1] player entity.fishing_bobber.retrieve
+execute store result score #.temp blue.misc run time query gametime
+execute as @a[scores={blue.tr.current_trim=15}] if score @s blue.tr.schedule_context = #.temp blue.misc run stopsound @s player entity.fishing_bobber.retrieve

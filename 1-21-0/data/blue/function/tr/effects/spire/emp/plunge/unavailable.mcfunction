@@ -1,1 +1,0 @@
-scoreboard players reset #.spire.can_plunge blue.misc

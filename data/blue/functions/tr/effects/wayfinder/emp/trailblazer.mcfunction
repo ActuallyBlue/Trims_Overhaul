@@ -1,2 +1,0 @@
-execute as @e[tag=blue.tr.wayfinder.trail,type=marker] at @s run function blue:tr/effects/wayfinder/emp/trail
-execute if entity @e[tag=blue.tr.wayfinder.trail,limit=1,type=marker] run schedule function blue:tr/effects/wayfinder/emp/trailblazer 1t

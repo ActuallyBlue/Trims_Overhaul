@@ -1,3 +1,3 @@
-execute if entity @s[tag=blue.tr.wayfinder,scores={blue.tr.structures=22..}] if data storage blue:trims armor{feet:{material:"minecraft:nether_star"},legs:{material:"minecraft:nether_star"},chest:{material:"minecraft:nether_star"},head:{material:"minecraft:nether_star"}} run function blue:tr/inv/equip/star
-scoreboard players set @s[tag=blue.tr.wayfinder] blue.tr.current_trim 15
+scoreboard players set @s blue.tr.current_trim 15
+execute if score #.tr.ownership_system blue.config matches 1 run scoreboard players set @s[tag=!blue.tr.wayfinder] blue.tr.current_trim 0
 tag @s add blue.tr.trim.wayfinder

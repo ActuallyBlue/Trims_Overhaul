@@ -2,19 +2,19 @@ playsound ui.button.click player @s 0 -128 0 0 2 0.75
 tellraw @s {"text":"-- -- -- -- -- -- -- -- -- -- -- --","color":"gray"}
 scoreboard players set #.temp blue.misc -123
 function blue:tr/settings/objective_type
-function blue:tr/settings/armor_ownership
-function blue:tr/settings/objective_announcements
+execute unless score #.tr.objective_type blue.config matches 0 run function blue:tr/settings/objective_completion
+execute unless score #.tr.objective_type blue.config matches 0 run function blue:tr/settings/objective_announcements
+execute if score #.tr.objective_type blue.config matches 2 run function blue:tr/settings/random_task_defender
+execute if score #.tr.objective_type blue.config matches 1..2 run function blue:tr/settings/require_unlock
+function blue:tr/settings/ownership_system
+execute if score #.tr.ownership_system blue.config matches 1 run function blue:tr/settings/limit_owned_trims
+execute if score #.tr.ownership_system blue.config matches 1 run function blue:tr/settings/owner_finder
+execute if score #.tr.ownership_system blue.config matches 1 run function blue:tr/settings/death_transfer_amount
+execute if score #.tr.ownership_system blue.config matches 1 run function blue:tr/settings/manual_transferring
+execute if score #.tr.ownership_system blue.config matches 1 run function blue:tr/settings/death_untrim
 function blue:tr/settings/template_clearing
-function blue:tr/settings/require_unlock
-function blue:tr/settings/ability_shortcuts
-function blue:tr/settings/egg_bonus
-function blue:tr/settings/limit_owned_trims
-function blue:tr/settings/random_task_defender
-function blue:tr/settings/death_transfer_amount
-function blue:tr/settings/death_untrim
-function blue:tr/settings/manual_transferring
 function blue:tr/settings/manual_untrimming
-function blue:tr/settings/owner_finder
+function blue:tr/settings/ability_shortcuts
 scoreboard players reset #.temp blue.misc
 tellraw @s {"translate":"blue.tr.trim_settings","fallback":"\n [Trim Settings]","bold":true,"color":"gray","clickEvent":{"action":"run_command","value":"/trigger Trims_Menu.BLUE set 7"},"hoverEvent":{"action":"show_text","contents":[{"translate":"blue.tr.menu.trim_settings_hover","fallback":"Trim Ability Customization","color":"gray"},{"translate":"blue.tr.menu.is_interactable","fallback":"\nText in this menu is interactable","color":"dark_gray","italic":true}]}}
 tellraw @s ""

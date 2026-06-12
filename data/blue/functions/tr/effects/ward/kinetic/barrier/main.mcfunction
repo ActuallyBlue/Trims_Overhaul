@@ -1,0 +1,5 @@
+scoreboard players operation #.link blue.id = @s blue.id
+scoreboard players operation #.temp blue.misc = @s blue.tr.damage_blocked
+execute if block ^0.5 ^0.5 ^ #blue:shared/passable if block ^-0.5 ^0.5 ^ #blue:shared/passable if block ^0.5 ^-0.5 ^ #blue:shared/passable if block ^-0.5 ^-0.5 ^ #blue:shared/passable positioned ^ ^ ^-0.3 if block ^0.5 ^0.5 ^ #blue:shared/passable if block ^-0.5 ^0.5 ^ #blue:shared/passable if block ^0.5 ^-0.5 ^ #blue:shared/passable if block ^-0.5 ^-0.5 ^ #blue:shared/passable positioned ^ ^ ^-0.3 if block ^0.5 ^0.5 ^ #blue:shared/passable if block ^-0.5 ^0.5 ^ #blue:shared/passable if block ^0.5 ^-0.5 ^ #blue:shared/passable if block ^-0.5 ^-0.5 ^ #blue:shared/passable positioned ^ ^ ^0.6 run function blue:tr/effects/ward/kinetic/barrier/entity
+execute unless entity @s[tag=blue.tr.ward.ticking] run function blue:tr/effects/ward/kinetic/barrier/collide
+tag @s remove blue.tr.ward.ticking

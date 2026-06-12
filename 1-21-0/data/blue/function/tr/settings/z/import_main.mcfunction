@@ -26,16 +26,14 @@ execute store result storage blue:trims temp.export.strict_scorch int 1 run scor
 execute store result storage blue:trims temp.export.strict_spawn int 1 run scoreboard players get #.rib.strict_spawn blue.config
 execute store result storage blue:trims temp.export.origin_tp int 1 run scoreboard players get #.spire.origin_tp blue.config
 execute store result storage blue:trims temp.export.aperture int 1 run scoreboard players get #.spire.aperture blue.config
-execute store result storage blue:trims temp.export.no_gravity int 1 run scoreboard players get #.spire.no_gravity blue.config
 execute store result storage blue:trims temp.export.bonus_emeralds int 1 run scoreboard players get #.sentry.bonus_emeralds blue.config
-execute store result storage blue:trims temp.export.bonus_shards int 1 run scoreboard players get #.silence.bonus_shards blue.config
+execute store result storage blue:trims temp.export.max_shards int 1 run scoreboard players get #.silence.max_shards blue.config
 execute store result storage blue:trims temp.export.vortex_griefing int 1 run scoreboard players get #.silence.vortex_griefing blue.config
 execute store result storage blue:trims temp.export.quick_lunge int 1 run scoreboard players get #.vex.quick_lunge blue.config
 execute store result storage blue:trims temp.export.tnt_bounce int 1 run scoreboard players get #.shaper.tnt_bounce blue.config
 execute store result storage blue:trims temp.export.warp_type int 1 run scoreboard players get #.wayfinder.warp_type blue.config
 execute store result storage blue:trims temp.export.guidance_range int 1 run scoreboard players get #.spire.guidance_range blue.config
 execute store result storage blue:trims temp.export.limit_plunge int 1 run scoreboard players get #.spire.limit_plunge blue.config
-execute store result storage blue:trims temp.export.armor_ownership int 1 run scoreboard players get #.tr.armor_ownership blue.config
 execute store result storage blue:trims temp.export.egg_bonus int 1 run scoreboard players get #.tr.egg_bonus blue.config
 execute store result storage blue:trims temp.export.gust_strength int 1 run scoreboard players get #.flow.gust_strength blue.config
 execute store result storage blue:trims temp.export.placement_range int 1 run scoreboard players get #.bolt.placement_range blue.config
@@ -45,6 +43,9 @@ execute store result storage blue:trims temp.export.multiplier int 1 run scorebo
 execute store result storage blue:trims temp.export.death_untrim int 1 run scoreboard players get #.tr.death_untrim blue.config
 execute store result storage blue:trims temp.export.trim_locator_bar int 1 run scoreboard players get #.tr.trim_locator_bar blue.config
 execute store result storage blue:trims temp.export.ability_shortcuts int 1 run scoreboard players get #.tr.ability_shortcuts blue.config
+execute store result storage blue:trims temp.export.ownership_system int 1 run scoreboard players get #.tr.ownership_system blue.config
+execute store result storage blue:trims temp.export.objective_completion int 1 run scoreboard players get #.tr.objective_completion blue.config
+execute store result storage blue:trims temp.export.vortex_scale int 1 run scoreboard players get #.silence.vortex_scale blue.config
 data modify storage blue:trims display set value [[{"text":""}]]
 $execute unless score #.tr.objective_type blue.config matches $(ot) run data modify storage blue:trims display append value [{"translate":"blue.tr.objective_type","fallback":"Objective Type"},{"text":", ","color":"gray"}]
 $execute unless score #.tr.objective_announcements blue.config matches $(oa) run data modify storage blue:trims display append value [{"translate":"blue.tr.objective_announcements","fallback":"Objective Announcements"},{"text":", ","color":"gray"}]
@@ -66,22 +67,23 @@ $execute unless score #.snout.gamble_multiplier blue.config matches $(sgm) run d
 $execute unless score #.snout.gamble_limit blue.config matches $(sgl) run data modify storage blue:trims display append value [{"translate":"blue.tr.sm.gamble","fallback":"Gamble Multiplier"},{"text":", ","color":"gray"}]
 $execute unless score #.wayfinder.tracker_range blue.config matches $(str) run data modify storage blue:trims display append value [{"translate":"blue.tr.sm.tracker","fallback":"Tracker Range"},{"text":", ","color":"gray"}]
 $execute unless score #.wayfinder.void_return blue.config matches $(svr) run data modify storage blue:trims display append value [{"translate":"blue.tr.sm.return","fallback":"Void Return"},{"text":", ","color":"gray"}]
+$execute unless score #.tr.ownership_system blue.config matches $(os) run data modify storage blue:trims display append value [{"translate":"blue.tr.ownership_system","fallback":"Ownership System"},{"text":", ","color":"gray"}]
+$execute unless score #.tr.objective_completion blue.config matches $(oc) run data modify storage blue:trims display append value [{"translate":"blue.tr.objective_completion","fallback":"Objective Completion"},{"text":", ","color":"gray"}]
+$execute unless score #.silence.vortex_scale blue.config matches $(svs) run data modify storage blue:trims display append value [{"translate":"blue.tr.sm.vortex_dmg","fallback":"Vortex Damage"},{"text":", ","color":"gray"}]
 $execute unless score #.rib.strict_projectile blue.config matches $(ssp) run data modify storage blue:trims display append value [{"translate":"blue.tr.sm.projectile","fallback":"Strict Projectile"},{"text":", ","color":"gray"}]
 $execute unless score #.rib.strict_scorch blue.config matches $(ssc) run data modify storage blue:trims display append value [{"translate":"blue.tr.sm.spawn","fallback":"Strict Spawn"},{"text":", ","color":"gray"}]
 $execute unless score #.rib.strict_ashen blue.config matches $(ssa) run data modify storage blue:trims display append value [{"translate":"blue.tr.sm.scorch","fallback":"Strict Scorch"},{"text":", ","color":"gray"}]
 $execute unless score #.rib.strict_spawn blue.config matches $(sss) run data modify storage blue:trims display append value [{"translate":"blue.tr.sm.ashen","fallback":"Strict Ashen"},{"text":", ","color":"gray"}]
 $execute unless score #.spire.origin_tp blue.config matches $(sot) run data modify storage blue:trims display append value [{"translate":"blue.tr.sm.origin","fallback":"Origin-TP"},{"text":", ","color":"gray"}]
 $execute unless score #.spire.aperture blue.config matches $(sap) run data modify storage blue:trims display append value [{"translate":"blue.tr.sm.aperture","fallback":"Aperture"},{"text":", ","color":"gray"}]
-$execute unless score #.spire.no_gravity blue.config matches $(sng) run data modify storage blue:trims display append value [{"translate":"blue.tr.sm.gravity","fallback":"No Gravity"},{"text":", ","color":"gray"}]
 $execute unless score #.spire.limit_plunge blue.config matches $(slp) run data modify storage blue:trims display append value [{"translate":"blue.tr.sm.limit_plunge","fallback":"Limit Plunge"},{"text":", ","color":"gray"}]
 $execute unless score #.sentry.bonus_emeralds blue.config matches $(sbe) run data modify storage blue:trims display append value [{"translate":"blue.tr.sm.emeralds","fallback":"Bonus Emeralds"},{"text":", ","color":"gray"}]
-$execute unless score #.silence.bonus_shards blue.config matches $(sbs) run data modify storage blue:trims display append value [{"translate":"blue.tr.sm.shards","fallback":"Bonus Shards"},{"text":", ","color":"gray"}]
+$execute unless score #.silence.max_shards blue.config matches $(sbs) run data modify storage blue:trims display append value [{"translate":"blue.tr.sm.shards","fallback":"Bonus Shards"},{"text":", ","color":"gray"}]
 $execute unless score #.silence.vortex_griefing blue.config matches $(svg) run data modify storage blue:trims display append value [{"translate":"blue.tr.sm.vortex","fallback":"Vortex Griefing"},{"text":", ","color":"gray"}]
 $execute unless score #.vex.quick_lunge blue.config matches $(sql) run data modify storage blue:trims display append value [{"translate":"blue.tr.sm.quick_lunge","fallback":"Quick Lunge"},{"text":", ","color":"gray"}]
 $execute unless score #.shaper.tnt_bounce blue.config matches $(stb) run data modify storage blue:trims display append value [{"translate":"blue.tr.sm.tnt_bounce","fallback":"TNT Bounce"},{"text":", ","color":"gray"}]
 $execute unless score #.wayfinder.warp_type blue.config matches $(swt) run data modify storage blue:trims display append value [{"translate":"blue.tr.sm.warp_type","fallback":"Warp Type"},{"text":", ","color":"gray"}]
 $execute unless score #.spire.guidance_range blue.config matches $(sgr) run data modify storage blue:trims display append value [{"translate":"blue.tr.sm.guidance_range","fallback":"Guidance Range"},{"text":", ","color":"gray"}]
-$execute unless score #.tr.armor_ownership blue.config matches $(ao) run data modify storage blue:trims display append value [{"translate":"blue.tr.armor_ownership","fallback":"Armor-controlled Ownership"},{"text":", ","color":"gray"}]
 $execute unless score #.tr.egg_bonus blue.config matches $(eb) run data modify storage blue:trims display append value [{"translate":"blue.tr.egg_bonus","fallback":"Dragon Egg Bonus"},{"text":", ","color":"gray"}]
 $execute unless score #.flow.gust_strength blue.config matches $(sgs) run data modify storage blue:trims display append value [{"translate":"blue.tr.sm.gust","fallback":"Gust Strength"},{"text":", ","color":"gray"}]
 $execute unless score #.bolt.placement_range blue.config matches $(spr) run data modify storage blue:trims display append value [{"translate":"blue.tr.sm.placement","fallback":"Placement Range"},{"text":", ","color":"gray"}]
@@ -111,15 +113,17 @@ $scoreboard players set #.snout.gamble_multiplier blue.config $(sgm)
 $scoreboard players set #.snout.gamble_limit blue.config $(sgl)
 $scoreboard players set #.wayfinder.tracker_range blue.config $(str)
 $scoreboard players set #.wayfinder.void_return blue.config $(svr)
+$scoreboard players set #.tr.ownership_system blue.config $(os)
+$scoreboard players set #.tr.objective_completion blue.config $(oc)
+$scoreboard players set #.silence.vortex_scale blue.config $(svs)
 $scoreboard players set #.rib.strict_ashen blue.config $(ssa)
 $scoreboard players set #.rib.strict_projectile blue.config $(ssp)
 $scoreboard players set #.rib.strict_scorch blue.config $(ssc)
 $scoreboard players set #.rib.strict_spawn blue.config $(sss)
 $scoreboard players set #.spire.origin_tp blue.config $(sot)
 $scoreboard players set #.spire.aperture blue.config $(sap)
-$scoreboard players set #.spire.no_gravity blue.config $(sng)
 $scoreboard players set #.sentry.bonus_emeralds blue.config $(sbe)
-$scoreboard players set #.silence.bonus_shards blue.config $(sbs)
+$scoreboard players set #.silence.max_shards blue.config $(sbs)
 $scoreboard players set #.silence.vortex_griefing blue.config $(svg)
 $scoreboard players set #.vex.quick_lunge blue.config $(sql)
 $scoreboard players set #.tr.objective_type blue.config $(ot)
@@ -137,7 +141,6 @@ $scoreboard players set #.shaper.tnt_bounce blue.config $(stb)
 $scoreboard players set #.wayfinder.warp_type blue.config $(swt)
 $scoreboard players set #.spire.guidance_range blue.config $(sgr)
 $scoreboard players set #.spire.limit_plunge blue.config $(slp)
-$scoreboard players set #.tr.armor_ownership blue.config $(ao)
 $scoreboard players set #.tr.egg_bonus blue.config $(eb)
 $scoreboard players set #.flow.gust_strength blue.config $(sgs)
 $scoreboard players set #.bolt.placement_range blue.config $(spr)

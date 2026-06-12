@@ -233,7 +233,7 @@ btn.addEventListener('click',async()=>{
       }
     }
 
-    const assetPaths=assetsNeeded?repoTree.filter(t=>t.type==='blob'&&(t.path.startsWith('assets/')&&!t.path.startsWith('assets/minecraft/lang/'))||(sel>='1-21-2'&&t.path.startsWith('humanoid-atlas/'))).map(t=>t.path):[];
+    const assetPaths=assetsNeeded?repoTree.filter(t=>t.type==='blob'&&(t.path.startsWith('assets/')&&!t.path.startsWith('assets/minecraft/lang/'))).map(t=>t.path):[];
     const langPath=`assets/minecraft/lang/${lang}.json`;
     const dataPaths=dataNeeded?repoTree.filter(t=>{if(t.type!=='blob')return false;for(const f of foldersToInclude){if(f==='data'&&t.path.startsWith('data/'))return true;if(t.path.startsWith(f+'/'))return true}return false}).map(t=>t.path):[];
     const modPaths=wantMod?repoTree.filter(t=>t.type==='blob'&&(t.path.startsWith('META-INF/')||['fabric.mod.json','quilt.mod.json','pack.mcmeta'].includes(t.path))).map(t=>t.path):[];
@@ -253,9 +253,9 @@ btn.addEventListener('click',async()=>{
       }
       if(lang==='en_us') try{
         const buf=await fetchBuf(raw(langPath));
-        entries[langPath]=new TextEncoder().encode(JSON.stringify(Object.fromEntries(Object.entries(JSON.parse(new TextDecoder().decode(buf))).slice(0,22))));
+        entries[langPath]=new TextEncoder().encode(JSON.stringify(Object.fromEntries(Object.entries(JSON.parse(new TextDecoder().decode(buf))).slice(0,24))));
       }catch{}
-      else{let merged={};try{const buf=await fetchBuf(raw(langPath));merged=JSON.parse(new TextDecoder().decode(buf))}catch{}for(const[k,v]of Object.entries({"blue.tr.invisible":"","blue.gap.1":"\uE99A","blue.gap.2":"\uE99B","blue.gap.3":"\uE99C","blue.gap.5":"\uE99D"}))merged[k]=v;entries[langPath]=new TextEncoder().encode(JSON.stringify(merged));doneWeight+=0.5;updateProg()}
+      else{let merged={};try{const buf=await fetchBuf(raw(langPath));merged=JSON.parse(new TextDecoder().decode(buf))}catch{}for(const[k,v]of Object.entries({"blue.gap.1":"\uE99A","blue.gap.2":"\uE99B","blue.gap.3":"\uE99C","blue.gap.5":"\uE99D"}))merged[k]=v;entries[langPath]=new TextEncoder().encode(JSON.stringify(merged));doneWeight+=0.5;updateProg()}
     }
 
     if(dataNeeded) await addMany(entries,dataPaths,3,(w)=>{doneWeight+=w;updateProg()});

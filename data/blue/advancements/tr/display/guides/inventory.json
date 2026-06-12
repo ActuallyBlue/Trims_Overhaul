@@ -4,11 +4,11 @@
          "item": "knowledge_book",
          "id": "knowledge_book"
       },
-      "title": [{"translate":"blue.tr.adv.keep_inv.title","fallback":"Keep Inventory"}," "],
+      "title": [{"translate":"blue.tr.adv.keep_inv.title","fallback":"Keep Inventory"}," ☠"],
       "description": {"translate":"blue.tr.adv.keep_inv.desc","fallback":"Dropped trims will teleport back into your inventory whenever you respawn. If you were killed by a player, then they'll instead receive one trim from your inventory, alongside ownership over them."},
       "announce_to_chat": false
   },
-  "parent": "blue:tr/display/guides/combat",
+  "parent": "blue:tr/display/guides/ownership",
   "criteria": {
     "req": {
       "trigger": "impossible"

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "3.2.3",
+  "version": "4.0.0",
   "id": "trims_overhaul",
   "name": "Trims Overhaul",
-  "description": "Give every trim unique powers, obtainable through quests",
+  "description": "Give every trim unique powers, with optional quests",
   "authors": ["ActuallyBlue"],
   "license": "MIT",
   "depends": {

@@ -3,6 +3,9 @@
     "req": {
       "trigger": "player_killed_entity",
       "conditions": {
+        "entity": {
+          "type": "creeper"
+        },
         "killing_blow": {
           "tags": [
             {
@@ -20,7 +23,7 @@
                 "type": "player",
                 "advancements": {
                   "blue:tr/quests/shaper_multi": {
-                    "6": false
+                    "5": false
                   },
                   "blue:tr/blacklist": {
                     "shaper": false

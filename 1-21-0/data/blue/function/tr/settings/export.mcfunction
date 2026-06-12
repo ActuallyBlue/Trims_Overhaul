@@ -25,16 +25,14 @@ execute store result storage blue:trims temp.export.strict_scorch int 1 run scor
 execute store result storage blue:trims temp.export.strict_spawn int 1 run scoreboard players get #.rib.strict_spawn blue.config
 execute store result storage blue:trims temp.export.origin_tp int 1 run scoreboard players get #.spire.origin_tp blue.config
 execute store result storage blue:trims temp.export.aperture int 1 run scoreboard players get #.spire.aperture blue.config
-execute store result storage blue:trims temp.export.no_gravity int 1 run scoreboard players get #.spire.no_gravity blue.config
 execute store result storage blue:trims temp.export.bonus_emeralds int 1 run scoreboard players get #.sentry.bonus_emeralds blue.config
-execute store result storage blue:trims temp.export.bonus_shards int 1 run scoreboard players get #.silence.bonus_shards blue.config
+execute store result storage blue:trims temp.export.max_shards int 1 run scoreboard players get #.silence.max_shards blue.config
 execute store result storage blue:trims temp.export.vortex_griefing int 1 run scoreboard players get #.silence.vortex_griefing blue.config
 execute store result storage blue:trims temp.export.quick_lunge int 1 run scoreboard players get #.vex.quick_lunge blue.config
 execute store result storage blue:trims temp.export.tnt_bounce int 1 run scoreboard players get #.shaper.tnt_bounce blue.config
 execute store result storage blue:trims temp.export.warp_type int 1 run scoreboard players get #.wayfinder.warp_type blue.config
 execute store result storage blue:trims temp.export.guidance_range int 1 run scoreboard players get #.spire.guidance_range blue.config
 execute store result storage blue:trims temp.export.limit_plunge int 1 run scoreboard players get #.spire.limit_plunge blue.config
-execute store result storage blue:trims temp.export.armor_ownership int 1 run scoreboard players get #.tr.armor_ownership blue.config
 execute store result storage blue:trims temp.export.egg_bonus int 1 run scoreboard players get #.tr.egg_bonus blue.config
 execute store result storage blue:trims temp.export.gust_strength int 1 run scoreboard players get #.flow.gust_strength blue.config
 execute store result storage blue:trims temp.export.placement_range int 1 run scoreboard players get #.bolt.placement_range blue.config
@@ -44,5 +42,8 @@ execute store result storage blue:trims temp.export.multiplier int 1 run scorebo
 execute store result storage blue:trims temp.export.death_untrim int 1 run scoreboard players get #.tr.death_untrim blue.config
 execute store result storage blue:trims temp.export.trim_locator_bar int 1 run scoreboard players get #.tr.trim_locator_bar blue.config
 execute store result storage blue:trims temp.export.ability_shortcuts int 1 run scoreboard players get #.tr.ability_shortcuts blue.config
+execute store result storage blue:trims temp.export.ownership_system int 1 run scoreboard players get #.tr.ownership_system blue.config
+execute store result storage blue:trims temp.export.objective_completion int 1 run scoreboard players get #.tr.objective_completion blue.config
+execute store result storage blue:trims temp.export.vortex_scale int 1 run scoreboard players get #.silence.vortex_scale blue.config
 function blue:tr/settings/z/export with storage blue:trims temp.export
 data remove storage blue:trims temp.export

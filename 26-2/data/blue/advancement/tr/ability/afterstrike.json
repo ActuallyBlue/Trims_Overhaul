@@ -1,0 +1,49 @@
+{
+  "criteria": {
+    "was_hit": {
+      "trigger": "entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "source_entity": {
+            "type_specific/player": {
+              "advancements": {
+                "blue:tr/ability/afterstrike": {
+                  "can_hit": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "delay": {
+      "trigger": "location",
+      "conditions": {
+        "player": {
+          "type_specific/player": {
+            "advancements": {
+              "blue:tr/ability/afterstrike": {
+                "was_hit": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "can_hit": {
+      "trigger": "impossible"
+    }
+  },
+  "requirements": [
+    [
+      "delay"
+    ],
+    [
+      "can_hit",
+      "was_hit"
+    ]
+  ],
+  "rewards": {
+    "function": "blue:tr/effects/snout/afterstrike"
+  }
+}

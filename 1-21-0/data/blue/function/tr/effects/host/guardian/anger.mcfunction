@@ -1,1 +1,2 @@
-execute as @a[tag=blue.tr.host,limit=1] on attacker at @s as @e[distance=..32,type=iron_golem] run damage @s 0 blue:tr/sacrifice by @n[tag=!blue.tr.host,distance=..0.1]
+execute store result score #.temp blue.misc run time query gametime
+execute as @a[scores={blue.tr.current_trim=4},limit=1] if score @s blue.tr.schedule_context = #.temp blue.misc on attacker at @s as @e[distance=..32,type=iron_golem] run damage @s 0 blue:tr/sacrifice by @n[tag=!blue.tr.trim.host,distance=..0.1]

@@ -1,0 +1,1 @@
+tellraw @s [{"text":"   └ ","color":"#F1FFC8"},{"translate":"blue.tr.joust_name","fallback":"Joust","color":"#f4fae1","bold":true},{"text":" - ","color":"gray"},{"translate":"blue.tr.joust_description","fallback":"Using a spear while Explorer is at max charge will reset but temporarily double the speed gained.","color":"#F1FFC8"}]

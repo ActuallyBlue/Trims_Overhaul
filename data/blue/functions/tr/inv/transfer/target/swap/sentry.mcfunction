@@ -1,5 +1,4 @@
 tag @a[tag=blue.tr.transfer_user,limit=1] remove blue.tr.sentry
-advancement grant @s only blue:tr/trust sentry
 tag @s add blue.tr.sentry
 function blue:shared/get_name
 execute at @s[tag=blue.tr.transfer_target] run loot spawn ~ ~1 ~ loot blue:tr/sentry

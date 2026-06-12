@@ -1,62 +1,32 @@
 {
-    "sources": [
-        {
-            "type": "paletted_permutations",
-            "textures": [
-                "trims/models/armor/coast",
-                "trims/models/armor/coast_leggings",
-                "trims/models/armor/sentry",
-                "trims/models/armor/sentry_leggings",
-                "trims/models/armor/dune",
-                "trims/models/armor/dune_leggings",
-                "trims/models/armor/wild",
-                "trims/models/armor/wild_leggings",
-                "trims/models/armor/ward",
-                "trims/models/armor/ward_leggings",
-                "trims/models/armor/eye",
-                "trims/models/armor/eye_leggings",
-                "trims/models/armor/vex",
-                "trims/models/armor/vex_leggings",
-                "trims/models/armor/tide",
-                "trims/models/armor/tide_leggings",
-                "trims/models/armor/snout",
-                "trims/models/armor/snout_leggings",
-                "trims/models/armor/rib",
-                "trims/models/armor/rib_leggings",
-                "trims/models/armor/spire",
-                "trims/models/armor/spire_leggings",
-                "trims/models/armor/wayfinder",
-                "trims/models/armor/wayfinder_leggings",
-                "trims/models/armor/shaper",
-                "trims/models/armor/shaper_leggings",
-                "trims/models/armor/silence",
-                "trims/models/armor/silence_leggings",
-                "trims/models/armor/raiser",
-                "trims/models/armor/raiser_leggings",
-                "trims/models/armor/host",
-                "trims/models/armor/host_leggings",
-                "trims/models/armor/flow",
-                "trims/models/armor/flow_leggings",
-                "trims/models/armor/bolt",
-                "trims/models/armor/bolt_leggings",
-                "trims/models/armor/dragon_egg",
-                "trims/models/armor/dragon_egg_leggings",
-                "trims/entity/wings/dragon_egg"
-            ],
-            "palette_key": "trims/color_palettes/trim_palette",
-            "permutations": {
-                "heart_of_the_sea": "trims/color_palettes/heart_of_the_sea",
-                "nautilus_shell": "trims/color_palettes/nautilus_shell",
-                "shulker_shell": "trims/color_palettes/shulker_shell",
-                "blaze_powder": "trims/color_palettes/blaze_powder",
-                "wind_charge": "trims/color_palettes/wind_charge",
-                "nether_star": "trims/color_palettes/nether_star",
-                "echo_shard": "trims/color_palettes/echo_shard",
-                "dragon_egg": "trims/color_palettes/dragon_egg",
-                "ender_eye": "trims/color_palettes/ender_eye",
-                "gunpowder": "trims/color_palettes/gunpowder",
+	"sources": [
+		{
+			"type": "paletted_permutations",
+			"textures": [
+				"trims/entity/wings/coast",
+				"trims/entity/wings/sentry",
+				"trims/entity/wings/dune",
+				"trims/entity/wings/wild",
+				"trims/entity/wings/ward",
+				"trims/entity/wings/eye",
+				"trims/entity/wings/vex",
+				"trims/entity/wings/tide",
+				"trims/entity/wings/snout",
+				"trims/entity/wings/rib",
+				"trims/entity/wings/spire",
+				"trims/entity/wings/wayfinder",
+				"trims/entity/wings/shaper",
+				"trims/entity/wings/silence",
+				"trims/entity/wings/raiser",
+				"trims/entity/wings/host",
+				"trims/entity/wings/flow",
+				"trims/entity/wings/bolt"
+			],
+			"palette_key": "trims/color_palettes/trim_palette",
+			"permutations": {
 				"netherite_darker": "trims/color_palettes/netherite_darker",
 				"diamond_darker": "trims/color_palettes/diamond_darker",
+				"copper_darker": "trims/color_palettes/copper_darker",
 				"iron_darker": "trims/color_palettes/iron_darker",
 				"gold_darker": "trims/color_palettes/gold_darker",
 				"netherite": "trims/color_palettes/netherite",
@@ -66,10 +36,11 @@
 				"emerald": "trims/color_palettes/emerald",
 				"quartz": "trims/color_palettes/quartz",
 				"copper": "trims/color_palettes/copper",
+				"resin": "trims/color_palettes/resin",
 				"lapis": "trims/color_palettes/lapis",
 				"iron": "trims/color_palettes/iron",
 				"gold": "trims/color_palettes/gold"
-            }
-        }
-    ]
+			}
+		}
+	]
 }

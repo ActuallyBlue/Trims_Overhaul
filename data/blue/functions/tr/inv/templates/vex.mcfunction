@@ -7,7 +7,7 @@ execute store result score #.clear_temp blue.misc run clear @s vex_armor_trim_sm
 clear @s vex_armor_trim_smithing_template
 scoreboard players operation #.vex_stored blue.misc += #.clear_temp blue.misc
 scoreboard players operation #.template_loot blue.misc = #.vex_stored blue.misc
-execute at @a[tag=blue.tr.vex,limit=1] run loot spawn ~ ~0.5 ~ loot blue:tr/vex
+execute at @p[tag=blue.tr.vex] run loot spawn ~ ~0.5 ~ loot blue:tr/vex
 scoreboard players set #.template_loot blue.misc 1
 execute if entity @a[tag=blue.tr.vex,limit=1] run scoreboard players reset #.vex_stored blue.misc
 scoreboard players reset #.clear_temp blue.misc

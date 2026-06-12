@@ -3,19 +3,12 @@
   "1.20.1_support": "Change '16' to '15' if you want 1.20.1 to APPEAR as compatible. Must change it back for 1.21.9+.",
     "pack": {
       "pack_format": 16,
-      "supported_formats": [16,102],
+      "supported_formats": [16,107],
       "min_format": 16,
-      "max_format": 102,
+      "max_format": 107,
       "description": ["",
-        {"translate":"blue.mcmeta_info","fallback": "v%s - By ActuallyBlue\n","with":["3.2.3"],"color":"#0a9add"},
-        {"translate":"blue.tr.all_versions","fallback": "Supports all versions","color":"#39828f","italic":true,"extra":[{"text":" ℹ","color":"gray"}]},
-        {"translate":"blue.tr.mcmeta_note","fallback": "\nPrimarily used for armor with custom materials","color":"gray"}
-      ]
-    },
-    "filter": {
-      "block": [
-        {"namespace": "^minecraft$","path": "recipes/.*_armor_trim_smithing_template\\.json"},
-        {"namespace": "^minecraft$","path": "recipe/.*_armor_trim_smithing_template\\.json"}
+        {"translate":"blue.mcmeta_info","fallback": "v%s - By ActuallyBlue\n","with":["4.0.0"],"color":"#0a9add"},
+        {"translate":"blue.tr.all_versions","fallback": "Supports all versions","color":"#39828f","italic":true}
       ]
     },
     "overlays": {
@@ -31,7 +24,7 @@
         {"formats":[88,200],"min_format":88,"max_format":200,"directory":"1-21-9"},
         {"formats":[94,200],"min_format":94,"max_format":200,"directory":"1-21-11"},
         {"formats":[95,200],"min_format":95,"max_format":200,"directory":"26-1"},
-        {"formats":[35,200],"min_format":35,"max_format":200,"directory":"humanoid-atlas"}
+        {"formats":[107,200],"min_format":107,"max_format":200,"directory":"26-2"}
     ]
   }
 }

@@ -1,0 +1,1 @@
+execute as @a[predicate=blue:tr/muffled] at @s run function blue:tr/effects/silence/muffled

@@ -1,3 +1,5 @@
-execute if entity @s[tag=blue.tr.eye] if data storage blue:trims armor{feet:{material:"minecraft:ender_eye"},legs:{material:"minecraft:ender_eye"},chest:{material:"minecraft:ender_eye"},head:{material:"minecraft:ender_eye"}} run function blue:tr/inv/equip/ender_eye
-scoreboard players set @s[tag=blue.tr.eye] blue.tr.current_trim 3
+scoreboard players set @s blue.tr.current_trim 3
+execute if score #.tr.ownership_system blue.config matches 1 run scoreboard players set @s[tag=!blue.tr.eye] blue.tr.current_trim 0
 tag @s add blue.tr.trim.eye
+scoreboard objectives add blue.tr.fear dummy
+scoreboard objectives add blue.tr.used_pearl used:ender_pearl

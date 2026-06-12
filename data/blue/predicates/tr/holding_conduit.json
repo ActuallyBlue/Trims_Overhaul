@@ -8,7 +8,7 @@
         "equipment": {
           "mainhand": {
             "items": [
-              "conduit"
+              "minecraft:conduit"
             ]
           }
         }

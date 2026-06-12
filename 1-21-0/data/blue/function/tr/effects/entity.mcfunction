@@ -1,0 +1,10 @@
+execute if entity @s[tag=blue.tr.silence.vortex] at @s run return run function blue:tr/effects/silence/vortex/projectile
+execute if entity @s[tag=blue.tr.shaper.tnt] at @s run return run function blue:tr/effects/shaper/tnt/entity
+execute if entity @s[tag=blue.tr.blast-o-breath] at @s run return run function blue:tr/effects/spire/breath
+execute if entity @s[tag=blue.tr.coast.projectile] at @s run return run function blue:tr/effects/coast/fire/proj/main
+execute if entity @s[tag=blue.tr.gamble.item] at @s run return run function blue:tr/effects/snout/gamble/item/rolling
+execute if entity @s[tag=blue.tr.ward.barrier_primary] at @s run return run function blue:tr/effects/ward/kinetic/barrier/main
+execute if entity @s[tag=blue.tr.flow.wind_charge] run return run function blue:tr/effects/flow/trail
+execute if entity @s[tag=blue.tr.dune.raisure] at @s run return run function blue:tr/effects/dune/raisure/entity
+execute if entity @s[tag=blue.tr.rib.skull_mount] at @s run return run function blue:tr/effects/rib/proj/passenger
+execute if entity @s[tag=blue.tr.rib.fireball] at @s run function blue:tr/effects/rib/proj/melt

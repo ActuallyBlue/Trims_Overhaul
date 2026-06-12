@@ -7,7 +7,7 @@ execute store result score #.clear_temp blue.misc run clear @s coast_armor_trim_
 clear @s coast_armor_trim_smithing_template
 scoreboard players operation #.coast_stored blue.misc += #.clear_temp blue.misc
 scoreboard players operation #.template_loot blue.misc = #.coast_stored blue.misc
-execute at @a[tag=blue.tr.coast,limit=1] run loot spawn ~ ~0.5 ~ loot blue:tr/coast
+execute at @p[tag=blue.tr.coast] run loot spawn ~ ~0.5 ~ loot blue:tr/coast
 scoreboard players set #.template_loot blue.misc 1
 execute if entity @a[tag=blue.tr.coast,limit=1] run scoreboard players reset #.coast_stored blue.misc
 scoreboard players reset #.clear_temp blue.misc

@@ -8,9 +8,12 @@
         "stepping_on": {
           "block": {
             "blocks": [
-            "minecraft:dirt_path",
-            "minecraft:gravel",
-            "minecraft:coarse_dirt"
+              "minecraft:dirt_path",
+              "minecraft:gravel",
+              "minecraft:coarse_dirt",
+              "minecraft:rooted_dirt",
+              "minecraft:cobblestone",
+              "minecraft:andesite"
           ]
           }
         }
@@ -24,8 +27,21 @@
           "weapon.*": {
             "items": [
               "minecraft:filled_map",
+              "recovery_compass",
+              "compass",
               "map"
             ]
+          }
+        }
+      }
+    },
+    {
+      "condition": "entity_properties",
+      "entity": "this",
+      "predicate": {
+        "slots": {
+          "weapon.*": {
+            "items": "#blue:tr/spears"
           }
         }
       }

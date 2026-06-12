@@ -1,0 +1,1 @@
+execute as @e[tag=blue.tr.sentry.refresh_cloud,type=area_effect_cloud] run function blue:tr/effects/sentry/aec_entity

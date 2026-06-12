@@ -1,1 +1,2 @@
-execute at @a[tag=blue.tr.ward] at @e[tag=blue.tr.ward.field,sort=nearest,limit=1,type=marker] run playsound block.enchantment_table.use player @a ~ ~ ~ 1.5 1.25
+execute store result score #.temp blue.misc run time query gametime
+execute as @e[tag=blue.tr.ward.field,type=marker] if score @s blue.tr.schedule_context = #.temp blue.misc at @s run playsound block.enchantment_table.use player @a ~ ~ ~ 1.5 1.25

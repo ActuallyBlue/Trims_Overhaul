@@ -1,6 +1,6 @@
 {
-  "scaling": "when_caused_by_living_non_player",
-  "message_id": "blue.tr.wild.trap",
   "effects": "poking",
-  "exhaustion": 6
+  "exhaustion": 6,
+  "message_id": "blue.tr.wild.trap",
+  "scaling": "never"
 }

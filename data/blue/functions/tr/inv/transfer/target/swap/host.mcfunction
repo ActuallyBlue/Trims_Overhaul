@@ -1,5 +1,4 @@
 tag @a[tag=blue.tr.transfer_user,limit=1] remove blue.tr.host
-advancement grant @s only blue:tr/trust host
 tag @s add blue.tr.host
 function blue:shared/get_name
 execute at @s[tag=blue.tr.transfer_target] run loot spawn ~ ~1 ~ loot blue:tr/host

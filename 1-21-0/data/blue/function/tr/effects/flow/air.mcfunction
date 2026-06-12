@@ -1,0 +1,2 @@
+execute if items entity @s contents wind_charge[count=1] run return run execute on origin if entity @s[advancements={blue:tr/tags={tutorial_barrage=false}}] run function blue:tr/effects/flow/barrage/tutorial
+execute on origin at @s[tag=blue.tr.current_tick,predicate=!blue:shared/on_ground] if block ~ ~ ~ #air if block ~ ~-1 ~ #air if block ~ ~-2 ~ #air if block ~ ~-3 ~ #air if block ~ ~-4 ~ #air run return 1

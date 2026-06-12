@@ -1,0 +1,2 @@
+execute if entity @s[tag=!blue.tr.raiser.orb,distance=2.5..14.5] facing entity @s eyes positioned as @s run tp ^ ^0.025 ^-0.1
+execute store result entity @s Air byte 1 run scoreboard players get #.20 blue.misc

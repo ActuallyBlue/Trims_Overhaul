@@ -1,4 +1,4 @@
-advancement revoke @s only blue:tr/kill_raider req
+advancement revoke @s only blue:tr/ability/kill_raider req
 execute unless entity @e[type=villager,distance=..100,limit=1] run return fail
 execute if entity @e[distance=..24,limit=1,type=ravager] run effect give @s resistance 5 1
 execute if entity @e[distance=..24,limit=1,type=ravager] run effect give @s resistance 2 2
@@ -13,6 +13,7 @@ particle enchanted_hit ~ ~1 ~ 0.2 0.4 0.2 0.8 16
 effect give @s speed 8 0 true
 effect give @s haste 2 1 true
 effect give @s haste 8 0 true
+execute if score #.sentry.bonus_emeralds blue.config matches 0 run return fail
 function blue:tr/effects/get_luck
 scoreboard players add #.temp blue.misc 5
 scoreboard players operation #.temp blue.misc *= #.sentry.bonus_emeralds blue.config

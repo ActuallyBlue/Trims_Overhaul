@@ -25,6 +25,6 @@
     }
   },
   "rewards": {
-    "function": "blue:tr/quests/vex_hit"
+    "function": "blue:tr/quests/vex/hit"
   }
 }

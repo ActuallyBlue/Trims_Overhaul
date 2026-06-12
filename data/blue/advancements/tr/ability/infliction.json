@@ -1,0 +1,26 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "type": {
+            "direct_entity": {
+              "type_specific": {
+                "type": "player",
+                "advancements": {
+                  "blue:tr/tags": {
+                    "can_inflict": true
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "blue:tr/effects/rib/infliction"
+  }
+}

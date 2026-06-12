@@ -1,18 +1,15 @@
 tag @s add blue.tr.eye
-advancement grant @s only blue:tr/trust eye
 advancement grant @a only blue:tr/display/eye
 scoreboard players set @s blue.tr.silverfish_killed 0
-scoreboard players set #.tr.eye_completed blue.config 1
+execute if score #.tr.objective_completion blue.config matches 1 run scoreboard players set #.tr.eye_completed blue.config 1
 advancement revoke @s only blue:tr/quests/eye
-scoreboard objectives add blue.tr.fear dummy
-scoreboard objectives add blue.tr.used_pearl used:ender_pearl
 data modify storage blue:trims logs.append.trim set value {"translate":"Eye","color":"#1F8A46"}
 function blue:tr/completion/z/setup
 data modify storage blue:trims eye.owner.text set from storage blue:shared player_name
 data modify storage blue:trims eye.owner.color set value "#1F8A46"
-execute if score #.tr.armor_ownership blue.config matches 1 run return 0
 execute if score #.tr.objective_announcements blue.config matches 1 run tellraw @a [{"text":"- ","color":"dark_gray"},{"selector":"@s","color":"#1F8A46"}," ",{"translate":"blue.tr.announce_completion","fallback":"has completed the objective for","color":"gray"}," ",{"translate":"Eye","color":"#1F8A46"}]
-function blue:tr/delayed/cmd/msg/eye
+scoreboard players set #.temp blue.misc 3
+function blue:tr/delayed/cmd/trim_messages
 scoreboard players set #.template_loot blue.misc 4
 loot spawn ~ ~0.5 ~ loot blue:tr/eye
 scoreboard players set #.template_loot blue.misc 1

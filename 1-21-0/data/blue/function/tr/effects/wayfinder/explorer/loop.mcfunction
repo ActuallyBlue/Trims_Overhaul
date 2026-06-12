@@ -1,0 +1,1 @@
+execute as @a[scores={blue.tr.current_trim=15},gamemode=!spectator,predicate=blue:tr/fast] at @s run function blue:tr/effects/wayfinder/explorer/fast

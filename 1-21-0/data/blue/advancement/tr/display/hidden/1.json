@@ -9,7 +9,7 @@
       "hidden": true,
       "show_toast": false
   },
-  "parent": "blue:tr/display/guides/menu",
+  "parent": "blue:tr/display/guides/protection",
   "criteria": {
     "req": {
       "trigger": "impossible"

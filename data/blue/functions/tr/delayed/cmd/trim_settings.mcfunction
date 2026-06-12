@@ -1,6 +1,6 @@
 playsound ui.button.click player @s 0 -128 0 0 2 0.75
 tellraw @s {"text":"-- -- -- -- -- -- -- -- -- -- -- --","color":"gray"}
-tellraw @s [{"translate":"Silence","color":"#3842Cf","hoverEvent":{"action":"show_text","contents":{"translate":"blue.tr.sm.shards_hover","fallback":"Scale for Silence's 'Harvester' ability  •  Default: 100 (100%%)","color":"gray"}},"clickEvent":{"action":"suggest_command","value":"/scoreboard players set #.silence.bonus_shards blue.config 100"}},{"text":" - ","color":"dark_gray"},{"translate":"blue.tr.sm.shards","fallback":"Bonus Shards","color":"gray"},{"text":": ","color":"dark_gray"},{"score":{"name":"#.silence.bonus_shards","objective":"blue.config"},"color":"white"}]
+tellraw @s [{"translate":"Silence","color":"#3842Cf","hoverEvent":{"action":"show_text","contents":{"translate":"blue.tr.sm.shards_hover","fallback":"Maximum amount of Echo Shards from Silence's 'Harvester' ability  •  Default: 1","color":"gray"}},"clickEvent":{"action":"suggest_command","value":"/scoreboard players set #.silence.max_shards blue.config 1"}},{"text":" - ","color":"dark_gray"},{"translate":"blue.tr.sm.shards","fallback":"Bonus Shards","color":"gray"},{"text":": ","color":"dark_gray"},{"score":{"name":"#.silence.max_shards","objective":"blue.config"},"color":"white"}]
 function blue:tr/settings/raiser_settings
 tellraw @s [{"translate":"Shaper","color":"#8F8F8F","hoverEvent":{"action":"show_text","contents":[{"translate":"blue.tr.sm.throw_hover","fallback":"Cooldown for Shaper's throwable TNT  •  Default: 15 (0.75s)","color":"gray"},{"translate":"blue.tr.sm.negative_disable","fallback":"\nSet to -1 to disable the usage of this ability.","color":"dark_gray","italic":true}]},"clickEvent":{"action":"suggest_command","value":"/scoreboard players set #.shaper.throw_cooldown blue.config 15"}},{"text":" - ","color":"dark_gray"},{"translate":"blue.tr.sm.throw","fallback":"TNT Throw Cooldown","color":"gray"},{"text":": ","color":"dark_gray"},{"score":{"name":"#.shaper.throw_cooldown","objective":"blue.config"},"color":"white"}]
 tellraw @s [{"translate":"Sentry","color":"#4B885B","hoverEvent":{"action":"show_text","contents":{"translate":"blue.tr.sm.emeralds_hover","fallback":"Scale for the bonus emeralds from Sentry's 'Defender'  •  Default: 100 (100%%)","color":"gray"}},"clickEvent":{"action":"suggest_command","value":"/scoreboard players set #.sentry.bonus_emeralds blue.config 100"}},{"text":" - ","color":"dark_gray"},{"translate":"blue.tr.sm.emeralds","fallback":"Bonus Emeralds","color":"gray"},{"text":": ","color":"dark_gray"},{"score":{"name":"#.sentry.bonus_emeralds","objective":"blue.config"},"color":"white"}]
@@ -15,11 +15,11 @@ scoreboard players set #.temp blue.misc -123
 function blue:tr/settings/ability/tracker_range
 function blue:tr/settings/ability/warp_type
 function blue:tr/settings/ability/void_return
+function blue:tr/settings/ability/grapple_halt
 function blue:tr/settings/ability/vortex_griefing
 function blue:tr/settings/ability/tnt_bounce
 function blue:tr/settings/ability/origin_tp
 function blue:tr/settings/ability/aperture
-function blue:tr/settings/ability/no_gravity
 function blue:tr/settings/ability/limit_plunge
 function blue:tr/settings/ability/guidance_range
 function blue:tr/settings/ability/quick_lunge

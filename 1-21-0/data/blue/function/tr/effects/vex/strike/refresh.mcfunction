@@ -1,1 +1,2 @@
-execute if score #.vex.sneak blue.misc matches ..-3 run scoreboard players set #.vex.sneak blue.misc -2
+execute store result score #.temp blue.misc run time query gametime
+execute as @a[scores={blue.tr.current_trim=13,blue.tr.primary_data=..-3}] if score @s blue.tr.schedule_context = #.temp blue.misc run scoreboard players set @s blue.tr.primary_data -2

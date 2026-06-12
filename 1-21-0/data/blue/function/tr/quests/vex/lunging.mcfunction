@@ -1,0 +1,6 @@
+scoreboard players set #.temp blue.misc -51234
+execute if entity @s[tag=blue.tr.vex.isolated_lunge] run scoreboard players set #.temp blue.misc -51235
+tag @s add blue.tr.current_tick
+function blue:tr/effects/vex/lunge/active
+tag @s remove blue.tr.current_tick
+scoreboard players reset #.temp blue.misc

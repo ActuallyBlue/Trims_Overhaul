@@ -29,6 +29,33 @@
                 "max": 9
               }
             }
+          },
+          {
+            "condition": "value_check",
+            "range": {
+              "min": 1,
+              "max": 100
+            },
+            "value": {
+              "type": "minecraft:score",
+              "target": {
+                "type": "minecraft:fixed",
+                "name": "#.tr.death_transfer_amount"
+              },
+              "score": "blue.config"
+            }
+          },
+          {
+            "condition": "value_check",
+            "range": 1,
+            "value": {
+              "type": "minecraft:score",
+              "target": {
+                "type": "minecraft:fixed",
+                "name": "#.tr.ownership_system"
+              },
+              "score": "blue.config"
+            }
           }
         ]
       }

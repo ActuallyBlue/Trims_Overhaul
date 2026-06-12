@@ -2,9 +2,7 @@ function blue:tr/inv/transfer/target/armor/store
 execute unless score #.temp0 blue.misc matches 4 run return 0
 execute unless score #.temp blue.misc matches 0 run return 0
 tag @a[tag=blue.tr.transfer_user,limit=1] remove blue.tr.vex
-advancement grant @s only blue:tr/trust vex
 tag @s add blue.tr.vex
-tag @s add blue.tr.ignore_first
 function blue:tr/inv/transfer/target/armor/change
 function blue:shared/get_name
 data modify storage blue:trims vex.owner.text set from storage blue:shared player_name

@@ -1,2 +1,0 @@
-execute as @e[scores={blue.misc=..0},type=ender_pearl] run function blue:tr/effects/eye/emp/disfigure/clear
-execute as @e[scores={blue.misc=..0},type=eye_of_ender] run function blue:tr/effects/eye/emp/disfigure/clear

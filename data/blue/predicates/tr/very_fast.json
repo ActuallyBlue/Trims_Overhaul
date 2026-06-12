@@ -1,0 +1,13 @@
+{
+  "condition": "entity_properties",
+  "entity": "this",
+  "predicate": {
+    "effects": {
+      "minecraft:speed": {
+        "amplifier": {
+          "min": 9
+        }
+      }
+    }
+  }
+}

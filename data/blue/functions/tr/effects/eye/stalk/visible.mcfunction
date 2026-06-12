@@ -1,13 +1,14 @@
 tag @s add blue.tr.stalk_limit
-execute unless score #.eye.scare_cooldown blue.misc matches 1 unless score #.eye.scare_charge blue.misc matches 220.. run scoreboard players add #.eye.scare_charge blue.misc 1
-execute if score #.eye.watching blue.misc matches 0.. run return 0
-execute if entity @a[tag=blue.tr.mats.eye,limit=1] run scoreboard players add @s blue.tr.fear 2000
-schedule function blue:tr/effects/eye/stalk/cooldown 200t
-scoreboard players set #.eye.scare_cooldown blue.misc 1
+execute unless score @a[tag=blue.tr.current_tick,limit=1] blue.tr.secondary_cooldown matches 1.. unless score @a[tag=blue.tr.current_tick,limit=1] blue.tr.secondary_data matches 220.. run scoreboard players add @a[tag=blue.tr.current_tick,limit=1] blue.tr.secondary_data 1
+execute if entity @a[tag=blue.tr.current_tick,tag=blue.tr.eye.actionbar,limit=1] run return 0
+scoreboard players add @s blue.tr.fear 1600
+scoreboard players set @a[tag=blue.tr.current_tick,limit=1] blue.tr.secondary_cooldown 200
 playsound item.totem.use player @s ~ ~ ~ 2 1.5
-execute if entity @a[tag=blue.tr.eye,distance=..64,limit=1] run damage @s 28 player_attack by @a[tag=blue.tr.eye,limit=1]
-execute if entity @a[tag=blue.tr.eye,distance=64.01..,limit=1] run damage @s 36 player_attack by @a[tag=blue.tr.eye,limit=1]
-damage @s 0.1 blue:tr/raw
+kill b163102f-0-6-0-1
+summon marker ~ ~ ~ {UUID:[I;-1318907857,6,0,1]}
+execute if entity @a[tag=blue.tr.current_tick,distance=..64,limit=1] run damage @s 28 blue:tr/scare by b163102f-0-6-0-1 from @a[tag=blue.tr.current_tick,limit=1]
+execute if entity @a[tag=blue.tr.current_tick,distance=64.01..,limit=1] run damage @s 36 blue:tr/scare by b163102f-0-6-0-1 from @a[tag=blue.tr.current_tick,limit=1]
+kill b163102f-0-6-0-1
 particle flash ~ ~1 ~ 0.2 0.2 0.2 0 8 force @s[scores={blue.particles=1..}]
 effect give @s mining_fatigue 6 0
 effect give @s darkness 1 0

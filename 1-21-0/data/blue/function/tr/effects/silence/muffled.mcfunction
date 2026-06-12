@@ -1,3 +1,4 @@
+schedule function blue:tr/effects/silence/muffle_loop 1t
 stopsound @s hostile
 stopsound @s player
 stopsound @s block

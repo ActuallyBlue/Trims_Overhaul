@@ -5,13 +5,15 @@
       "conditions": {
         "damage": {
           "taken": {
-            "min": 17
+            "min": 15
           },
           "type": {
-            "direct_entity": {
-              "type": "minecraft:creeper",
-              "nbt": "{powered:1b}"
-            }
+            "tags": [
+              {
+                "id": "is_explosion",
+                "expected": true
+              }
+            ]
           }
         },
         "player": [
@@ -23,7 +25,7 @@
                 "type": "player",
                 "advancements": {
                   "blue:tr/quests/shaper_multi": {
-                    "6": true
+                    "5": true
                   },
                   "blue:tr/blacklist": {
                     "shaper": false

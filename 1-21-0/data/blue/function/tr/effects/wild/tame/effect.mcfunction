@@ -1,3 +1,6 @@
+scoreboard players reset #.temp blue.misc
+execute on owner if entity @s[tag=blue.tr.current_tick] run scoreboard players set #.temp blue.misc -9663
+execute unless score #.temp blue.misc matches -9663 run return fail
 effect give @s regeneration infinite 0 true
 effect give @s resistance infinite 1 true
 effect give @s[type=!wolf,type=!cat,type=!parrot] resistance infinite 2 true

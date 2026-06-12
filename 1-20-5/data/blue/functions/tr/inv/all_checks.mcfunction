@@ -1,3 +1,4 @@
+advancement revoke @s only blue:tr/inv_checks
 data remove storage blue:trims armor
 item replace block 200600 2 200600 container.3 from entity @s armor.head
 item replace block 200600 2 200600 container.2 from entity @s armor.chest
@@ -15,4 +16,3 @@ execute if score @s blue.tr.current_trim matches 7..12 run function blue:tr/inv/
 execute if score @s blue.tr.current_trim matches 1..6 run function blue:tr/inv/unequip/1st
 execute unless score @s blue.tr.current_trim matches 1.. if data storage blue:trims armor run function blue:tr/inv/equip/checks
 execute unless entity @s[tag=blue.tr.mats.set] if data storage blue:trims armor run function blue:tr/inv/mats/checks
-advancement revoke @s only blue:tr/inv_checks

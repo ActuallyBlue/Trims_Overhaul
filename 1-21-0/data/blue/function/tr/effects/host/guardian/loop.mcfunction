@@ -1,0 +1,1 @@
+execute as @e[tag=blue.tr.host.guardian,type=iron_golem] at @s run function blue:tr/effects/host/guardian/golem

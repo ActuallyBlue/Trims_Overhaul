@@ -1,0 +1,1 @@
+$execute if data storage blue:trims trust_list.$(id).$(target_id) run tag @s add blue.tr.trusted_player

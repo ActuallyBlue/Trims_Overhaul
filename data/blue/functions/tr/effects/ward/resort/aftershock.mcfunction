@@ -1,1 +1,2 @@
-execute at @a[tag=blue.tr.ward,limit=1] run function blue:tr/effects/ward/resort/player
+execute store result score #.temp blue.misc run time query gametime
+execute as @a[scores={blue.tr.current_trim=14},limit=1] if score @s blue.tr.schedule_context = #.temp blue.misc at @s run function blue:tr/effects/ward/resort/player

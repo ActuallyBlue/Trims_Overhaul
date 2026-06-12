@@ -1,1 +1,2 @@
-effect clear @a[tag=blue.tr.dune,limit=1] slow_falling
+execute store result score #.temp blue.misc run time query gametime
+execute as @a[scores={blue.tr.current_trim=2}] if score @s blue.tr.schedule_context = #.temp blue.misc run effect clear @s slow_falling

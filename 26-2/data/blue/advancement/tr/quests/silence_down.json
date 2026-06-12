@@ -1,0 +1,43 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "entity_properties",
+            "entity": "this",
+            "predicate": {
+              "entity_type": "warden"
+            }
+          },
+          {
+            "condition": "any_of",
+            "terms": [
+              {"condition":"entity_properties","entity":"this","predicate":{"stepping_on":{"block":{"blocks":["minecraft:reinforced_deepslate"]}}}},
+              {"condition":"location_check","offsetY":-1,"predicate":{"block":{"blocks":["minecraft:reinforced_deepslate"]}}},
+              {"condition":"location_check","offsetY":-1,"offsetX":1,"predicate":{"block":{"blocks":["minecraft:reinforced_deepslate"]}}},
+              {"condition":"location_check","offsetY":-1,"offsetX":-1,"predicate":{"block":{"blocks":["minecraft:reinforced_deepslate"]}}},
+              {"condition":"location_check","offsetY":-1,"offsetZ":1,"predicate":{"block":{"blocks":["minecraft:reinforced_deepslate"]}}},
+              {"condition":"location_check","offsetY":-1,"offsetZ":-1,"predicate":{"block":{"blocks":["minecraft:reinforced_deepslate"]}}}
+            ]
+          },
+          {"condition":"inverted","term":{"condition":"value_check","value":{"type":"score","target":{"type":"fixed","name":"#.tr.silence_completed"},"score":"blue.config"},"range":1}},
+          {"condition":"value_check","value":{"type":"score","target":{"type":"fixed","name":"#.tr.objective_type"},"score":"blue.config"},"range":1}
+        ],
+        "player": {
+          "type_specific/player": {
+            "advancements": {
+              "blue:tr/blacklist": {
+                "silence": false
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "blue:tr/quests/silence"
+  }
+}

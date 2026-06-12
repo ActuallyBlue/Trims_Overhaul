@@ -6,7 +6,8 @@
       "contents": {
         "items": "minecraft:wind_charge",
         "count": {
-          "min": 60
+          "min": 2,
+          "max": 59
         }
       }
     }

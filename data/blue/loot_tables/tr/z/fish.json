@@ -2,7 +2,15 @@
   "pools": [
     {
       "rolls": {
-        "min": 0,
+        "min": {
+          "type": "minecraft:score",
+          "target": {
+            "type": "minecraft:fixed",
+            "name": "#.temp"
+          },
+          "score": "blue.misc",
+          "scale": 0.005
+        },
         "max": {
           "type": "minecraft:score",
           "target": {

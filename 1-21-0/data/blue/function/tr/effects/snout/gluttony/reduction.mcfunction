@@ -1,2 +1,3 @@
-scoreboard players remove #.snout.instant_reduction blue.misc 1
-execute if score #.snout.instant_reduction blue.misc matches 1.. run schedule function blue:tr/effects/snout/gluttony/reduction 20s
+execute store result score #.temp blue.misc run time query gametime
+execute as @a[scores={blue.tr.current_trim=10,blue.tr.fourth_data=1..}] if score @s blue.tr.schedule_context = #.temp blue.misc run scoreboard players remove @s blue.tr.fourth_data 1
+execute as @a[scores={blue.tr.current_trim=10,blue.tr.fourth_data=1..}] if score @s blue.tr.schedule_context = #.temp blue.misc store result score @s blue.tr.schedule_context run schedule function blue:tr/effects/snout/gluttony/reduction 20s append

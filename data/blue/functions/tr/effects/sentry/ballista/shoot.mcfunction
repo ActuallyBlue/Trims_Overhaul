@@ -1,13 +1,14 @@
-advancement revoke @s only blue:tr/shoot_ballista req
-scoreboard players reset #.sentry.sound blue.misc
-execute unless score #.sentry.charge blue.misc matches 48.. run return 0
+advancement revoke @s only blue:tr/ability/shoot_ballista req
+scoreboard players reset @s blue.tr.fourth_data
+tag @s add blue.tr.current_tick
 execute anchored eyes positioned ^ ^ ^ as @e[tag=!blue.tr.checked,distance=..2,type=arrow] run function blue:tr/effects/sentry/ballista/owner
-execute unless score #.sentry.shoot blue.misc matches 1 run return 0
-scoreboard players reset #.sentry.shoot blue.misc
-scoreboard players set #.sentry.charge blue.misc -140
+execute unless score #.temp blue.misc matches -81234 run tag @s remove blue.tr.current_tick
+execute unless score #.temp blue.misc matches -81234 run return 0
+scoreboard players set @s blue.tr.primary_cooldown 140
 function blue:tr/effects/sentry/refresh
-scoreboard players operation #.temp blue.misc = #.sentry.range blue.misc
+scoreboard players operation #.temp blue.misc = @s blue.tr.third_data
 execute anchored eyes positioned ^ ^ ^5 run function blue:tr/effects/sentry/ballista/cast
+tag @s remove blue.tr.current_tick
 playsound entity.dragon_fireball.explode player @a[distance=10..] ^ ^ ^2 2 1.5
 playsound entity.dragon_fireball.explode player @a[distance=..10] ^ ^ ^2 1 1.5
 playsound entity.firework_rocket.blast player @a ^ ^ ^2 1.5 0.5

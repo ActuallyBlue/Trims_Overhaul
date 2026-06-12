@@ -1,1 +1,0 @@
-scoreboard players set #.spire.can_plunge blue.misc 1

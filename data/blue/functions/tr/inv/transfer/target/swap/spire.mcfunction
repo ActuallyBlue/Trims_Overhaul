@@ -1,5 +1,4 @@
 tag @a[tag=blue.tr.transfer_user,limit=1] remove blue.tr.spire
-advancement grant @s only blue:tr/trust spire
 tag @s add blue.tr.spire
 function blue:shared/get_name
 execute at @s[tag=blue.tr.transfer_target] run loot spawn ~ ~1 ~ loot blue:tr/spire

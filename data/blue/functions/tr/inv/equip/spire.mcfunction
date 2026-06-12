@@ -1,3 +1,3 @@
-execute if entity @s[tag=blue.tr.spire] if data storage blue:trims armor{feet:{material:"minecraft:shulker_shell"},legs:{material:"minecraft:shulker_shell"},chest:{material:"minecraft:shulker_shell"},head:{material:"minecraft:shulker_shell"}} run function blue:tr/inv/equip/shulker
-scoreboard players set @s[tag=blue.tr.spire] blue.tr.current_trim 11
+scoreboard players set @s blue.tr.current_trim 11
+execute if score #.tr.ownership_system blue.config matches 1 run scoreboard players set @s[tag=!blue.tr.spire] blue.tr.current_trim 0
 tag @s add blue.tr.trim.spire
