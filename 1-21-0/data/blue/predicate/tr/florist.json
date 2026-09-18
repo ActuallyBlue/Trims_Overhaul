@@ -1,6 +1,7 @@
 [
   {
     "condition": "entity_properties",
+    "type": "entity_properties",
     "entity": "this",
     "predicate": {
       "equipment": {
@@ -15,6 +16,7 @@
   },
   {
     "condition": "minecraft:reference",
+    "type": "minecraft:reference",
     "name": "blue:shared/is_sneaking"
   }
 ]

@@ -17,6 +17,8 @@ execute if score @s blue.tr.current_trim matches 8 if score #.temp blue.misc mat
 execute if score @s blue.tr.current_trim matches 1 store success score #.temp blue.misc run clear @s cod 1
 execute if score @s blue.tr.current_trim matches 1 if score #.temp blue.misc matches 1 anchored eyes rotated ~ 0 run summon item ^ ^-0.3 ^ {Tags:["blue.tr.fake_owner"],Item:{id:"minecraft:cod"},PickupDelay:20s}
 execute anchored eyes positioned 0.0 0.15 0.0 positioned ^ ^ ^0.3 summon marker run function blue:shared/shootfacing
+execute store result storage blue:shared player_id int 1 run scoreboard players get @s blue.id
+function blue:shared/get_uuid with storage blue:shared
+data modify storage blue:trims merge.shortcut.Thrower set from storage blue:shared UUID
 data modify storage blue:trims merge.shortcut.Motion set from storage blue:shared Pos
-data modify storage blue:trims merge.shortcut.Thrower set from entity @s UUID
 execute anchored eyes positioned ^ ^-0.3 ^ run data modify entity @e[tag=blue.tr.fake_owner,type=item,distance=..1,limit=1] {} merge from storage blue:trims merge.shortcut

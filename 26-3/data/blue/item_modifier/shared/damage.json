@@ -1,0 +1,13 @@
+{
+  "type": "set_damage",
+  "damage": {"type":"mul","inputs":[{"type":"from_int","input":{
+    "type": "minecraft:score",
+    "target": {
+      "type": "minecraft:fixed",
+      "name": "#.temp"
+    },
+    "score": "blue.misc"}},
+             0.00001]
+  },
+  "add": true
+}

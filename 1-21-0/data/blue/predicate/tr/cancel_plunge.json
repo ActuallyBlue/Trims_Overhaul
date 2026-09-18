@@ -1,0 +1,33 @@
+{
+  "condition": "any_of",
+  "type": "any_of",
+  "terms": [
+    {
+      "condition": "entity_properties",
+      "type": "entity_properties",
+      "entity": "this",
+      "predicate": {
+        "flags": {
+          "is_flying": true
+        },
+        "equipment": {
+          "chest": {
+            "items": "elytra"
+          }
+        }
+      }
+    },
+    {
+      "condition": "location_check",
+      "type": "location_check",
+      "predicate": {
+        "block": {
+          "blocks": [
+            "water",
+            "lava"
+          ]
+        }
+      }
+    }
+  ]
+}

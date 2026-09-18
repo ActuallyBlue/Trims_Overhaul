@@ -21,7 +21,7 @@ execute if score @s blue.tr.third_data matches 70.. run particle dragon_breath ~
 execute if score @s blue.tr.third_data matches 70.. run playsound entity.ender_dragon.growl player @a[x=0] ~ ~ ~ 20 1
 execute if score #.temp blue.misc matches -1 run gamemode survival
 execute if score #.temp blue.misc matches -2 run gamemode adventure
-execute positioned ~ ~-0.5 ~ run particle dust 0.81 0.78 0.65 1 ^ ^ ^-0.3 0.1 0.2 0.1 0.1 128
+execute positioned ~ ~-0.5 ~ run particle cloud ^ ^ ^-0.3 0.1 0.2 0.1 0.1 32
 execute if score @s blue.tr.third_data matches 55.. run scoreboard players set @s blue.tr.primary_data -1000
 execute unless score @s blue.tr.third_data matches 55.. run scoreboard players set @s blue.tr.secondary_cooldown 70
 execute unless score @s blue.tr.third_data matches 55.. run scoreboard players set @s blue.tr.primary_data -340

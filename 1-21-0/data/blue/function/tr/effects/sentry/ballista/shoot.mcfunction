@@ -10,7 +10,7 @@ execute anchored eyes positioned ^ ^ ^5 run function blue:tr/effects/sentry/ball
 tag @s remove blue.tr.current_tick
 playsound entity.dragon_fireball.explode player @a[distance=10..] ^ ^ ^2 2 1.5
 playsound entity.dragon_fireball.explode player @a[distance=..10] ^ ^ ^2 1 1.5
-playsound entity.firework_rocket.blast player @a ^ ^ ^2 1.5 0.5
+playsound entity.firework_rocket.blast player @a[distance=..40] ^ ^ ^2 1.5 0.5
 playsound entity.firework_rocket.launch player @s ^ ^ ^5 1 1.4
 playsound entity.dragon_fireball.explode player @a[tag=blue.tr.sound_temp] ~ ~ ~ 0 1.5 0.3
 tag @a[tag=blue.tr.sound_temp] remove blue.tr.sound_temp

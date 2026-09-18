@@ -1,2 +1,2 @@
-tellraw @s {"translate":"blue.tr.transfer_failed","fallback":" Something went wrong with your transfer. Confirm you own the trim you're attempting to transfer and that you selected the right one with the right items.","color":"gray"}
-playsound item.shield.break player @a ~ ~ ~ 0.8 0.5
+tellraw @s {"translate":"blue.tr.transfer.failed","fallback":" Something went wrong with your transfer. Confirm you own the trim you're attempting to transfer and that you selected the right one with the right items.","color":"gray"}
+playsound item.shield.break player @a[distance=..20] ~ ~ ~ 0.8 0.5

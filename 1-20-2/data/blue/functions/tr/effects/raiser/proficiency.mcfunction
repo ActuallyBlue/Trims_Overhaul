@@ -4,13 +4,13 @@ execute if entity @s[advancements={blue:tr/tags={tutorial_piercer=false}},predic
 execute store result score #.temp blue.misc run xp query @s levels
 execute if score #.temp blue.misc = @s blue.tr.secondary_data run return 0
 scoreboard players operation @s blue.tr.secondary_data = #.temp blue.misc
-particle enchant ~ ~1 ~ 0.3 0.4 0.3 0.5 2
+particle totem_of_undying ~ ~1 ~ 0.3 0.4 0.3 0.1 2
 attribute @s generic.movement_speed modifier remove b163102f-0-5-0-1
 attribute @s generic.attack_speed modifier remove b163102f-0-5-0-1
 attribute @s generic.attack_damage modifier remove b163102f-0-5-0-1
 execute if entity @s[level=..20] run return 0
 scoreboard players operation #.temp blue.misc < #.raiser.limit blue.config
-execute store result storage blue:trims temp.dmg float 0.01 store result storage blue:trims temp.atk float 0.0009 store result storage blue:trims temp.spd float 0.00008 run scoreboard players get #.temp blue.misc
+execute store result storage blue:trims temp.float float 0.01 store result storage blue:trims temp.f2 float 0.0009 store result storage blue:trims temp.f3 float 0.00008 run scoreboard players get #.temp blue.misc
 execute store result storage blue:trims temp.int int 1000 run scoreboard players get #.raiser.multiplier blue.config
 function blue:tr/effects/raiser/multiplier with storage blue:trims temp
 function blue:tr/effects/raiser/set_attributes with storage blue:trims temp

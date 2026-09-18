@@ -41,10 +41,7 @@
             "term": {
               "condition": "location_check",
               "predicate": {
-                "structures": [
-                  "minecraft:pillager_outpost",
-                  "minecraft:mansion"
-                ]
+                "structures": "#blue:tr/vex_isolation"
               }
             }
           },

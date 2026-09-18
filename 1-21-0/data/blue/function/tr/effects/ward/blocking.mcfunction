@@ -1,6 +1,6 @@
 advancement revoke @s only blue:tr/tags using_shield
-execute store success score #.temp blue.misc if predicate blue:shared/is_sneaking
-execute unless score #.temp blue.misc = @s blue.tr.third_data run function blue:tr/effects/ward/stonewall
+execute if entity @s[tag=blue.tr.ward.stonewall,predicate=!blue:shared/is_sneaking] run function blue:tr/effects/ward/stonewall
+execute if entity @s[tag=!blue.tr.ward.stonewall,predicate=blue:shared/is_sneaking] run function blue:tr/effects/ward/stonewall
 execute unless score @s blue.tr.primary_data matches 10.. run function blue:tr/effects/ward/parrying
 execute if entity @s[scores={blue.tr.primary_cooldown=1..,blue.tr.primary_data=10..}] run function blue:tr/effects/display_primary_cooldown
 execute if score @s blue.tr.primary_cooldown matches 1.. run return run scoreboard players reset @s blue.tr.damage_blocked
@@ -16,11 +16,12 @@ execute if score @s blue.tr.damage_blocked matches 801..1200 run effect give @s 
 execute if score @s blue.tr.damage_blocked matches 1201..1600 run effect give @s slowness 1 2 true
 execute if score @s blue.tr.damage_blocked matches 1601..2000 run effect give @s slowness 1 3 true
 execute if score @s blue.tr.damage_blocked matches 2001.. run effect give @s slowness 1 4 true
-execute store result storage blue:trims ward.dmg byte 0.0025 run scoreboard players get @s blue.tr.damage_blocked
-execute store success score #.temp blue.misc run data modify storage blue:trims ward.pre set from storage blue:trims ward.dmg
-execute unless score #.temp blue.misc matches 1 run return fail
-execute if score @s blue.tr.damage_blocked matches 400..800 run playsound item.shield.block player @a ~ ~ ~ 0.7 1.3
-execute if score @s blue.tr.damage_blocked matches 801..1200 run playsound item.shield.block player @a ~ ~ ~ 0.75 1.1
-execute if score @s blue.tr.damage_blocked matches 1201..1600 run playsound item.shield.block player @a ~ ~ ~ 0.8 0.9
-execute if score @s blue.tr.damage_blocked matches 1601..2000 run playsound item.shield.block player @a ~ ~ ~ 0.85 0.7
-execute if score @s blue.tr.damage_blocked matches 2001.. run playsound item.shield.block player @a ~ ~ ~ 0.9 0.5
+execute store result storage blue:trims temp.int int 0.0025 run scoreboard players get @s blue.tr.damage_blocked
+execute store result score #.temp blue.misc run data get storage blue:trims temp.int
+execute if score #.temp blue.misc = @s blue.tr.third_data run return fail
+scoreboard players operation @s blue.tr.third_data = #.temp blue.misc
+execute if score @s blue.tr.damage_blocked matches 400..800 run playsound item.shield.block player @a[distance=..20] ~ ~ ~ 0.7 1.3
+execute if score @s blue.tr.damage_blocked matches 801..1200 run playsound item.shield.block player @a[distance=..20] ~ ~ ~ 0.75 1.1
+execute if score @s blue.tr.damage_blocked matches 1201..1600 run playsound item.shield.block player @a[distance=..20] ~ ~ ~ 0.8 0.9
+execute if score @s blue.tr.damage_blocked matches 1601..2000 run playsound item.shield.block player @a[distance=..20] ~ ~ ~ 0.85 0.7
+execute if score @s blue.tr.damage_blocked matches 2001.. run playsound item.shield.block player @a[distance=..20] ~ ~ ~ 0.9 0.5

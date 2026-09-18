@@ -4,7 +4,7 @@ execute if score #.temp blue.misc matches 2 run function blue:tr/effects/snout/g
 execute if score #.temp blue.misc matches 3 run title @s actionbar {"translate":"blue.tr.gamble.muffled","fallback":"Muffled","color":"gray"}
 execute if score #.temp blue.misc matches 3 as @a[tag=blue.tr.trusted_player,distance=..12,gamemode=!spectator,gamemode=!creative] at @s run function blue:tr/effects/snout/gamble/muffle
 execute if score #.temp blue.misc matches 4 run function blue:tr/effects/snout/gamble/lightning_1
-execute if score #.temp blue.misc matches 5 run playsound entity.zombie_villager.converted player @a ~ ~ ~ 1 1.5
+execute if score #.temp blue.misc matches 5 run playsound entity.zombie_villager.converted player @a[distance=..20] ~ ~ ~ 1 1.5
 execute if score #.temp blue.misc matches 5 run title @s actionbar {"translate":"blue.tr.gamble.negative_slow","fallback":"Negative Heavy Slow","color":"gray"}
 execute if score #.temp blue.misc matches 5 as @a[tag=blue.tr.trusted_player,distance=..12,gamemode=!spectator,gamemode=!creative] at @s run function blue:tr/effects/snout/gamble/heavy_slow
 execute if score #.temp blue.misc matches 6 at @s run function blue:tr/effects/snout/gamble/curse

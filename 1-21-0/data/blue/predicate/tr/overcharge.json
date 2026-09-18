@@ -1,0 +1,14 @@
+{
+  "condition": "entity_properties",
+  "type": "entity_properties",
+  "entity": "this",
+  "predicate": {
+    "effects": {
+      "glowing": {
+        "amplifier": 44
+      },
+      "speed": {},
+      "haste": {}
+    }
+  }
+}

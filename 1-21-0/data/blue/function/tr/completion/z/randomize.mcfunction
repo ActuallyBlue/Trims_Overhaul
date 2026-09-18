@@ -1,0 +1,1 @@
+$function blue:tr/completion/z/macro with storage blue:trims temp.random[$(int)]

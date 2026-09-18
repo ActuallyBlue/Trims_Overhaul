@@ -12,4 +12,4 @@ execute if score #.temp blue.misc matches 10 run return run effect give @s levit
 execute if score #.temp blue.misc matches 11 run return run effect give @s slow_falling 9 0
 execute if score #.temp blue.misc matches 12 run return run effect give @s glowing 9 0
 execute if score #.temp blue.misc matches 13 run return run effect give @s weakness 9 0
-execute if score #.temp blue.misc matches 14 run return run effect give @s instant_damage 1 0
+execute if score #.temp blue.misc matches 14 run effect give @s instant_damage 1 0

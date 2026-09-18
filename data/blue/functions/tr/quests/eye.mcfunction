@@ -1,6 +1,7 @@
 advancement revoke @s only blue:tr/quests/eye req
-execute if score #.tr.require_unlock blue.config matches 1 if entity @s[advancements={blue:tr/tags={unlocked_eye=false}}] run return 0
 execute if score #.tr.eye_completed blue.config matches 2 unless entity @s[tag=blue.tr.eye] run return 0
+execute if score #.tr.eye_completed blue.config matches 3 if entity @s[tag=blue.tr.eye] run return 0
+execute if score #.tr.require_unlock blue.config matches 1 if entity @s[advancements={blue:tr/tags={unlocked_eye=false}}] run return 0
 execute if score #.tr.limit_owned_trims blue.config matches 1.. if entity @s[advancements={blue:tr/tags={trim_limit=true}}] run return 0
 execute if entity @s[advancements={blue:tr/blacklist={eye=true}}] run return 0
 scoreboard players set #.temp blue.misc 0

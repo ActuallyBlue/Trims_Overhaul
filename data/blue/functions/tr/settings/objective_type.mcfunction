@@ -38,3 +38,4 @@ scoreboard objectives add blue.tr.rtd_value dummy
 scoreboard objectives add RTD.BLUE trigger
 scoreboard players reset * blue.tr.swim
 scoreboard players reset * blue.tr.walk
+scoreboard players set #60 blue.misc 60

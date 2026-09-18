@@ -15,9 +15,9 @@ tag @a[scores={blue.tr.current_trim=10},predicate=blue:shared/id_link,limit=1] a
 execute positioned ^ ^8.5 ^0.5 as @e[type=!#blue:shared/no_ai,type=!player,distance=..10] run damage @s 55 player_attack by @a[tag=blue.tr.current_tick,limit=1]
 execute positioned ^ ^8.5 ^0.5 as @a[gamemode=!spectator,tag=!blue.tr.current_tick,distance=..10] run damage @s 55 player_attack by @a[tag=blue.tr.current_tick,limit=1]
 tag @a[tag=blue.tr.current_tick,limit=1] remove blue.tr.current_tick
-playsound entity.lightning_bolt.impact player @a ^ ^7.5 ^0.5 2 0.8
-playsound item.armor.equip_gold player @a ^ ^7.5 ^0.5 2 0.5
-playsound item.armor.equip_gold player @a ^ ^7.5 ^0.5 2 0.5
+playsound entity.lightning_bolt.impact player @a[distance=..40] ^ ^7.5 ^0.5 2 0.8
+playsound item.armor.equip_gold player @a[distance=..40] ^ ^7.5 ^0.5 2 0.5
+playsound item.armor.equip_gold player @a[distance=..40] ^ ^7.5 ^0.5 2 0.5
 particle wax_on ^ ^7.5 ^0.5 3 0.7 3 5 64 normal @a[scores={blue.particles=2..}]
 particle wax_on ^ ^7.5 ^0.5 3 0.7 3 5 64
 particle flash ^ ^7.5 ^0.5

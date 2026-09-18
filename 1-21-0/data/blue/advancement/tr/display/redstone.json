@@ -4,7 +4,7 @@
           "id": "redstone"
       },
       "title": {"translate":"trim_material.minecraft.redstone"},
-      "description": ["+0.6 ",{"translate":"attribute.name.generic.max_health"}],
+      "description": ["+0.6 ",{"translate":"attribute.name.generic.max_health","fallback":"%s","with":[{"translate":"attribute.name.max_health"}]}],
       "announce_to_chat": false,
       "show_toast": false
   },

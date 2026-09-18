@@ -1,16 +1,16 @@
-execute if entity @s[tag=blue.tr.trim.sentry] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.sentry] eyes run particle dust 0.29 0.53 0.36 0.25 ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.coast] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.coast] eyes run particle dust 0.76 0.78 0.53 0.25 ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.snout] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.snout] eyes run particle dust 0.95 0.69 0.1 0.25 ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.ward] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.ward] eyes run particle dust 0.36 0.44 0.68 0.25 ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.host] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.host] eyes run particle dust 0.64 0.27 0.27 0.25 ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.silence] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.silence] eyes run particle dust 0.22 0.26 0.81 0.25 ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.raiser] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.raiser] eyes run particle dust 0.58 0.71 0.14 0.09 ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.spire] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.spire] eyes run particle dust 0.75 0.13 0.78 0.25 ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.dune] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.dune] eyes run particle dust 0.91 0.77 0.28 0.25 ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.rib] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.rib] eyes run particle dust 0.90 0.28 0.29 0.25 ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.wayfinder] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.wayfinder] eyes run particle dust 0.95 1.0 0.78 0.25 ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.shaper] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.shaper] eyes run particle dust 0.56 0.56 0.56 0.25 ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.wild] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.wild] eyes run particle dust 0 0.84 0.16 0.25 ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.tide] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.tide] eyes run particle dust 0.1 0.61 0.87 0.25 ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.eye] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.eye] eyes run particle dust 0.12 0.54 0.27 0.25 ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.vex] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.vex] eyes run particle dust 0.81 0.78 0.65 0.25 ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
+execute if entity @s[tag=blue.tr.trim.sentry] facing entity @p[tag=blue.tr.sentry] eyes rotated ~ 0 run particle dust 0.29 0.53 0.36 0.25 ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.coast] facing entity @p[tag=blue.tr.coast] eyes rotated ~ 0 run particle dust 0.76 0.78 0.53 0.25 ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.snout] facing entity @p[tag=blue.tr.snout] eyes rotated ~ 0 run particle dust 0.95 0.69 0.1 0.25 ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.ward] facing entity @p[tag=blue.tr.ward] eyes rotated ~ 0 run particle dust 0.36 0.44 0.68 0.25 ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.host] facing entity @p[tag=blue.tr.host] eyes rotated ~ 0 run particle dust 0.64 0.27 0.27 0.25 ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.silence] facing entity @p[tag=blue.tr.silence] eyes rotated ~ 0 run particle dust 0.22 0.26 0.81 0.25 ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.raiser] facing entity @p[tag=blue.tr.raiser] eyes rotated ~ 0 run particle dust 0.58 0.71 0.14 0.09 ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.spire] facing entity @p[tag=blue.tr.spire] eyes rotated ~ 0 run particle dust 0.75 0.13 0.78 0.25 ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.dune] facing entity @p[tag=blue.tr.dune] eyes rotated ~ 0 run particle dust 0.91 0.77 0.28 0.25 ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.rib] facing entity @p[tag=blue.tr.rib] eyes rotated ~ 0 run particle dust 0.90 0.28 0.29 0.25 ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.wayfinder] facing entity @p[tag=blue.tr.wayfinder] eyes rotated ~ 0 run particle dust 0.95 1.0 0.78 0.25 ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.shaper] facing entity @p[tag=blue.tr.shaper] eyes rotated ~ 0 run particle dust 0.56 0.56 0.56 0.25 ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.wild] facing entity @p[tag=blue.tr.wild] eyes rotated ~ 0 run particle dust 0 0.84 0.16 0.25 ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.tide] facing entity @p[tag=blue.tr.tide] eyes rotated ~ 0 run particle dust 0.1 0.61 0.87 0.25 ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.eye] facing entity @p[tag=blue.tr.eye] eyes rotated ~ 0 run particle dust 0.12 0.54 0.27 0.25 ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.vex] facing entity @p[tag=blue.tr.vex] eyes rotated ~ 0 run particle dust 0.81 0.78 0.65 0.25 ^ ^0.7 ^0.7 0 0 0 0 5 force @s

@@ -19,7 +19,8 @@ execute on origin run scoreboard players operation #z blue.misc = @s blue.tr.sec
 execute unless score #x blue.misc = #z blue.misc on origin run scoreboard players operation @s blue.tr.secondary_cooldown = #x blue.misc
 execute store success score #.temp blue.misc unless score #x blue.misc = #z blue.misc
 execute on origin run scoreboard players operation #.link blue.id = @s blue.id
-execute on origin run scoreboard players operation #.score blue.misc = @s blue.tr.primary_data
+execute on origin run scoreboard players operation #.coast.bonus blue.misc = @s blue.tr.primary_data
+scoreboard players set #.tr.entity_exists blue.misc 1
 execute if data storage blue:trims item.Item{id:"minecraft:cod"} on origin at @s anchored eyes positioned ^ ^ ^0.5 summon item_display run function blue:tr/effects/coast/fire/cod
 execute if data storage blue:trims item.Item{id:"minecraft:salmon"} on origin at @s anchored eyes positioned ^ ^ ^0.5 summon item_display run function blue:tr/effects/coast/fire/salmon
 execute if data storage blue:trims item.Item{id:"minecraft:cooked_cod"} on origin at @s anchored eyes positioned ^ ^ ^0.5 summon item_display run function blue:tr/effects/coast/fire/cod

@@ -1,8 +1,10 @@
 {
   "condition": "any_of",
+  "type": "any_of",
   "terms": [
     {
       "condition": "entity_properties",
+      "type": "entity_properties",
       "entity": "this",
       "predicate": {
         "stepping_on": {
@@ -21,27 +23,12 @@
     },
     {
       "condition": "entity_properties",
+      "type": "entity_properties",
       "entity": "this",
       "predicate": {
         "slots": {
           "weapon.*": {
-            "items": [
-              "minecraft:filled_map",
-              "recovery_compass",
-              "compass",
-              "map"
-            ]
-          }
-        }
-      }
-    },
-    {
-      "condition": "entity_properties",
-      "entity": "this",
-      "predicate": {
-        "slots": {
-          "weapon.*": {
-            "items": "#blue:tr/spears"
+            "items": "#blue:tr/explorer"
           }
         }
       }

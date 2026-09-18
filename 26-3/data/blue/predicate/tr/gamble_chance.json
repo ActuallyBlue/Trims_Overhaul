@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:random_chance",
+  "chance": {"type":"mul","inputs":[{"type":"from_int","input":{
+    "type": "minecraft:score",
+    "target": {
+      "type": "fixed",
+      "name": "#.temp0"
+    },
+    "score": "blue.misc"}},
+             0.0002]
+  }
+}

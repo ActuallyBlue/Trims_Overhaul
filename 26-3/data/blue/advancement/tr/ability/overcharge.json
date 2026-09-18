@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "lightning_strike",
+      "conditions": {
+        "player":
+          {
+            "type": "entity_scores",
+            "entity": "this",
+            "scores": {
+              "blue.tr.current_trim": 17
+            }
+          }
+
+      }
+    }
+  },
+  "rewards": {
+    "function": "blue:tr/effects/bolt/overcharge"
+  }
+}

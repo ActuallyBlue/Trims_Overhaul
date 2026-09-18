@@ -11,15 +11,15 @@ execute unless score @s blue.tr.secondary_data matches 1 if entity @s[tag=blue.t
 execute if score @s blue.tr.primary_data matches ..-188 run function blue:tr/quests/vex/lunging
 execute if score @s blue.tr.secondary_data matches 1 run function blue:tr/effects/vex/isolation
 execute unless score @s blue.tr.secondary_data matches 1 run particle crit ~ ~0.9 ~ 0.25 0.3 0.25 0 1
-execute if score @s blue.tr.primary_data matches -15 run playsound entity.allay.item_thrown player @a ~ ~ ~ 2 2
-execute if score @s blue.tr.primary_data matches -15 run playsound entity.allay.item_thrown player @a ~ ~ ~ 2 2
+execute if score @s blue.tr.primary_data matches -15 run playsound entity.allay.item_thrown player @a[distance=..40] ~ ~ ~ 2 2
+execute if score @s blue.tr.primary_data matches -15 run playsound entity.allay.item_thrown player @a[distance=..40] ~ ~ ~ 2 2
 kill @e[distance=..5,tag=!smithed.entity,tag=!smithed.strict,type=iron_golem]
 execute unless score #.60 blue.misc matches 49 run return 0
 execute if score @s blue.tr.primary_data matches ..0 run return 0
 scoreboard players set @s blue.tr.primary_data -202
 execute facing entity @a[predicate=blue:shared/id_link,distance=..12,limit=1] eyes positioned 0.0 0 0.0 rotated ~ -16 positioned ^ ^ ^1.7 summon marker run function blue:shared/shootfacing
 data modify entity @s Motion set from storage blue:shared Pos
-execute unless entity @s[tag=blue.tr.vex.isolated] run playsound entity.vex.charge player @a ~ ~ ~ 2 1.5
-execute if entity @s[tag=blue.tr.vex.isolated] run playsound entity.vex.charge player @a ~ ~ ~ 2.5 1
+execute unless entity @s[tag=blue.tr.vex.isolated] run playsound entity.vex.charge player @a[distance=..40] ~ ~ ~ 2 1.5
+execute if entity @s[tag=blue.tr.vex.isolated] run playsound entity.vex.charge player @a[distance=..50] ~ ~ ~ 2.5 1
 tag @s[tag=!blue.tr.vex.isolated] remove blue.tr.vex.isolated_lunge
 tag @s[tag=blue.tr.vex.isolated] add blue.tr.vex.isolated_lunge

@@ -14,18 +14,18 @@ execute rotated ~45 ~ positioned ^ ^0.3 ^14 positioned over motion_blocking_no_l
 execute rotated ~45 ~ positioned ^ ^0.3 ^-14 positioned over motion_blocking_no_leaves unless entity @s[distance=..15] at @s run particle wax_off ^ ^0.3 ^-14 0 0.2 0 0 1 normal @a[scores={blue.particles=1..}]
 execute rotated ~45 ~ positioned ^14 ^0.3 ^ positioned over motion_blocking_no_leaves unless entity @s[distance=..15] at @s run particle wax_off ^14 ^0.3 ^ 0 0.2 0 0 1 normal @a[scores={blue.particles=1..}]
 execute rotated ~45 ~ positioned ^-14 ^0.3 ^ positioned over motion_blocking_no_leaves unless entity @s[distance=..15] at @s run particle wax_off ^-14 ^0.3 ^ 0 0.2 0 0 1 normal @a[scores={blue.particles=1..}]
-execute rotated ~1.5 ~ positioned ^ ^0.3 ^14 positioned over motion_blocking_no_leaves if entity @s[distance=..15] run particle wax_off ~ ~0.1 ~ 0 0.1 0 0 1 force
-execute rotated ~1.5 ~ positioned ^ ^0.3 ^-14 positioned over motion_blocking_no_leaves if entity @s[distance=..15] run particle wax_off ~ ~0.1 ~ 0 0.1 0 0 1 force
-execute rotated ~1.5 ~ positioned ^14 ^0.3 ^ positioned over motion_blocking_no_leaves if entity @s[distance=..15] run particle wax_off ~ ~0.1 ~ 0 0.1 0 0 1 force
-execute rotated ~1.5 ~ positioned ^-14 ^0.3 ^ positioned over motion_blocking_no_leaves if entity @s[distance=..15] run particle wax_off ~ ~0.1 ~ 0 0.1 0 0 1 force
+execute rotated ~1.5 ~ positioned ^ ^0.3 ^14 positioned over motion_blocking_no_leaves if entity @s[distance=..15] run particle wax_off ~ ~0.1 ~ 0 0.1 0 0 1
+execute rotated ~1.5 ~ positioned ^ ^0.3 ^-14 positioned over motion_blocking_no_leaves if entity @s[distance=..15] run particle wax_off ~ ~0.1 ~ 0 0.1 0 0 1
+execute rotated ~1.5 ~ positioned ^14 ^0.3 ^ positioned over motion_blocking_no_leaves if entity @s[distance=..15] run particle wax_off ~ ~0.1 ~ 0 0.1 0 0 1
+execute rotated ~1.5 ~ positioned ^-14 ^0.3 ^ positioned over motion_blocking_no_leaves if entity @s[distance=..15] run particle wax_off ~ ~0.1 ~ 0 0.1 0 0 1
 execute rotated ~46.5 ~ positioned ^ ^0.3 ^14 positioned over motion_blocking_no_leaves if entity @s[distance=..15] run particle wax_off ~ ~0.1 ~ 0 0.2 0 0 1 normal @a[scores={blue.particles=1..}]
 execute rotated ~46.5 ~ positioned ^ ^0.3 ^-14 positioned over motion_blocking_no_leaves if entity @s[distance=..15] run particle wax_off ~ ~0.1 ~ 0 0.2 0 0 1 normal @a[scores={blue.particles=1..}]
 execute rotated ~46.5 ~ positioned ^14 ^0.3 ^ positioned over motion_blocking_no_leaves if entity @s[distance=..15] run particle wax_off ~ ~0.1 ~ 0 0.2 0 0 1 normal @a[scores={blue.particles=1..}]
 execute rotated ~46.5 ~ positioned ^-14 ^0.3 ^ positioned over motion_blocking_no_leaves if entity @s[distance=..15] run particle wax_off ~ ~0.1 ~ 0 0.2 0 0 1 normal @a[scores={blue.particles=1..}]
-execute rotated ~1.5 ~ positioned ^ ^0.3 ^14 positioned over motion_blocking_no_leaves unless entity @s[distance=..15] at @s run particle wax_off ^ ^0.3 ^14 0 0.1 0 0 1 force
-execute rotated ~1.5 ~ positioned ^ ^0.3 ^-14 positioned over motion_blocking_no_leaves unless entity @s[distance=..15] at @s run particle wax_off ^ ^0.3 ^-14 0 0.1 0 0 1 force
-execute rotated ~1.5 ~ positioned ^14 ^0.3 ^ positioned over motion_blocking_no_leaves unless entity @s[distance=..15] at @s run particle wax_off ^14 ^0.3 ^ 0 0.1 0 0 1 force
-execute rotated ~1.5 ~ positioned ^-14 ^0.3 ^ positioned over motion_blocking_no_leaves unless entity @s[distance=..15] at @s run particle wax_off ^-14 ^0.3 ^ 0 0.1 0 0 1 force
+execute rotated ~1.5 ~ positioned ^ ^0.3 ^14 positioned over motion_blocking_no_leaves unless entity @s[distance=..15] at @s run particle wax_off ^ ^0.3 ^14 0 0.1 0 0 1
+execute rotated ~1.5 ~ positioned ^ ^0.3 ^-14 positioned over motion_blocking_no_leaves unless entity @s[distance=..15] at @s run particle wax_off ^ ^0.3 ^-14 0 0.1 0 0 1
+execute rotated ~1.5 ~ positioned ^14 ^0.3 ^ positioned over motion_blocking_no_leaves unless entity @s[distance=..15] at @s run particle wax_off ^14 ^0.3 ^ 0 0.1 0 0 1
+execute rotated ~1.5 ~ positioned ^-14 ^0.3 ^ positioned over motion_blocking_no_leaves unless entity @s[distance=..15] at @s run particle wax_off ^-14 ^0.3 ^ 0 0.1 0 0 1
 execute rotated ~46.5 ~ positioned ^ ^0.3 ^14 positioned over motion_blocking_no_leaves unless entity @s[distance=..15] at @s run particle wax_off ^ ^0.3 ^14 0 0.2 0 0 1 normal @a[scores={blue.particles=1..}]
 execute rotated ~46.5 ~ positioned ^ ^0.3 ^-14 positioned over motion_blocking_no_leaves unless entity @s[distance=..15] at @s run particle wax_off ^ ^0.3 ^-14 0 0.2 0 0 1 normal @a[scores={blue.particles=1..}]
 execute rotated ~46.5 ~ positioned ^14 ^0.3 ^ positioned over motion_blocking_no_leaves unless entity @s[distance=..15] at @s run particle wax_off ^14 ^0.3 ^ 0 0.2 0 0 1 normal @a[scores={blue.particles=1..}]

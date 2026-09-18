@@ -5,8 +5,8 @@ execute if entity @s[distance=..96] at @s run return run function blue:tr/effect
 execute if entity @s[distance=..128] at @s run return run function blue:tr/effects/bolt/effects {saturation:5,duration:4,volume:0.75,particles:12,speed:0.35}
 execute if entity @s[distance=..160] at @s run return run function blue:tr/effects/bolt/effects {saturation:4,duration:2,volume:0.55,particles:8,speed:0.25}
 execute if entity @s[distance=..192] at @s run return run function blue:tr/effects/bolt/effects {saturation:3,duration:1,volume:0.4,particles:5,speed:0.18}
-execute at @s run playsound entity.firework_rocket.large_blast_far player @a ~ ~ ~ 0.2 0.5
-execute at @s run playsound entity.firework_rocket.twinkle_far player @a ~ ~ ~ 0.2 0.5
+execute at @s run playsound entity.firework_rocket.large_blast_far player @a[distance=..20] ~ ~ ~ 0.2 0.5
+execute at @s run playsound entity.firework_rocket.twinkle_far player @a[distance=..20] ~ ~ ~ 0.2 0.5
 execute at @s run particle electric_spark ~ ~1 ~ 0.4 0.9 0.4 0.1 4
 effect give @s saturation 2 0
 effect give @s speed 1 1

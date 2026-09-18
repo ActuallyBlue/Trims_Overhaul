@@ -1,0 +1,39 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "wind_charge",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "type": "score",
+                "target": {
+                  "type": "fixed",
+                  "name": "#.temp"
+                },
+                "score": "blue.misc"
+              }
+            }
+          ],
+          "modifier": [
+            {
+              "type": "set_count",
+              "count": {
+                "type": "score",
+                "target": {
+                  "type": "fixed",
+                  "name": "#.temp"
+                },
+                "score": "blue.misc"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

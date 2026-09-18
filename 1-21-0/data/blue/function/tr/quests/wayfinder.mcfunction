@@ -24,6 +24,7 @@ scoreboard players add @s[advancements={blue:tr/quests/wayfinder={swamp_hut=true
 scoreboard players add @s[advancements={blue:tr/quests/wayfinder={trail_ruins=true}}] blue.tr.structures 1
 scoreboard players add @s[advancements={blue:tr/quests/wayfinder={village=true}}] blue.tr.structures 1
 scoreboard players add @s[advancements={blue:tr/quests/wayfinder={trial_chamber=true}}] blue.tr.structures 1
+scoreboard players add @s[advancements={blue:tr/quests/wayfinder={abandoned_camp=true}}] blue.tr.structures 1
 execute unless score #.temp blue.misc < @s blue.tr.structures run return fail
 playsound block.note_block.bell player @s[tag=!blue.tr.no_display] ~ ~ ~ 0.5 2
 title @s[tag=!blue.tr.no_display] actionbar [{"translate":"blue.tr.wayfinder_quest_info","fallback":"New Structure!","color":"#F1FFC8"},{"text":" • ","color":"gray"},{"score":{"name":"@s","objective":"blue.tr.structures"}},"/17"]

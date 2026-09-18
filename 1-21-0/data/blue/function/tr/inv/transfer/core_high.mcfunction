@@ -1,4 +1,4 @@
-playsound block.end_portal_frame.fill player @a ~ ~ ~ 1 0.5
+playsound block.end_portal_frame.fill player @a[distance=..20] ~ ~ ~ 1 0.5
 execute if score @s[tag=blue.tr.bolt] Trims_Menu.BLUE matches 530 run function blue:tr/inv/transfer/owner/main {trim:bolt,translate:"Bolt","color":"#B65D1A"}
 execute if score @s[tag=blue.tr.flow] Trims_Menu.BLUE matches 531 run function blue:tr/inv/transfer/owner/main {trim:flow,translate:"Flow","color":"#85B2C5"}
 execute if score @s[tag=blue.tr.dune] Trims_Menu.BLUE matches 532 run function blue:tr/inv/transfer/owner/main {trim:dune,translate:"Dune","color":"#E7C547"}

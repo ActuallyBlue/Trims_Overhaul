@@ -1,7 +1,7 @@
 advancement revoke @s only blue:tr/ability/stalk req
 tag @s add blue.tr.eye.actionbar
 tag @s remove blue.tr.eye.actionbar-2
-execute anchored eyes run particle glow ^ ^ ^149 0.3 0.3 0.3 0 1 force @s
+execute anchored eyes positioned ^ ^ ^100 run function blue:tr/effects/eye/stalk/square
 tag @s add blue.tr.current_tick
 execute anchored eyes positioned ^ ^ ^1.5 run function blue:tr/effects/eye/stalk/cast
 tag @s remove blue.tr.current_tick

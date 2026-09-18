@@ -1,8 +1,0 @@
-{
-  "values": [
-    "beach",
-    "desert",
-    "#minecraft:is_badlands",
-    {"id":"#c:is_sandy","required":false}
-  ]
-}

@@ -20,9 +20,9 @@ execute if score #.temp blue.misc matches 1201..1600 store success score #.temp0
 execute if score #.temp blue.misc matches 1601..2000 store success score #.temp0 blue.misc run damage @s 17 blue:tr/no_impact by @a[scores={blue.tr.current_trim=14},predicate=blue:shared/id_link,limit=1]
 execute if score #.temp blue.misc matches 2001.. store success score #.temp0 blue.misc run damage @s 21 blue:tr/no_impact by @a[scores={blue.tr.current_trim=14},predicate=blue:shared/id_link,limit=1]
 execute if score #.temp0 blue.misc matches 0 run return 0
-execute if score #.temp blue.misc matches ..800 run playsound item.shield.block player @a ~ ~ ~ 1 0.8
-execute if score #.temp blue.misc matches 801..1200 run playsound item.shield.block player @a ~ ~ ~ 1.25 0.75
-execute if score #.temp blue.misc matches 1201..1600 run playsound item.shield.block player @a ~ ~ ~ 1.5 0.7
-execute if score #.temp blue.misc matches 1601..2000 run playsound item.shield.block player @a ~ ~ ~ 1.75 0.65
-execute if score #.temp blue.misc matches 2001.. run playsound item.shield.block player @a ~ ~ ~ 2 0.6
-particle enchanted_hit ~ ~1 ~ 0.3 0.4 0.3 0.4 20
+execute if score #.temp blue.misc matches ..800 run playsound item.shield.block player @a[distance=..20] ~ ~ ~ 1 0.8
+execute if score #.temp blue.misc matches 801..1200 run playsound item.shield.block player @a[distance=..40] ~ ~ ~ 1.25 0.75
+execute if score #.temp blue.misc matches 1201..1600 run playsound item.shield.block player @a[distance=..40] ~ ~ ~ 1.5 0.7
+execute if score #.temp blue.misc matches 1601..2000 run playsound item.shield.block player @a[distance=..40] ~ ~ ~ 1.75 0.65
+execute if score #.temp blue.misc matches 2001.. run playsound item.shield.block player @a[distance=..40] ~ ~ ~ 2 0.6
+particle enchanted_hit ~ ~1 ~ 0.3 0.5 0.3 0.4 24

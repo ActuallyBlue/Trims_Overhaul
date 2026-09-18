@@ -1,0 +1,1 @@
+$execute store result storage blue:trims temp.int int 1 run random value 0..$(int)

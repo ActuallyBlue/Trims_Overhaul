@@ -1,0 +1,62 @@
+{
+  "criteria": {
+    "plain": {
+      "trigger": "consume_item",
+      "conditions": {
+        "player":
+          {
+            "type": "entity_scores",
+            "entity": "this",
+            "scores": {
+              "blue.tr.current_trim": 10
+            }
+          }
+
+      }
+    },
+    "golden_apple": {
+      "trigger": "consume_item",
+      "conditions": {
+        "item": {
+          "items": "golden_apple"
+        },
+        "player":
+          {
+            "type": "entity_scores",
+            "entity": "this",
+            "scores": {
+              "blue.tr.current_trim": 10
+            }
+          }
+
+      }
+    },
+    "enchanted_golden_apple": {
+      "trigger": "consume_item",
+      "conditions": {
+        "item": {
+          "items": "enchanted_golden_apple"
+        },
+        "player":
+          {
+            "type": "entity_scores",
+            "entity": "this",
+            "scores": {
+              "blue.tr.current_trim": 10
+            }
+          }
+
+      }
+    }
+  },
+  "requirements": [
+    [
+      "enchanted_golden_apple",
+      "golden_apple",
+      "plain"
+    ]
+  ],
+  "rewards": {
+    "function": "blue:tr/effects/snout/gluttony/consume"
+  }
+}

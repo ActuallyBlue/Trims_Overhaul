@@ -1,0 +1,12 @@
+{
+  "condition": "entity_properties",
+  "type": "entity_properties",
+  "entity": "this",
+  "predicate": {
+    "effects": {
+      "minecraft:resistance": {
+        "amplifier": 78
+      }
+    }
+  }
+}

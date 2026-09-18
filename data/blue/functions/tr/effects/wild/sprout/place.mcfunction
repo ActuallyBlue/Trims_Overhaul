@@ -1,5 +1,5 @@
-item replace entity b163102f-0-0-0-100000000 weapon from entity @s weapon
-data modify storage blue:trims item set from entity b163102f-0-0-0-100000000 HandItems[0].id
+item replace block 200600 2 200600 container.10 from entity @s weapon
+data modify storage blue:trims item set from block 200600 2 200600 Items[-1].id
 execute if score #.temp blue.misc matches -1 unless data storage blue:trims {item:"minecraft:wheat_seeds"} run scoreboard players set #.temp blue.misc 0
 execute if score #.temp blue.misc matches -1 run item modify entity @s[gamemode=!creative] weapon blue:shared/reduce_count
 execute if score #.temp blue.misc matches -1 run setblock ~ ~ ~ wheat

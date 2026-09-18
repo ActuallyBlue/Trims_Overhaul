@@ -1,0 +1,1 @@
+execute unless score #.tr.dune_completed blue.config matches 1 as @a if biome ~ ~ ~ #blue:shared/sandy run function blue:tr/quests/dune

@@ -1,4 +1,4 @@
-playsound block.note_block.chime player @a
+playsound block.note_block.chime player @a[distance=..32]
 tellraw @s {"translate":"blue.tr.undo_import","fallback":"Settings have been successfully restored.","color":"gray"}
 $scoreboard players set #.tr.objective_type blue.config $(ot)
 $scoreboard players set #.tr.objective_announcements blue.config $(oa)

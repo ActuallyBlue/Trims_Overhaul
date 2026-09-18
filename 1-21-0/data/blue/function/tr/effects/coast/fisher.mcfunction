@@ -8,4 +8,4 @@ execute unless score #.temp0 blue.misc = @s blue.tr.third_data unless score @s b
 execute unless score #.temp0 blue.misc = @s blue.tr.third_data run scoreboard players operation #.temp blue.misc += @s blue.tr.secondary_data
 execute unless score #.temp0 blue.misc = @s blue.tr.third_data run scoreboard players add #.temp blue.misc 100
 scoreboard players operation @s blue.tr.third_data = #.temp0 blue.misc
-loot spawn ~ ~0.5 ~ fish {"pools":[{"rolls":{"min":{"type":"score","target":{"type":"fixed","name":"#.temp"},"score":"blue.misc","scale":0.005},"max":{"type":"score","target":{"type":"fixed","name":"#.temp"},"score":"blue.misc","scale":0.1}},"entries":[{"type":"loot_table","value":"gameplay/fishing/fish"}]}]} ~ ~ ~
+loot spawn ~ ~0.5 ~ fish blue:tr/z/fish ~ ~ ~

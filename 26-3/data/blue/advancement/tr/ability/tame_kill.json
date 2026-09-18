@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "player_killed_entity",
+      "conditions": {
+        "entity":
+          {
+            "type": "entity_scores",
+            "entity": "this",
+            "scores": {
+              "blue.misc": -721
+            }
+          }
+
+      }
+    }
+  },
+  "rewards": {
+    "function": "blue:tr/effects/wild/tame/kill"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "all_of",
+  "terms": [
+    {
+      "type": "random_chance",
+      "chance": 0.5
+    },
+    {
+      "type": "entity_properties",
+      "entity": "this",
+      "predicate": {
+        "periodic_tick": 9
+      }
+    }
+  ]
+}

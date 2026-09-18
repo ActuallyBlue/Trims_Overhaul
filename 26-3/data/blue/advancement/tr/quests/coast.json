@@ -1,0 +1,13 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "recipe_crafted",
+      "conditions": {
+        "recipes": "blue:tr/coast"
+      }
+    }
+  },
+  "rewards": {
+    "function": "blue:tr/quests/coast"
+  }
+}

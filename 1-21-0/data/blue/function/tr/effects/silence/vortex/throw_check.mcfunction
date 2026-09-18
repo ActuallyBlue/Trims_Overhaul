@@ -7,6 +7,6 @@ execute on origin run scoreboard players operation #.temp blue.tr.primary_cooldo
 execute if score #.temp blue.tr.primary_cooldown matches 1.. on origin run function blue:tr/effects/display_primary_cooldown
 execute if score #.temp blue.tr.primary_cooldown matches 1.. run return run function blue:tr/inv/item/quick_return
 scoreboard players remove #.temp blue.misc 32
-execute on origin run loot give @s loot {"pools":[{"rolls":1,"entries":[{"type":"item","name":"echo_shard","functions":[{"function":"set_count","count":{"type":"score","target":{"type":"fixed","name":"#.temp"},"score":"blue.misc"}}]}]}]}
+execute on origin run loot give @s loot blue:tr/z/vortex_refund
 execute on origin at @s run function blue:tr/effects/silence/vortex/throw
 kill

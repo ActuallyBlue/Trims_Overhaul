@@ -1,5 +1,5 @@
 particle nautilus ~ ~1 ~ 3 2 3 0.35 1
-execute if score #.60 blue.misc matches 50 run playsound block.conduit.ambient.short player @a ~ ~ ~ 0.8 1.1
+execute if score #.60 blue.misc matches 50 run playsound block.conduit.ambient.short player @a[distance=..20] ~ ~ ~ 0.8 1.1
 execute unless score #.20 blue.misc matches 15 run return 0
 execute store result storage blue:trims temp.id int 1 run scoreboard players get @s blue.id
 execute as @a[distance=..9] run function blue:tr/delayed/cmd/trust/define/player

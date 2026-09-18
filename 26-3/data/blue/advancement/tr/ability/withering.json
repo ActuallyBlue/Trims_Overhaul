@@ -1,0 +1,73 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "player_killed_entity",
+      "conditions": {
+        "player": {"type":"all_of","terms":[
+            {
+              "type": "entity_scores",
+              "entity": "this",
+              "scores": {
+                "blue.tr.current_trim": 6
+              }
+            },
+            {
+              "type": "minecraft:any_of",
+              "terms": [
+                {
+                  "type": "minecraft:random_chance",
+                  "chance": 0.3
+                },
+                {
+                  "type": "minecraft:all_of",
+                  "terms": [
+                    {
+                      "type": "minecraft:random_chance",
+                      "chance": 0.15
+                    },
+                    {
+                      "type": "minecraft:location_check",
+                      "predicate": {
+                        "dimension": "minecraft:the_nether"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:entity_scores",
+                  "entity": "this",
+                  "scores": {
+                    "blue.tr.secondary_data": {
+                      "min": 1
+                    }
+                  }
+                }
+              ]
+            }
+          ]},
+          "entity": {"type":"all_of","terms":[
+            {
+              "type": "entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "minecraft:wither_skeleton"
+              }
+            },
+            {
+              "type": "inverted",
+              "term": {
+                "type": "entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "team": "blue.tr.rib"
+                }
+              }
+            }
+          ]}
+      }
+    }
+  },
+  "rewards": {
+    "function": "blue:tr/effects/rib/withering"
+  }
+}

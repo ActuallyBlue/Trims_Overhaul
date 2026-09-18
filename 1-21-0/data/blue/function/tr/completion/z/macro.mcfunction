@@ -1,0 +1,1 @@
+$function blue:tr/completion/$(id)

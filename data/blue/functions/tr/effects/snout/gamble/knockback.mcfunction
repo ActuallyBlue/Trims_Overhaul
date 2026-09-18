@@ -8,4 +8,4 @@ execute positioned ^ ^ ^-1.6 positioned ~ ~1002 ~ summon end_crystal run damage 
 tp @s ~ ~0.5 ~
 execute if score #.temp blue.misc matches -1 run gamemode survival
 execute if score #.temp blue.misc matches -2 run gamemode adventure
-playsound entity.player.attack.knockback player @a ~ ~ ~ 0.5
+playsound entity.player.attack.knockback player @a[distance=..20] ~ ~ ~ 0.5

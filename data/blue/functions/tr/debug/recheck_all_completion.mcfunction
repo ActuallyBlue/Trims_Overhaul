@@ -1,0 +1,16 @@
+execute unless data storage blue:trims owners.wayfinder[{"color":"dark_gray"}] run scoreboard players set #.tr.wayfinder_completed blue.config 1
+execute unless data storage blue:trims owners.silence[{"color":"dark_gray"}] run scoreboard players set #.tr.silence_completed blue.config 1
+execute unless data storage blue:trims owners.shaper[{"color":"dark_gray"}] run scoreboard players set #.tr.shaper_completed blue.config 1
+execute unless data storage blue:trims owners.raiser[{"color":"dark_gray"}] run scoreboard players set #.tr.raiser_completed blue.config 1
+execute unless data storage blue:trims owners.sentry[{"color":"dark_gray"}] run scoreboard players set #.tr.sentry_completed blue.config 1
+execute unless data storage blue:trims owners.spire[{"color":"dark_gray"}] run scoreboard players set #.tr.spire_completed blue.config 1
+execute unless data storage blue:trims owners.coast[{"color":"dark_gray"}] run scoreboard players set #.tr.coast_completed blue.config 1
+execute unless data storage blue:trims owners.snout[{"color":"dark_gray"}] run scoreboard players set #.tr.snout_completed blue.config 1
+execute unless data storage blue:trims owners.ward[{"color":"dark_gray"}] run scoreboard players set #.tr.ward_completed blue.config 1
+execute unless data storage blue:trims owners.dune[{"color":"dark_gray"}] run scoreboard players set #.tr.dune_completed blue.config 1
+execute unless data storage blue:trims owners.wild[{"color":"dark_gray"}] run scoreboard players set #.tr.wild_completed blue.config 1
+execute unless data storage blue:trims owners.tide[{"color":"dark_gray"}] run scoreboard players set #.tr.tide_completed blue.config 1
+execute unless data storage blue:trims owners.host[{"color":"dark_gray"}] run scoreboard players set #.tr.host_completed blue.config 1
+execute unless data storage blue:trims owners.eye[{"color":"dark_gray"}] run scoreboard players set #.tr.eye_completed blue.config 1
+execute unless data storage blue:trims owners.rib[{"color":"dark_gray"}] run scoreboard players set #.tr.rib_completed blue.config 1
+execute unless data storage blue:trims owners.vex[{"color":"dark_gray"}] run scoreboard players set #.tr.vex_completed blue.config 1

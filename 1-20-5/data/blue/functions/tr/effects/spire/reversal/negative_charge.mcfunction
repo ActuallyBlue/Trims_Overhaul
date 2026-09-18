@@ -13,6 +13,7 @@ execute if entity @s[gamemode=!creative,predicate=blue:tr/elytra,nbt={FallFlying
 execute if block ~ ~ ~ water run function blue:tr/effects/spire/plunge/end
 execute if block ~ ~ ~ lava run function blue:tr/effects/spire/plunge/end
 effect give @s slow_falling 1 10 true
+particle end_rod ~ ~0.5 ~
 particle dragon_breath ~ ~0.7 ~ 0.3 0.3 0.3 0.02 3 force
 execute if score @s blue.tr.third_data matches 40.. run particle dragon_breath ~ ~0.7 ~ 0.35 0.35 0.35 0.02 4 normal @a[scores={blue.particles=1..}]
 execute if score @s blue.tr.third_data matches 50.. run particle dragon_breath ~ ~0.7 ~ 0.4 0.4 0.4 0.02 6 normal @a[scores={blue.particles=1..}]
@@ -21,11 +22,11 @@ execute if score @s blue.tr.third_data matches 70.. run particle dragon_breath ~
 execute if score @s blue.tr.third_data matches 70.. run particle dragon_breath ~ ~0.7 ~ 0.45 0.45 0.45 0.02 4 force
 particle end_rod ~ ~0.7 ~ 0.4 0.4 0.4 0.02 1
 execute if block ~ ~-1 ~ #blue:shared/passable if block ~0.5 ~-1 ~ #blue:shared/passable if block ~ ~-1 ~0.5 #blue:shared/passable if block ~-0.5 ~-1 ~ #blue:shared/passable if block ~ ~-1 ~-0.5 #blue:shared/passable if block ~0.5 ~-1 ~0.5 #blue:shared/passable if block ~0.5 ~-1 ~0.5 #blue:shared/passable if block ~-0.5 ~-1 ~0.5 #blue:shared/passable if block ~0.5 ~-1 ~-0.5 #blue:shared/passable if block ~0.5 ~-1 ~-0.5 #blue:shared/passable if block ~-0.5 ~-1 ~0.5 #blue:shared/passable if block ~-0.5 ~-1 ~-0.5 #blue:shared/passable if block ~-0.5 ~-1 ~-0.5 #blue:shared/passable run return fail
-execute unless predicate blue:shared/void run return fail
+execute unless predicate blue:shared/out_of_world run return fail
 scoreboard players set @s blue.tr.secondary_cooldown 1
 scoreboard players set @s blue.tr.primary_data -600
 execute if score @s blue.tr.third_data matches ..54 run return fail
-execute as @e[type=!#blue:shared/peaceful,distance=0.01..24] run damage @s 13 indirect_magic by @a[tag=blue.tr.current_tick,limit=1]
+execute as @e[type=!#blue:shared/peaceful,distance=0.01..24] run damage @s 13 indirect_magic by @a[tag=blue.tr.current_tick,distance=..32,limit=1]
 summon area_effect_cloud ~ ~ ~ {Rotation:[0,180],Tags:["blue.tr.plunge_aec"],Particle:{type:"witch"},Duration:31,Radius:3,RadiusPerTick:0.5,WaitTime:0s}
 playsound entity.ender_dragon.shoot player @a[x=0] ~ ~ ~ 3 0.5
 playsound entity.dragon_fireball.explode player @a[x=0] ~ ~ ~ 3 1

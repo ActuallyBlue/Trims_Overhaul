@@ -1,0 +1,37 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "warped_button",
+          "functions": [
+            {
+              "function": "set_enchantments",
+              "enchantments": {
+                "blue:tr/gust": {
+                  "type": "storage",
+                  "storage": "blue:trims",
+                  "path": "temp.int"
+                }
+              }
+            }
+          ],
+          "modifier": [
+            {
+              "type": "set_enchantments",
+              "enchantments": {
+                "blue:tr/gust": {
+                  "type": "storage",
+                  "storage": "blue:trims",
+                  "path": "temp.int"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

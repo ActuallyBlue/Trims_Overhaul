@@ -3,7 +3,7 @@ scoreboard players add @s blue.tr.primary_data 2
 scoreboard players remove @s[scores={blue.tr.primary_data=1..,blue.tr.primary_cooldown=1..}] blue.tr.primary_data 1
 execute if predicate blue:tr/hold_experience_bottle run scoreboard players set @s blue.tr.primary_data 2
 execute if score @s blue.tr.ambient matches 7.. run scoreboard players set @s blue.tr.ambient 1
-execute store success score #.temp blue.misc if predicate blue:shared/in_old_growth
+execute store success score #.temp blue.misc if biome ~ ~ ~ #blue:shared/old_growth
 execute if score @s blue.tr.primary_data matches 48.. run function blue:tr/effects/raiser/piercer/fire
 execute if score @s blue.tr.ambient matches 1 positioned ~ ~0.1 ~ if predicate blue:tr/hold_experience_bottle run function blue:tr/effects/raiser/piercer/spray
 execute if score @s blue.tr.primary_data matches 36 run playsound block.enchantment_table.use player @a[distance=..14] ~ ~ ~ 1.5 1.1

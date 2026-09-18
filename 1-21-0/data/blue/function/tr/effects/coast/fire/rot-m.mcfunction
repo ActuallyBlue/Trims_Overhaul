@@ -1,1 +1,1 @@
-$execute rotated ~$(r1) ~$(r2) run function blue:tr/effects/coast/fire/tp
+$execute rotated ~$(float) ~$(f2) run function blue:tr/effects/coast/fire/tp

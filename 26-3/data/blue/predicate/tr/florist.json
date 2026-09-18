@@ -1,0 +1,20 @@
+{
+  "type": "all_of",
+  "terms": [
+    {
+      "type": "entity_properties",
+      "entity": "this",
+      "predicate": {
+        "equipment": {
+          "mainhand": {
+            "items": "#small_flowers"
+          }
+        },
+        "flags": {
+          "is_sneaking": true
+        }
+      }
+    },
+    "blue:shared/is_sneaking"
+  ]
+}

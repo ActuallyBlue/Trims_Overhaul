@@ -1,5 +1,6 @@
 tp @s @s
 scoreboard players reset #.temp0 blue.misc
+playsound block.piston.extend player @a[distance=..40] ~ ~ ~ 2 0.9
 execute if entity @s[gamemode=survival] run scoreboard players set #.temp0 blue.misc -1
 execute if entity @s[gamemode=adventure] run scoreboard players set #.temp0 blue.misc -2
 gamemode creative

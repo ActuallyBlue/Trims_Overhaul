@@ -1,0 +1,2 @@
+$data remove storage blue:trims temp.list[{id:$(int)}]
+execute unless data storage blue:trims temp.list[0] run return run data modify storage blue:trims temp.list set value [{"translate":"gui.none","color":"dark_gray"}]

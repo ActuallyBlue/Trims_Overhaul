@@ -1,4 +1,3 @@
-execute if items entity @s container.* #blue:tr/templates[custom_data~{blue:trim}] run function blue:tr/inv/templates/update_data
 execute if items entity @s container.* wayfinder_armor_trim_smithing_template run function blue:tr/inv/templates/macro {trim:wayfinder}
 execute if items entity @s weapon.offhand wayfinder_armor_trim_smithing_template run function blue:tr/inv/templates/macro {trim:wayfinder}
 execute if items entity @s container.* silence_armor_trim_smithing_template run function blue:tr/inv/templates/macro {trim:silence}

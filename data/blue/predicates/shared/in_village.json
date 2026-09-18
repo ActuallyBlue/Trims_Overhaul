@@ -4,31 +4,36 @@
     {
       "condition": "location_check",
       "predicate": {
-        "structure": "minecraft:village_desert"
+        "structure": "minecraft:village_desert",
+        "structures": "minecraft:village_desert"
       }
     },
     {
       "condition": "location_check",
       "predicate": {
-        "structure": "minecraft:village_plains"
+        "structure": "minecraft:village_plains",
+        "structures": "minecraft:village_plains"
       }
     },
     {
       "condition": "location_check",
       "predicate": {
-        "structure": "minecraft:village_savanna"
+        "structure": "minecraft:village_savanna",
+        "structures": "minecraft:village_savanna"
       }
     },
     {
       "condition": "location_check",
       "predicate": {
-        "structure": "minecraft:village_snowy"
+        "structure": "minecraft:village_snowy",
+        "structures": "minecraft:village_snowy"
       }
     },
     {
       "condition": "location_check",
       "predicate": {
-        "structure": "minecraft:village_taiga"
+        "structure": "minecraft:village_taiga",
+        "structures": "minecraft:village_taiga"
       }
     }
   ]

@@ -1,0 +1,31 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "entity_hurt_player",
+      "conditions": {
+        "player":
+          {
+            "type": "entity_scores",
+            "entity": "this",
+            "scores": {
+              "blue.tr.current_trim": 12
+            }
+          },
+
+        "damage": {
+          "type": {
+            "tags": [
+              {
+                "id": "#minecraft:avoids_guardian_thorns",
+                "expected": false
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "blue:tr/effects/tide/long_thorns"
+  }
+}

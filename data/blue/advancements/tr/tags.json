@@ -36,6 +36,9 @@
         }
       }
     },
+    "trusted_self": {
+      "trigger": "impossible"
+    },
     "trim_limit": {
       "trigger": "impossible"
     },

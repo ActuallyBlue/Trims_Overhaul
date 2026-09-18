@@ -1,0 +1,25 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#blue:tr/templates"
+          }
+        ],
+        "player": {"type":"entity_properties","entity":"this","predicate":{
+          "type_specific/player": {
+            "gamemode": [
+              "survival",
+              "adventure"
+            ]
+          }
+        }}
+      }
+    }
+  },
+  "rewards": {
+    "function": "blue:tr/inv/templates/checks"
+  }
+}

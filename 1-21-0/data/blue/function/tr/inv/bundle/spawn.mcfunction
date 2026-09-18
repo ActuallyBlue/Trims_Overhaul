@@ -1,1 +1,1 @@
-$loot spawn ~ ~ ~ loot {pools:[{rolls:1,entries:[{type:item,name:"$(id)",functions:[{function:set_count,count:$(count)},{function:set_components,components:$(components)}]}]}]}
+$loot spawn ~ ~ ~ loot {pools:[{rolls:1,entries:[{type:item,name:"$(id)",functions:[{function:set_count,count:$(count)},{function:set_components,components:$(components)}],modifier:[{type:set_count,count:$(count)},{type:set_components,components:$(components)}]}]}]}

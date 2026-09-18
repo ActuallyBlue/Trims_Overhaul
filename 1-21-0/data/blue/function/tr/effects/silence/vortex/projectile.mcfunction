@@ -13,8 +13,8 @@ kill
 playsound entity.warden.sonic_charge player @a ~ ~ ~ 1.75 0.75
 effect give @e[type=!#blue:shared/peaceful,predicate=!blue:shared/id_link,distance=..8] slowness 2 0
 particle sculk_charge_pop ~ ~0.1 ~ 0 0 0 0.5 280
-playsound entity.warden.nearby_closest master @a ~ ~ ~ 2.5 0.5
-playsound entity.warden.nearby_closest master @a ~ ~ ~ 2.5 0.5
-playsound entity.warden.nearby_closest master @a ~ ~ ~ 2.5 0.5
-playsound entity.warden.nearby_closest master @a ~ ~ ~ 2.5 0.5
-playsound entity.warden.nearby_closest master @a ~ ~ ~ 2.5 0.5
+playsound entity.warden.nearby_closest master @a[distance=..50] ~ ~ ~ 2.5 0.5
+playsound entity.warden.nearby_closest master @a[distance=..50] ~ ~ ~ 2.5 0.5
+playsound entity.warden.nearby_closest master @a[distance=..50] ~ ~ ~ 2.5 0.5
+playsound entity.warden.nearby_closest master @a[distance=..50] ~ ~ ~ 2.5 0.5
+playsound entity.warden.nearby_closest master @a[distance=..50] ~ ~ ~ 2.5 0.5

@@ -4,11 +4,22 @@ particle lava ~ ~-1 ~ 0.3 1 0.3 0 3 force
 particle smoke ~ ~-1 ~ 0.25 1 0.25 0.04 12
 effect give @s resistance 2 3 true
 effect give @s absorption 2 0 true
+playsound entity.lightning_bolt.thunder player @s ~ ~-24 ~ 2 0.5
 execute positioned ~-12 ~2 ~-12 run playsound entity.lightning_bolt.thunder player @a[dx=23,dy=-200,dz=23] ~ -128 ~ 0 0.5 0.5
 execute unless score #.temp blue.misc matches ..1 unless score @s blue.tr.died matches 1.. run return 0
+tag @s remove blue.tr.shaper.falling
 particle explosion ~ ~0.5 ~ 0 1 0 0 4
-stopsound @a player entity.lightning_bolt.thunder
-execute unless block ~ ~ ~ #fall_damage_resetting unless block ~ ~ ~ water unless score @s blue.tr.died matches 1.. run function blue:tr/effects/shaper/impact
-execute unless score @s blue.tr.died matches 1.. if block ~ ~ ~ #fall_damage_resetting run playsound entity.generic.extinguish_fire player @a ~ ~ ~ 1.5 1.75
-execute unless score @s blue.tr.died matches 1.. if block ~ ~ ~ water run playsound entity.generic.extinguish_fire player @a ~ ~ ~ 2.5 0.8
-execute if score @s blue.tr.died matches 1.. run playsound entity.generic.explode player @a ~ ~ ~ 2 1.25
+stopsound @a[distance=..80] player entity.lightning_bolt.thunder
+scoreboard players set #.temp blue.misc 0
+execute if block ~ ~-1 ~ #fall_damage_resetting store success score #.temp blue.misc run playsound entity.generic.extinguish_fire player @a[distance=..40] ~ ~ ~ 1.5 1.75
+execute if block ~ ~ ~ #fall_damage_resetting store success score #.temp blue.misc run playsound entity.generic.extinguish_fire player @a[distance=..40] ~ ~ ~ 1.5 1.75
+execute if block ~ ~-1 ~ water store success score #.temp blue.misc run playsound entity.generic.extinguish_fire player @a[distance=..50] ~ ~ ~ 2.5 0.8
+execute if block ~ ~ ~ water store success score #.temp blue.misc run playsound entity.generic.extinguish_fire player @a[distance=..50] ~ ~ ~ 2.5 0.8
+execute if score #.temp blue.misc matches 1 run return 0
+particle explosion_emitter ~ ~1 ~ 2 1 2 0 4
+effect give @s absorption 7 4 true
+tag @s add blue.tr.shaper.absorption
+summon tnt ~-0.6 ~ ~-0.6 {Fuse:0s,fuse:0s}
+summon tnt ~0.6 ~ ~-0.6 {Fuse:0s,fuse:0s}
+summon tnt ~-0.6 ~ ~0.6 {Fuse:0s,fuse:0s}
+summon tnt ~0.6 ~ ~0.6 {Fuse:0s,fuse:0s}

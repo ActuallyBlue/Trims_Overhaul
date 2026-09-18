@@ -1,5 +1,5 @@
 execute unless entity @s[type=trident] as @e[distance=..4.5,type=!#blue:shared/peaceful,tag=!blue.tr.current_tick] run damage @s 7 blue:tr/tide by @a[tag=blue.tr.current_tick,limit=1]
-execute unless entity @s[type=trident] run playsound item.trident.return player @a ~ ~ ~ 1.1 1.6
+execute unless entity @s[type=trident] run playsound item.trident.return player @a[distance=..40] ~ ~ ~ 1.1 1.6
 execute if entity @s[type=trident] run summon marker ~ ~ ~ {UUID:[I;-1318907857,100,0,1]}
 execute if entity @s[type=trident] as @e[distance=..4.5,type=!#blue:shared/peaceful,tag=!blue.tr.current_tick] run damage @s 7 blue:tr/tide by b163102f-0-64-0-1 from @a[tag=blue.tr.current_tick,limit=1]
 execute if entity @s[type=trident] run kill b163102f-0-64-0-1

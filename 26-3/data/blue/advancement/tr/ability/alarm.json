@@ -1,0 +1,39 @@
+{
+  "criteria": {
+    "enter": {
+      "trigger": "location",
+      "conditions": {
+        "player": {"type":"entity_properties","entity":"this","predicate":{
+          "type_specific/player": {
+            "gamemode": [
+              "survival",
+              "adventure"
+            ]
+          },
+          "location": {
+            "structures": "minecraft:stronghold"
+          }
+        }}
+      }
+    },
+    "exit": {
+      "trigger": "location",
+      "conditions": {
+        "player":
+          {
+            "type": "inverted",
+            "term": {
+              "type": "location_check",
+              "predicate": {
+                "structures": "minecraft:stronghold"
+              }
+            }
+          }
+
+      }
+    }
+  },
+  "rewards": {
+    "function": "blue:tr/effects/eye/alarm/main"
+  }
+}

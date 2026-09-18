@@ -5,7 +5,7 @@ execute if score #.temp blue.misc matches 1 run scoreboard players add @a[scores
 execute as @a[scores={blue.tr.current_trim=4,blue.tr.secondary_data=2..},predicate=blue:shared/id_link,limit=1] at @s run function blue:tr/effects/host/sacrifice
 scoreboard players add @s blue.misc 1
 execute unless score @s blue.misc matches 200.. run return fail
-playsound entity.iron_golem.death player @a ~ ~ ~ 1.2 2
+playsound entity.iron_golem.death player @a[distance=..40] ~ ~ ~ 1.2 2
 particle damage_indicator ~ ~1 ~ 0.6 1 0.6 0.1 24
 tp ~ -128 ~
 data merge entity @s {DeathTime:20s,Health:0f}

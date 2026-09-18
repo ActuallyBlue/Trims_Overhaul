@@ -1,0 +1,34 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "inventory_changed",
+      "conditions": {
+        "player":
+          {
+            "type": "minecraft:int_value_check",
+            "value": {
+              "type": "minecraft:score",
+              "target": {
+                "type": "minecraft:fixed",
+                "name": "#.tr.template_clearing"
+              },
+              "score": "blue.config"
+            },
+            "test": 1
+          },
+
+        "items": [
+          {
+            "items": "#blue:tr/templates",
+            "count": {
+              "min": 5
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "blue:tr/inv/stack_limit"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "player":
+          {
+            "type": "entity_scores",
+            "entity": "this",
+            "scores": {
+              "blue.tr.current_trim": 12
+            }
+          },
+
+        "effects": {
+          "mining_fatigue": {}
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "blue:tr/effects/tide/clear_fatigue"
+  }
+}

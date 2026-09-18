@@ -13,7 +13,7 @@ execute positioned ^ ^ ^-2.5 positioned ~ ~1001.5 ~ summon end_crystal run damag
 tp @s ~ ~ ~
 execute if score #.temp blue.misc matches -1 run gamemode survival
 execute if score #.temp blue.misc matches -2 run gamemode adventure
-execute unless entity @s[tag=blue.tr.vex.isolated] run playsound entity.vex.charge player @a ~ ~ ~ 2 1.5
-execute if entity @s[tag=blue.tr.vex.isolated] run playsound entity.vex.charge player @a ~ ~ ~ 2.5 1
+execute unless entity @s[tag=blue.tr.vex.isolated] run playsound entity.vex.charge player @a[distance=..40] ~ ~ ~ 2 1.5
+execute if entity @s[tag=blue.tr.vex.isolated] run playsound entity.vex.charge player @a[distance=..50] ~ ~ ~ 2.5 1
 tag @s[tag=!blue.tr.vex.isolated] remove blue.tr.vex.isolated_lunge
 tag @s[tag=blue.tr.vex.isolated] add blue.tr.vex.isolated_lunge

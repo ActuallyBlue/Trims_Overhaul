@@ -3,8 +3,8 @@ execute as @a[distance=..1.2,tag=!blue.tr.wild.cd,tag=!blue.tr.trusted_player,ga
 execute unless block ~ ~-0.3 ~ #blue:trims/trap_placeable run function blue:tr/effects/wild/trap/broken
 particle dust_color_transition 0.1 0.7 0.2 0.4 0 0.4 0 ~ ~0.1 ~ 0.3 0.3 0.3 0 1
 tp @s ~ ~-1.25 ~ ~14 0
-particle falling_spore_blossom ^ ^0.3 ^0.5 0 0 0 0 2 normal @a[tag=blue.tr.current_tick,tag=blue.tr.trusted_player,limit=1]
-particle falling_spore_blossom ^ ^0.3 ^-0.5 0 0 0 0 2 normal @a[tag=blue.tr.current_tick,tag=blue.tr.trusted_player,scores={blue.particles=1..},limit=1]
+particle falling_spore_blossom ^ ^0.3 ^0.5 0 0 0 0 2 normal @a[tag=blue.tr.current_tick,distance=..32,tag=blue.tr.trusted_player,limit=1]
+particle falling_spore_blossom ^ ^0.3 ^-0.5 0 0 0 0 2 normal @a[tag=blue.tr.current_tick,distance=..32,tag=blue.tr.trusted_player,scores={blue.particles=1..},limit=1]
 execute if score #.temp blue.misc matches -5224 run return 0
 schedule function blue:tr/effects/wild/trap/bind-loop 1t
 scoreboard players operation @s blue.tr.died = @s blue.id

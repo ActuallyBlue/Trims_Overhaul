@@ -1,7 +1,7 @@
 scoreboard players reset #.temp Trims_Menu.BLUE
-execute unless score #.tr.no_toggle_vfx blue.misc matches 1 run particle wax_off ~ ~1 ~ 0.3 0.5 0.3 2 12
-execute unless score #.tr.no_toggle_vfx blue.misc matches 1 run playsound block.amethyst_block.resonate player @a ~ ~ ~ 0.5 0.5
-execute unless score #.tr.no_toggle_vfx blue.misc matches 1 run tellraw @s [{"translate":"blue.tr.trim_abilities","fallback":"Trim Abilities","color":"gray","clickEvent":{"action":"run_command","value":"/trigger Trims_Menu.BLUE set 2"},"hoverEvent":{"action":"show_text","contents":{"translate":"blue.tr.menu.abilities_hover","fallback":"Toggle Trim Ability","color":"gray"}}},{"text":": ","color":"dark_gray"},{"translate":"options.off","color":"dark_red"}]
+execute unless score #.tr.no_toggle_vfx blue.config matches 1 run particle wax_off ~ ~1 ~ 0.3 0.5 0.3 2 12
+execute unless score #.tr.no_toggle_vfx blue.config matches 1 run playsound block.amethyst_block.resonate player @a[distance=..20] ~ ~ ~ 0.5 0.5
+execute unless score #.tr.no_toggle_vfx blue.config matches 1 run tellraw @s [{"translate":"blue.tr.trim_abilities","fallback":"Trim Abilities","color":"gray","clickEvent":{"action":"run_command","value":"/trigger Trims_Menu.BLUE set 2"},"hoverEvent":{"action":"show_text","contents":{"translate":"blue.tr.menu.abilities_hover","fallback":"Toggle Trim Ability","color":"gray"}}},{"text":": ","color":"dark_gray"},{"translate":"options.off","color":"dark_red"}]
 tag @s add blue.trim_disabled
 function blue:tr/inv/unequip/attributes
 scoreboard players operation #.link blue.id = @s blue.id
@@ -12,6 +12,7 @@ tag @s[tag=blue.tr.shaper.falling] remove blue.tr.shaper.falling
 tag @s[tag=blue.tr.spire.origin] remove blue.tr.spire.origin
 tag @s[tag=blue.tr.tide.in_rain] remove blue.tr.tide.in_rain
 tag @s[tag=blue.tr.wayfinder.warping] remove blue.tr.wayfinder.warping
+tag @s[tag=blue.tr.ward.stonewall] remove blue.tr.ward.stonewall
 tag @s[tag=blue.tr.eye.actionbar] remove blue.tr.eye.actionbar
 tag @s[tag=blue.tr.eye.actionbar-2] remove blue.tr.eye.actionbar-2
 tag @s[tag=blue.tr.vex.isolated] remove blue.tr.vex.isolated

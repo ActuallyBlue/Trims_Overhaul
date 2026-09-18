@@ -1,0 +1,51 @@
+{
+  "criteria": {
+    "interact": {
+      "trigger": "player_interacted_with_entity",
+      "conditions": {
+        "entity": {"type":"entity_properties","entity":"this","predicate":{
+          "entity_type": "minecraft:piglin",
+          "flags": {
+            "is_baby": false
+          }
+        }},
+        "item": {
+          "items": "minecraft:gold_ingot"
+        },
+        "player": {"type":"all_of","terms":[
+          {"type":"int_value_check","value":{"type":"score","target":{"type":"fixed","name":"#.tr.objective_type"},"score":"blue.config"},"test":2},
+          {"type":"inverted","term":{"type":"int_value_check","value":{"type":"score","target":{"type":"fixed","name":"#.tr.snout_completed"},"score":"blue.config"},"test":1}},
+          {"type":"entity_properties","entity":"this","predicate":{"type_specific/player":{"advancements":{"blue:tr/blacklist":{"snout":false}}}}}
+        ]}
+      }
+    },
+    "dropped": {
+      "trigger": "thrown_item_picked_up_by_entity",
+      "conditions": {
+        "entity": {"type":"entity_properties","entity":"this","predicate":{
+          "entity_type": "minecraft:piglin",
+          "flags": {
+            "is_baby": false
+          }
+        }},
+        "item": {
+          "items": "minecraft:gold_ingot"
+        },
+        "player": {"type":"all_of","terms":[
+          {"type":"int_value_check","value":{"type":"score","target":{"type":"fixed","name":"#.tr.objective_type"},"score":"blue.config"},"test":2},
+          {"type":"inverted","term":{"type":"int_value_check","value":{"type":"score","target":{"type":"fixed","name":"#.tr.snout_completed"},"score":"blue.config"},"test":1}},
+          {"type":"entity_properties","entity":"this","predicate":{"type_specific/player":{"advancements":{"blue:tr/blacklist":{"snout":false}}}}}
+        ]}
+      }
+    }
+  },
+  "requirements": [
+    [
+      "interact",
+      "dropped"
+    ]
+  ],
+  "rewards": {
+    "function": "blue:tr/tasks/snout_start"
+  }
+}

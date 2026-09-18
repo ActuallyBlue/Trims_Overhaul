@@ -1,7 +1,7 @@
 execute unless block ~ ~1 ~ sand run tag @s remove blue.tr.activate
 execute unless block ~ ~1 ~ sand run return 0
 scoreboard players operation #.link blue.id = @s blue.id
-execute store result score #.temp blue.misc if entity @e[tag=blue.tr.dune.geyser,type=block_display,predicate=blue:shared/id_link]
+execute store result score #.temp blue.misc if entity @e[tag=blue.tr.dune.geyser,type=block_display,predicate=blue:shared/id_link,distance=..32]
 execute if score #.temp blue.misc matches 3.. align xyz run particle smoke ~0.5 ~0.75 ~0.5 0.4 0.6 0.4 0.03 128
 execute if score #.temp blue.misc matches 3.. run kill
 execute if score #.temp blue.misc matches 3.. run return 0

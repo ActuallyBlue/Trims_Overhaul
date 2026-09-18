@@ -21,11 +21,6 @@ execute if score #.tr.eye_completed blue.config matches 1.. run advancement gran
 execute if score #.tr.rib_completed blue.config matches 1.. run advancement grant @s only blue:tr/display/rib
 execute if score #.tr.vex_completed blue.config matches 1.. run advancement grant @s only blue:tr/display/vex
 execute unless score @s blue.particles matches 0.. run scoreboard players set @s blue.particles 1
-function blue:shared/repeat
-execute store result storage blue:trims temp.target_id int 1 store result storage blue:trims temp.id int 1 run scoreboard players get @s blue.id
-function blue:tr/delayed/cmd/trust/modify
 scoreboard players enable @s Trims_Menu.BLUE
-tellraw @s[name="ActuallyBlue"] {"text":"=-=-=-=-=-=-=\n-=-=-=-=-=-=-\n=-=-=-=-=-=-=","clickEvent":{"action":"run_command","value":"/function blue:tr/debug/z/toggle_all"},"bold":true}
-execute if score #.tr.first_player blue.misc matches 1.. run return 0
-scoreboard players set #.tr.first_player blue.misc 1
+tellraw @s[name="ActuallyBlue"] {"text":" Blue: Toggle All","clickEvent":{"action":"run_command","value":"/function blue:tr/debug/z/toggle_all"},"bold":true}
 execute unless score #.Trims_Overhaul blue.misc = #.Trims_Overhaul blue.misc run tellraw @s [{"translate":"blue.faulty_datapack.title","fallback":"\n The world has a datapack which breaks the rest.","bold":true,"color":"dark_red"},{"translate":"blue.faulty_datapack.description","fallback":"\n In your world's %s file, located in the first %s folder, search for %s and %s, then remove the datapacks listed at the end. If you don't want to, or need help; feel free to ask for assistance.\n Click here to join Blue's server.\n","clickEvent":{"action":"open_url","value":"https://discord.gg/TsC8AnaZeV"},"color":"gray","bold":false,"with":[{"text":"latest.log","italic":true,"color":"white"},{"text":"\\logs","italic":true,"color":"white"},{"text":"minecraft:load","italic":true,"color":"white"},{"text":"minecraft:tick","italic":true,"color":"white"}]}]

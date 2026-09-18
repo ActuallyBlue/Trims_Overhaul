@@ -1,0 +1,27 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "placed_block",
+      "conditions": {
+        "player":
+          {
+            "type": "entity_scores",
+            "entity": "this",
+            "scores": {
+              "blue.tr.current_trim": 2
+            }
+          },
+
+        "location":
+          {
+            "type":"match_block",
+            "blocks":"sand"
+          }
+
+      }
+    }
+  },
+  "rewards": {
+    "function": "blue:tr/effects/dune/place"
+  }
+}

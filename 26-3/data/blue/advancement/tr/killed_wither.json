@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "wither"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "blue:tr/inv/mats/killed_wither"
+  }
+}

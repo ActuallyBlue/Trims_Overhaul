@@ -1,0 +1,30 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "type": {
+            "direct_entity": {
+              "entity_type": "minecraft:vindicator",
+              "equipment": {
+                "legs": {
+                  "items": "minecraft:emerald_ore"
+                }
+              }
+            }
+          }
+        },
+        "player":
+          {
+            "type": "random_chance",
+            "chance": 0.4
+          }
+
+      }
+    }
+  },
+  "rewards": {
+    "function": "blue:tr/quests/vex/hit"
+  }
+}

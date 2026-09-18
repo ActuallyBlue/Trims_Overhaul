@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "tame_animal",
+      "conditions": {
+        "player":
+          {
+            "type": "entity_scores",
+            "entity": "this",
+            "scores": {
+              "blue.tr.current_trim": 16
+            }
+          }
+
+      }
+    }
+  },
+  "rewards": {
+    "function": "blue:tr/effects/wild/tame/find"
+  }
+}

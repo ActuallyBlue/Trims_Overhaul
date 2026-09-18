@@ -7,8 +7,8 @@
           {
             "condition": "location_check",
             "predicate": {
-              "structures": "minecraft:pillager_outpost",
-              "structure": "minecraft:pillager_outpost"
+              "structure": "minecraft:pillager_outpost",
+              "structures": "minecraft:pillager_outpost"
             }
           },
           {"condition":"inverted","term":{"condition":"value_check","value":{"type":"score","target":{"type":"fixed","name":"#.tr.vex_completed"},"score":"blue.config"},"range":1}},

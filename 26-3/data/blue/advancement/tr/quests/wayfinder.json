@@ -1,0 +1,26 @@
+{
+  "criteria": {
+    "ancient_city":{"trigger":"location","conditions":{"player":{"type":"entity_properties","entity":"this","predicate":{"location":{"structures":"ancient_city"}}}}},
+    "bastion_remnant":{"trigger":"location","conditions":{"player":{"type":"entity_properties","entity":"this","predicate":{"location":{"structures":"bastion_remnant"}}}}},
+    "buried_treasure":{"trigger":"location","conditions":{"player":{"type":"entity_properties","entity":"this","predicate":{"location":{"structures":"buried_treasure"}}}}},
+    "desert_pyramid":{"trigger":"location","conditions":{"player":{"type":"entity_properties","entity":"this","predicate":{"location":{"structures":"desert_pyramid"}}}}},
+    "end_city":{"trigger":"location","conditions":{"player":{"type":"entity_properties","entity":"this","predicate":{"location":{"structures":"end_city"}}}}},
+    "fortress":{"trigger":"location","conditions":{"player":{"type":"entity_properties","entity":"this","predicate":{"location":{"structures":"fortress"}}}}},
+    "igloo":{"trigger":"location","conditions":{"player":{"type":"entity_properties","entity":"this","predicate":{"location":{"structures":"igloo"}}}}},
+    "jungle_pyramid":{"trigger":"location","conditions":{"player":{"type":"entity_properties","entity":"this","predicate":{"location":{"structures":"jungle_pyramid"}}}}},
+    "mansion":{"trigger":"location","conditions":{"player":{"type":"entity_properties","entity":"this","predicate":{"location":{"structures":"mansion"}}}}},
+    "mineshaft":{"trigger":"location","conditions":{"player":{"type":"entity_properties","entity":"this","predicate":{"location":{"structures":"#mineshaft"}}}}},
+    "monument":{"trigger":"location","conditions":{"player":{"type":"entity_properties","entity":"this","predicate":{"location":{"structures":"monument"}}}}},
+    "nether_fossil":{"trigger":"location","conditions":{"player":{"type":"entity_properties","entity":"this","predicate":{"location":{"structures":"nether_fossil"}}}}},
+    "ocean_ruin":{"trigger":"location","conditions":{"player":{"type":"entity_properties","entity":"this","predicate":{"location":{"structures":"#ocean_ruin"}}}}},
+    "pillager_outpost":{"trigger":"location","conditions":{"player":{"type":"entity_properties","entity":"this","predicate":{"location":{"structures":"pillager_outpost"}}}}},
+    "ruined_portal":{"trigger":"location","conditions":{"player":{"type":"entity_properties","entity":"this","predicate":{"location":{"structures":"#ruined_portal"}}}}},
+    "shipwreck":{"trigger":"location","conditions":{"player":{"type":"entity_properties","entity":"this","predicate":{"location":{"structures":"#shipwreck"}}}}},
+    "stronghold":{"trigger":"location","conditions":{"player":{"type":"entity_properties","entity":"this","predicate":{"location":{"structures":"stronghold"}}}}},
+    "swamp_hut":{"trigger":"location","conditions":{"player":{"type":"entity_properties","entity":"this","predicate":{"location":{"structures":"swamp_hut"}}}}},
+    "trail_ruins":{"trigger":"location","conditions":{"player":{"type":"entity_properties","entity":"this","predicate":{"location":{"structures":"trail_ruins"}}}}},
+    "village":{"trigger":"location","conditions":{"player":{"type":"entity_properties","entity":"this","predicate":{"location":{"structures":"#village"}}}}},
+    "trial_chamber":{"trigger":"location","conditions":{"player":{"type":"entity_properties","entity":"this","predicate":{"location":{"structures":"trial_chambers"}}}}},
+    "abandoned_camp":{"trigger":"location","conditions":{"player":{"type":"entity_properties","entity":"this","predicate":{"location":{"structures":"#abandoned_camp"}}}}}
+  }
+}

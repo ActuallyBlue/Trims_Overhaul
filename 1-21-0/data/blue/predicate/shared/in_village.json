@@ -1,5 +1,6 @@
 {
   "condition": "location_check",
+  "type": "location_check",
   "predicate": {
     "structures": "#minecraft:village"
   }

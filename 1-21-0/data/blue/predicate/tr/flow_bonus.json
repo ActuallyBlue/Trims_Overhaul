@@ -1,0 +1,28 @@
+{
+  "condition": "any_of",
+  "type": "any_of",
+  "terms": [
+    {
+      "condition": "entity_properties",
+      "type": "entity_properties",
+      "entity": "this",
+      "predicate": {
+        "periodic_tick": 3,
+        "location": {
+          "can_see_sky": true
+        }
+      }
+    },
+    {
+      "condition": "entity_properties",
+      "type": "entity_properties",
+      "entity": "this",
+      "predicate": {
+        "periodic_tick": 4,
+        "location": {
+          "can_see_sky": false
+        }
+      }
+    }
+  ]
+}

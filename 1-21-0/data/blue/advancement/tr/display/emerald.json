@@ -4,7 +4,7 @@
           "id": "emerald"
       },
       "title": {"translate":"trim_material.minecraft.emerald"},
-      "description": ["+0.5 ",{"translate":"attribute.name.generic.luck"}],
+      "description": ["+0.5 ",{"translate":"attribute.name.generic.luck","fallback":"%s","with":[{"translate":"attribute.name.luck"}]}],
       "announce_to_chat": false,
       "show_toast": false
   },

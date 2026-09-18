@@ -1,4 +1,4 @@
-execute positioned ~-0.5 ~-0.5 ~-0.5 as @e[dx=0,type=#blue:tr/exchangeable,predicate=!blue:shared/gamemode,tag=!blue.tr.current_tick,limit=1] at @s run function blue:tr/effects/host/exchange/swapable
+execute positioned ~-0.5 ~-0.5 ~-0.5 as @e[dx=0,type=#blue:tr/exchangeable,predicate=!blue:shared/gamemode,tag=!blue.tr.current_tick,limit=1] at @s run function blue:tr/effects/host/exchange/swappable
 execute unless score #.temp blue.misc matches 1.. positioned ^ ^ ^0.5 if entity @s[distance=..16] run function blue:tr/effects/host/exchange/cast
 execute positioned ^ ^ ^-0.25 run particle dust 1 0.6 0.5 0.05 ~ ~-0.2 ~ 0 0 0 0 2 force @a[tag=blue.tr.trusted_player,scores={blue.particles=1..},distance=1..9]
 particle dust 1 0.6 0.5 0.05 ~ ~-0.2 ~ 0 0 0 0 2 force @a[tag=blue.tr.trusted_player,distance=1..9]

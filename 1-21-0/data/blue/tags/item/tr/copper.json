@@ -10,13 +10,6 @@
     {"id":"copper_axe","required":false},
     {"id":"copper_hoe","required":false},
     {"id":"copper_spear","required":false},
-    "copper_block",
-    "waxed_copper_block",
-    "exposed_copper",
-    "waxed_exposed_copper",
-    "weathered_copper",
-    "waxed_weathered_copper",
-    "oxidized_copper",
-    "waxed_oxidized_copper"
+    "#copper"
   ]
 }

@@ -6,24 +6,7 @@ scoreboard players set #.tr.template_clearing blue.config 0
 execute as @a run function blue:tr/inv/untrim/main
 data remove storage blue:trims inventory
 advancement grant @a only blue:tr/inv_checks
-data remove storage blue:trims wayfinder
-data remove storage blue:trims silence
-data remove storage blue:trims shaper
-data remove storage blue:trims raiser
-data remove storage blue:trims sentry
-data remove storage blue:trims spire
-data remove storage blue:trims coast
-data remove storage blue:trims snout
-data remove storage blue:trims ward
-data remove storage blue:trims bolt
-data remove storage blue:trims flow
-data remove storage blue:trims dune
-data remove storage blue:trims wild
-data remove storage blue:trims tide
-data remove storage blue:trims host
-data remove storage blue:trims eye
-data remove storage blue:trims rib
-data remove storage blue:trims vex
+data remove storage blue:trims owners
 data remove storage blue:trims logs
 data remove storage blue:trims temp
 execute as @a run function blue:tr/inv/unequip/attributes
@@ -117,11 +100,11 @@ kill @e[tag=blue.tr.wild.trap]
 kill b163102f-0-0-0-1
 tellraw @a {"translate":"blue.tr.delete_success","fallback":"\nYou have disabled ActuallyBlue's %s datapack, and it has removed most of its data from your world.\n\n - Please confirm the datapack is disabled by confirming it doesn't appear in %s\n - If you wish to re-enable the datapack, just run: %s\n\n   (the `trims...` is a placeholder. Fill in whatever looks correct)","color":"gray","with":[{"translate":"blue.tr.trims_overhaul","fallback":"Trims Overhaul","color":"#3aa56a"},{"text":"/datapack disable \"file/trims...\"","color":"white"},{"text":"/datapack enable \"file/trims...\"","color":"white"}]}
 playsound block.bell.use master @a 0 -128 0 0 0.75 1
-datapack disable "file/CUSTOM_trims_overhaul-MOD-v4.0.0.jar"
-datapack disable "file/CUSTOM_trims_overhaul-DP_RP-v4.0.0.zip"
-datapack disable "file/CUSTOM_trims_overhaul-DP-v4.0.0"
-datapack disable "file/trims_overhaul-MOD-v4.0.0.jar"
-datapack disable "file/trims_overhaul-DP_RP-v4.0.0.zip"
-datapack disable "file/trims_overhaul-DP_RP-v4.0.0"
-datapack disable "file/trims_overhaul-dp-rp-v4.0.0.zip"
-datapack disable "file/trims_overhaul-dp-rp-v4.0.0"
+datapack disable "file/CUSTOM_trims_overhaul-MOD-v4.0.1.jar"
+datapack disable "file/CUSTOM_trims_overhaul-DP_RP-v4.0.1.zip"
+datapack disable "file/CUSTOM_trims_overhaul-DP-v4.0.1"
+datapack disable "file/trims_overhaul-MOD-v4.0.1.jar"
+datapack disable "file/trims_overhaul-DP_RP-v4.0.1.zip"
+datapack disable "file/trims_overhaul-DP_RP-v4.0.1"
+datapack disable "file/trims_overhaul-dp-rp-v4.0.1.zip"
+datapack disable "file/trims_overhaul-dp-rp-v4.0.1"

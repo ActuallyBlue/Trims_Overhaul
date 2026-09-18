@@ -5,7 +5,7 @@ scoreboard players set #.temp0 blue.misc -7412
 execute if predicate blue:shared/is_sneaking run function blue:tr/effects/spire/reversal/release
 scoreboard players reset #.temp0 blue.misc
 execute if score @s blue.tr.secondary_data matches ..300 run return 0
-execute if score @s blue.tr.primary_data matches 25.. run playsound block.beacon.deactivate player @a ~ ~ ~ 2 1.5
+execute if score @s blue.tr.primary_data matches 25.. run playsound block.beacon.deactivate player @a[distance=..40] ~ ~ ~ 2 1.5
 scoreboard players set @s blue.tr.primary_data -50
 scoreboard players reset @s blue.tr.secondary_data
 scoreboard players reset @s blue.tr.fourth_data

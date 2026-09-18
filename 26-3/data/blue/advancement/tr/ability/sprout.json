@@ -1,0 +1,143 @@
+{
+  "criteria": {
+    "wheat": {
+      "trigger": "placed_block",
+      "conditions": {
+        "player": {"type":"entity_properties","entity":"this","predicate":{
+          "equipment": {
+            "mainhand": {
+              "items": "wheat_seeds"
+            }
+          },
+          "flags": {
+            "is_sneaking": true
+          }
+        }},
+        "location":
+          {
+            "type":"match_block",
+            "blocks":"wheat"
+          }
+
+      }
+    },
+    "potato": {
+      "trigger": "placed_block",
+      "conditions": {
+        "player": {"type":"entity_properties","entity":"this","predicate":{
+          "equipment": {
+            "mainhand": {
+              "items": "potato"
+            }
+          },
+          "flags": {
+            "is_sneaking": true
+          }
+        }},
+        "location":
+          {
+            "type":"match_block",
+            "blocks":"potatoes"
+          }
+
+      }
+    },
+    "carrot": {
+      "trigger": "placed_block",
+      "conditions": {
+        "player": {"type":"entity_properties","entity":"this","predicate":{
+          "equipment": {
+            "mainhand": {
+              "items": "carrot"
+            }
+          },
+          "flags": {
+            "is_sneaking": true
+          }
+        }},
+        "location":
+          {
+            "type":"match_block",
+            "blocks":"carrots"
+          }
+
+      }
+    },
+    "beetroot": {
+      "trigger": "placed_block",
+      "conditions": {
+        "player": {"type":"entity_properties","entity":"this","predicate":{
+          "equipment": {
+            "mainhand": {
+              "items": "beetroot_seeds"
+            }
+          },
+          "flags": {
+            "is_sneaking": true
+          }
+        }},
+        "location":
+          {
+            "type":"match_block",
+            "blocks":"beetroots"
+          }
+
+      }
+    },
+    "torchflower": {
+      "trigger": "placed_block",
+      "conditions": {
+        "player": {"type":"entity_properties","entity":"this","predicate":{
+          "equipment": {
+            "mainhand": {
+              "items": "torchflower_seeds"
+            }
+          },
+          "flags": {
+            "is_sneaking": true
+          }
+        }},
+        "location":
+          {
+            "type":"match_block",
+            "blocks":"torchflower_crop"
+          }
+
+      }
+    },
+    "pitcher": {
+      "trigger": "placed_block",
+      "conditions": {
+        "player": {"type":"entity_properties","entity":"this","predicate":{
+          "equipment": {
+            "mainhand": {
+              "items": "pitcher_pod"
+            }
+          },
+          "flags": {
+            "is_sneaking": true
+          }
+        }},
+        "location":
+          {
+            "type":"match_block",
+            "blocks":"pitcher_crop"
+          }
+
+      }
+    }
+  },
+  "requirements": [
+    [
+      "beetroot",
+      "carrot",
+      "potato",
+      "wheat",
+      "torchflower",
+      "pitcher"
+    ]
+  ],
+  "rewards": {
+    "function": "blue:tr/effects/wild/sprout/main"
+  }
+}

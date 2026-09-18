@@ -2,7 +2,7 @@ effect give @s slow_falling 1 0 true
 scoreboard players reset #.temp blue.misc
 execute if entity @s[gamemode=survival] run scoreboard players set #.temp blue.misc -1
 execute if entity @s[gamemode=adventure] run scoreboard players set #.temp blue.misc -2
-execute if dimension the_end run scoreboard players set @s blue.tr.secondary_cooldown 70
+execute if dimension the_end run scoreboard players set @s blue.tr.secondary_cooldown 60
 execute unless dimension the_end run scoreboard players set @s blue.tr.secondary_cooldown 100
 gamemode creative
 tp @s ~ 0 ~
@@ -22,4 +22,4 @@ execute if score #.temp blue.misc matches -2 run gamemode adventure
 playsound entity.phantom.flap player @a[distance=..16] ~ ~ ~ 2 1.5
 playsound entity.phantom.flap player @a[distance=..16] ~ ~ ~ 2 1.5
 playsound entity.phantom.flap player @a[distance=..16] ~ ~ ~ 2 1.5
-execute positioned ~ ~-0.5 ~ run particle cloud ^ ^ ^-0.3 0.1 0.2 0.1 0.05 8
+execute positioned ~ ~0.5 ~ run particle cloud ^ ^ ^-0.3 0.1 0.4 0.1 0.03 6

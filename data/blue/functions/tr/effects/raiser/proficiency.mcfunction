@@ -4,7 +4,7 @@ execute if entity @s[advancements={blue:tr/tags={tutorial_piercer=false}},predic
 execute store result score #.temp blue.misc run xp query @s levels
 execute if score #.temp blue.misc = @s blue.tr.secondary_data run return 0
 scoreboard players operation @s blue.tr.secondary_data = #.temp blue.misc
-particle enchant ~ ~1 ~ 0.3 0.4 0.3 0.5 2
+particle totem_of_undying ~ ~1 ~ 0.3 0.4 0.3 0.1 2
 attribute @s generic.movement_speed modifier remove b163102f-0-5-0-1
 attribute @s generic.attack_speed modifier remove b163102f-0-5-0-1
 attribute @s generic.attack_damage modifier remove b163102f-0-5-0-1

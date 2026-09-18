@@ -10,6 +10,6 @@ execute if score @s blue.tr.primary_data matches 7.. if entity @s[predicate=blue
 execute if score @s blue.tr.primary_data matches ..-1 run function blue:tr/effects/vex/lunge/active
 execute if score @s blue.tr.secondary_data matches 1 run function blue:tr/effects/vex/isolation
 execute if score @s blue.tr.secondary_data matches 1 run return 0
-execute if score @s blue.tr.ambient matches 2 run particle crit ~ ~0.9 ~ 0.25 0.3 0.25 0 1 normal @a[scores={blue.particles=2..}]
-execute if score @s blue.tr.ambient matches 4.. store success score @s blue.tr.ambient run particle crit ~ ~0.9 ~ 0.25 0.3 0.25 0 1 normal @a[scores={blue.particles=1..}]
+execute if score @s blue.tr.ambient matches 2 run particle crit ~ ~0.9 ~ 0.25 0.3 0.25 0 1 normal @a[scores={blue.particles=2..},distance=..64]
+execute if score @s blue.tr.ambient matches 4.. store success score @s blue.tr.ambient run particle crit ~ ~0.9 ~ 0.25 0.3 0.25 0 1 normal @a[scores={blue.particles=1..},distance=..64]
 scoreboard players add @s blue.tr.ambient 1

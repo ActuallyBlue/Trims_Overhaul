@@ -1,0 +1,85 @@
+{
+  "criteria": {
+    "main": {
+      "trigger": "player_killed_entity",
+      "conditions": {
+        "player":
+          {
+            "type": "entity_scores",
+            "entity": "this",
+            "scores": {
+              "blue.tr.current_trim": 13
+            }
+          },
+
+        "killing_blow": {
+          "tags": [
+            {
+              "id": "thorns",
+              "expected": false
+            }
+          ],
+          "direct_entity": {
+            "equipment": {
+              "mainhand": {
+                "items": "#minecraft:axes"
+              }
+            }
+          }
+        },
+        "entity":
+          {
+            "type": "inverted",
+            "term": {
+              "type": "entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "#blue:shared/peaceful"
+              }
+            }
+          }
+
+      }
+    },
+    "fangs": {
+      "trigger": "player_killed_entity",
+      "conditions": {
+        "player":
+          {
+            "type": "entity_scores",
+            "entity": "this",
+            "scores": {
+              "blue.tr.current_trim": 13
+            }
+          },
+
+        "killing_blow": {
+          "direct_entity": {
+            "entity_type": "minecraft:evoker_fangs"
+          }
+        },
+        "entity":
+          {
+            "type": "inverted",
+            "term": {
+              "type": "entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "#blue:shared/peaceful"
+              }
+            }
+          }
+
+      }
+    }
+  },
+  "requirements": [
+    [
+      "fangs",
+      "main"
+    ]
+  ],
+  "rewards": {
+    "function": "blue:tr/effects/vex/kill"
+  }
+}

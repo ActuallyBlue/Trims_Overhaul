@@ -45,6 +45,8 @@
     {"id":"wildflowers","required":false},
     {"id":"sulfur_spike","required":false},
     {"id":"firefly_bush","required":false},
-    {"id":"cactus_flower","required":false}
+    {"id":"cactus_flower","required":false},
+    {"id":"shelf_mushroom","required":false},
+    {"id":"straw_bed","required":false}
   ]
 }

@@ -16,7 +16,8 @@
           "type": {
             "direct_entity": {
               "type": "#arrows"
-            }
+            },
+            "is_direct": false
           }
         }
       }

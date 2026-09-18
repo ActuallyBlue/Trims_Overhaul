@@ -9,8 +9,8 @@ execute if score @s blue.tr.primary_data matches 39 run attribute @s gravity mod
 execute if score @s blue.tr.primary_data matches 63 run tp @s ~ 100 ~
 execute if score @s blue.tr.primary_data matches 63 run tp @s ~ ~ ~
 execute if score @s blue.tr.primary_data matches 63.. run particle poof ~ ~-0.25 ~ 0.2 0 0.2 2 3
-execute if score @s blue.tr.primary_data matches 62.. if predicate {"condition":"any_of","terms":[{"condition":"entity_properties","entity":"this","predicate":{"periodic_tick":3,"location":{"can_see_sky":true}}},{"condition":"entity_properties","entity":"this","predicate":{"periodic_tick":4,"location":{"can_see_sky":false}}}]} anchored eyes run function blue:tr/effects/flow/barrage/spawn
-execute if score @s blue.tr.primary_data matches 62.. if predicate {"condition":"entity_properties","entity":"this","predicate":{"periodic_tick":10}} anchored eyes run function blue:tr/effects/flow/barrage/spawn
+execute if score @s blue.tr.primary_data matches 62.. if predicate blue:tr/flow_bonus anchored eyes run function blue:tr/effects/flow/barrage/spawn
+execute if score @s blue.tr.primary_data matches 62.. if predicate blue:shared/periodic_10 anchored eyes run function blue:tr/effects/flow/barrage/spawn
 execute if score @s blue.tr.primary_data matches 62.. if predicate blue:shared/is_sneaking run tp ~ ~-0.2 ~
 execute if score @s blue.tr.primary_data matches 62.. if predicate blue:shared/jump at @s run tp ~ ~0.15 ~
 particle small_gust ~ ~-3 ~ 0.2 0 0.2 0 1

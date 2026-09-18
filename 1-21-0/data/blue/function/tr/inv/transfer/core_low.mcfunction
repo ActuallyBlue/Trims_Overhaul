@@ -1,4 +1,4 @@
-playsound block.end_portal_frame.fill player @a ~ ~ ~ 1 0.5
+playsound block.end_portal_frame.fill player @a[distance=..20] ~ ~ ~ 1 0.5
 execute if score @s[tag=blue.tr.wayfinder] Trims_Menu.BLUE matches 521 run function blue:tr/inv/transfer/owner/main {trim:wayfinder,translate:"Wayfinder",color:"#F1FFC8"}
 execute if score @s[tag=blue.tr.silence] Trims_Menu.BLUE matches 522 run function blue:tr/inv/transfer/owner/main {trim:silence,translate:"Silence",color:"#3842Cf"}
 execute if score @s[tag=blue.tr.raiser] Trims_Menu.BLUE matches 523 run function blue:tr/inv/transfer/owner/main {trim:raiser,translate:"Raiser",color:"#95B623"}

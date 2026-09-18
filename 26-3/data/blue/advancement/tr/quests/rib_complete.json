@@ -1,0 +1,42 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "player_killed_entity",
+      "conditions": {
+        "entity": {"type":"all_of","terms":[
+          {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+              "entity_type": "minecraft:wither"
+            }
+          },
+          {
+            "type": "inverted",
+            "term": {
+              "type": "int_value_check",
+              "value": {
+                "type": "score",
+                "target": {
+                  "type": "fixed",
+                  "name": "#.tr.rib_completed"
+                },
+                "score": "blue.config"
+              },
+              "test": 1
+            }
+          }
+        ]},
+        "killing_blow": {
+          "direct_entity": {
+            "entity_type": "minecraft:armor_stand",
+            "team": "blue.tr.rib"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "blue:tr/quests/rib_complete"
+  }
+}

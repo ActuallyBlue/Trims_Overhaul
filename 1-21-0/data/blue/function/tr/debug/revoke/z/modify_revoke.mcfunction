@@ -1,0 +1,1 @@
+$execute store success score .temp blue.tr.debug.offline_revoke store success storage blue:trims offline_revoke."$(int)"."$(trim)" byte 1 unless data storage blue:trims offline_revoke."$(int)"{"$(trim)":1b}

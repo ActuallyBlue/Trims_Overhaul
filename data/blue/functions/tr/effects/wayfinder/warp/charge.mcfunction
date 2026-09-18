@@ -10,8 +10,8 @@ execute unless score #x blue.misc = #z blue.misc run return 0
 execute if score @s blue.tr.primary_cooldown matches 1.. run function blue:tr/effects/display_primary_cooldown
 execute if score @s blue.tr.primary_cooldown matches 1.. run return 0
 tag @s add blue.tr.wayfinder.warping
-item replace entity b163102f-0-0-0-100000000 weapon from entity @s weapon.offhand
-execute store success score #.temp blue.misc run data modify storage blue:trims compass set from entity b163102f-0-0-0-100000000 HandItems[0]
+item replace block 200600 2 200600 container.10 from entity @s weapon.offhand
+execute store success score #.temp blue.misc run data modify storage blue:trims compass set from block 200600 2 200600 Items[-1]
 execute if score @s blue.tr.primary_data matches 1.. if score #.temp blue.misc matches 1 run tag @s remove blue.tr.wayfinder.warping
 execute if score @s blue.tr.primary_data matches 1.. if score #.temp blue.misc matches 1 run return 0
 execute unless data storage blue:trims compass{id:"minecraft:compass",tag:{LodestonePos:{}}} unless data storage blue:trims compass{id:"minecraft:recovery_compass"} run return 0

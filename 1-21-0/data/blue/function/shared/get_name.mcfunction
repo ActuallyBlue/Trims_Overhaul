@@ -1,3 +1,3 @@
-loot replace entity b163102f-0-0-0-100000000 weapon loot {pools:[{rolls:1,entries:[{type:item,name:player_head,functions:[{function:fill_player_head,entity:this}]}]}]}
-data modify storage blue:shared player_name set from entity b163102f-0-0-0-100000000 HandItems[0].components.minecraft:profile.name
+loot replace block 200600 2 200600 container.10 loot blue:tr/z/head
+data modify storage blue:shared player_name set from block 200600 2 200600 Items[-1].components.minecraft:profile.name
 function #blue:shared/setup_logs

@@ -1,5 +1,6 @@
 advancement revoke @s only blue:tr/tasks/coast req
 execute if score #.tr.coast_completed blue.config matches 2 unless entity @s[tag=blue.tr.coast] run return 0
+execute if score #.tr.coast_completed blue.config matches 3 if entity @s[tag=blue.tr.coast] run return 0
 execute if score #.tr.require_unlock blue.config matches 1 if entity @s[advancements={blue:tr/tags={unlocked_coast=false}}] run return 0
 execute if score #.tr.limit_owned_trims blue.config matches 1.. if entity @s[advancements={blue:tr/tags={trim_limit=true}}] run return 0
 scoreboard players add @s blue.tr.items_fished 1

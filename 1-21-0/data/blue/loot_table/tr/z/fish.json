@@ -1,0 +1,33 @@
+{
+  "pools": [
+    {
+      "rolls": {
+        "type": "uniform",
+        "min": {
+          "type": "score",
+          "target": {
+            "type": "fixed",
+            "name": "#.temp"
+          },
+          "score": "blue.misc",
+          "scale": 0.005
+        },
+        "max": {
+          "type": "score",
+          "target": {
+            "type": "fixed",
+            "name": "#.temp"
+          },
+          "score": "blue.misc",
+          "scale": 0.1
+        }
+      },
+      "entries": [
+        {
+          "type": "loot_table",
+          "value": "gameplay/fishing/fish"
+        }
+      ]
+    }
+  ]
+}

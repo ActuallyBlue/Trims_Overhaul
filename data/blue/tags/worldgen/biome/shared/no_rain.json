@@ -1,0 +1,8 @@
+{
+  "values": [
+    "#minecraft:is_savanna",
+    "#blue:shared/sandy",
+    {"id":"#c:is_dry/overworld","required":false},
+    {"id":"#c:climate_dry","required":false}
+  ]
+}

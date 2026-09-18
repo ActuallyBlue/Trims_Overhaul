@@ -1,7 +1,7 @@
 {
-  "death.attack.blue.tr.dune.block": "%1$s was engulfed in sand",
-  "death.attack.blue.tr.dune.block.player": "%1$s was buried in sand by %2$s",
-  "death.attack.blue.tr.dune.block.item": "%1$s was buried in sand by %2$s",
+  "death.attack.blue.tr.dune.block": "%1$s was engulfed in %2$s's sand",
+  "death.attack.blue.tr.dune.block.player": "%1$s was engulfed in %2$s's sand",
+  "death.attack.blue.tr.dune.block.item": "%1$s was engulfed in %2$s's sand",
   "death.attack.blue.tr.eye.scare": "%1$s was scared to death by %2$s",
   "death.attack.blue.tr.eye.scare.player": "%1$s was scared to death by %2$s",
   "death.attack.blue.tr.eye.scare.item": "%1$s was scared to death by %2$s using %3$s",

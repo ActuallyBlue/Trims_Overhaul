@@ -1,0 +1,5 @@
+scoreboard players operation #.link blue.id = @s blue.id
+execute if score #.temp blue.misc matches 0 run playsound block.note_block.bell player @a[scores={blue.tr.current_trim=3},predicate=blue:shared/id_link,limit=1] ~ ~ ~ 1 1 0.75
+execute if score #.temp blue.misc matches 0 run title @a[scores={blue.tr.current_trim=3},predicate=blue:shared/id_link,limit=1] actionbar [{"selector":"@a[tag=blue.tr.current_tick,limit=1]","color":"green"},{"translate":"blue.tr.alarm_left","fallback":" has left the Stronghold","color":"dark_green"}]
+execute if score #.temp blue.misc matches 1 run playsound block.note_block.bell player @a[scores={blue.tr.current_trim=3},predicate=blue:shared/id_link,limit=1] ~ ~ ~ 1 0.5 0.8
+execute if score #.temp blue.misc matches 1 run title @a[scores={blue.tr.current_trim=3},predicate=blue:shared/id_link,limit=1] actionbar [{"selector":"@a[tag=blue.tr.current_tick,limit=1]","color":"green"},{"translate":"blue.tr.alarm_enter","fallback":" has entered the Stronghold","color":"dark_green"}]

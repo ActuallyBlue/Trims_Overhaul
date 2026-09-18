@@ -13,7 +13,7 @@
               {
                 "condition": "location_check",
                 "predicate": {
-                  "biomes": "#blue:sandy"
+                  "biomes": "#blue:shared/sandy"
                 }
               },
               {

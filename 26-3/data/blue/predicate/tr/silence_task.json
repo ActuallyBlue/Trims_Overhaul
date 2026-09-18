@@ -1,0 +1,16 @@
+{
+  "type": "random_chance",
+  "chance": {
+    "type": "uniform",
+    "min": 0,
+    "max": {"type":"mul","inputs":[{"type":"from_int","input":{
+      "type": "minecraft:score",
+      "target": {
+        "type": "fixed",
+        "name": "#.temp"
+      },
+      "score": "blue.misc"}},
+               0.01]
+    }
+  }
+}

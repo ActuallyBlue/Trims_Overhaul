@@ -18,7 +18,7 @@ execute if score @s blue.misc matches 5 run particle enchant ~ ~1 ~ 0.1 0.1 0.1 
 execute if score @s blue.misc matches 5 run particle nautilus ~ ~1 ~ 0.1 0.1 0.1 4.9 1200 normal @a[scores={blue.particles=2..}]
 execute if score @s blue.misc matches 5 run particle nautilus ~ ~1 ~ 0.1 0.1 0.1 4.9 700
 execute if score @s blue.misc matches 5 run particle nautilus ~ ~1 ~ 0.1 0.1 0.1 4.9 400 force
-execute if score @s blue.misc matches 35 run stopsound @a master entity.warden.nearby_closest
+execute if score @s blue.misc matches 35 run stopsound @a[distance=..128] master entity.warden.nearby_closest
 execute if score @s blue.misc matches 36 run particle sonic_boom ~ ~ ~ 0.1 0.1 0.1 0 24 force
 execute unless score @s blue.misc matches 44.. run return fail
 stopsound @a[tag=!blue.tr.current_tick,distance=..8] master item.elytra.flying
@@ -28,7 +28,7 @@ schedule function blue:tr/effects/silence/muffle_loop 1t
 scoreboard players set @a[tag=blue.tr.current_tick,limit=1] blue.tr.primary_cooldown 1000
 kill b163102f-0-6-0-1
 summon marker ~ ~ ~ {UUID:[I;-1318907857,6,0,1]}
-execute store result storage blue:trims temp.double double 0.01 run scoreboard players get #.silence.vortex_scale blue.config
+execute store result storage blue:trims temp.float float 0.01 run scoreboard players get #.silence.vortex_scale blue.config
 execute as @e[type=!#blue:shared/no_ai,tag=!blue.tr.current_tick,distance=..9] run function blue:tr/effects/silence/vortex/multiply_damage with storage blue:trims temp
 kill b163102f-0-6-0-1
 tag @a[tag=blue.tr.current_tick,limit=1] remove blue.tr.current_tick
@@ -48,6 +48,6 @@ particle sculk_charge_pop ~ ~0.1 ~ 0.1 0.1 0.1 0.44 100 force
 particle sculk_soul ~ ~0.1 ~ 0.1 0.1 0.1 0.39 300 force
 particle sculk_soul ~ ~0.1 ~ 0.1 0.1 0.1 0.39 500
 execute unless score #.silence.vortex_griefing blue.config matches 1 run return run kill
-summon creeper ~ ~ ~ {Fuse:0s,ignited:1b,ExplosionRadius:4b,DeathLootTable:""}
+summon creeper ~ ~ ~ {Fuse:0s,ignited:1b,ExplosionRadius:4b,DeathLootTable:"",Silent:1b}
 schedule function blue:tr/effects/silence/vortex/sound 1t
 kill

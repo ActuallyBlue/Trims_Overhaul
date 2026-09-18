@@ -1,0 +1,66 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "source_entity": {
+            "entity_type": "player"
+          }
+        },
+        "player": {"type":"all_of","terms":[
+          {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific/player": {
+                "advancements": {
+                  "blue:tr/display/guides/ownership": true
+                }
+              }
+            }
+          },
+          {
+            "type": "entity_scores",
+            "entity": "this",
+            "scores": {
+              "blue.health": {
+                "max": 9
+              }
+            }
+          },
+          {
+            "type": "int_value_check",
+            "test": {
+              "min": 1,
+              "max": 100
+            },
+            "value": {
+              "type": "score",
+              "target": {
+                "type": "fixed",
+                "name": "#.tr.death_transfer_amount"
+              },
+              "score": "blue.config"
+            }
+          },
+          {
+            "type": "int_value_check",
+            "test": 1,
+            "value": {
+              "type": "score",
+              "target": {
+                "type": "fixed",
+                "name": "#.tr.ownership_system"
+              },
+              "score": "blue.config"
+            }
+          }
+        ]}
+      }
+    }
+  },
+  "rewards": {
+    "function": "blue:tr/inv/died/tutorial"
+  }
+}

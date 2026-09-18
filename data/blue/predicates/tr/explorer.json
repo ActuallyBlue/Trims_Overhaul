@@ -25,12 +25,7 @@
       "predicate": {
         "equipment": {
           "mainhand": {
-            "items": [
-              "minecraft:filled_map",
-              "recovery_compass",
-              "compass",
-              "map"
-            ]
+            "tag": "blue:tr/explorer"
           }
         }
       }
@@ -41,12 +36,7 @@
       "predicate": {
         "equipment": {
           "offhand": {
-            "items": [
-              "minecraft:filled_map",
-              "recovery_compass",
-              "compass",
-              "map"
-            ]
+            "tag": "blue:tr/explorer"
           }
         }
       }

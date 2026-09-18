@@ -1,5 +1,5 @@
 scoreboard players add @s blue.misc 1
-kill @s[scores={blue.misc=60..}]
+kill @s[scores={blue.misc=80..}]
 schedule function blue:tr/effects/rib/deflect/loop 1t
 particle small_flame ~ ~0.5 ~ 0.3 0.3 0.3 0.025 5
 particle flame ~ ~0.5 ~ 0.3 0.3 0.3 0.01 4

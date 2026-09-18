@@ -4,7 +4,7 @@
           "id": "copper_ingot"
       },
       "title": [{"translate":"trim_material.minecraft.copper"},"    "],
-      "description": ["+0.02 ",{"translate":"attribute.name.generic.knockback_resistance"}],
+      "description": ["+0.02 ",{"translate":"attribute.name.generic.knockback_resistance","fallback":"%s","with":[{"translate":"attribute.name.knockback_resistance"}]}],
       "announce_to_chat": false,
       "show_toast": false
   },

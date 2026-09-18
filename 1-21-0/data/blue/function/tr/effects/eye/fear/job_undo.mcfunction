@@ -1,3 +1,2 @@
-execute unless entity @a[tag=blue.tr.eye.job,limit=1] run schedule function blue:tr/effects/eye/fear/job_undo 20t
-title @a[tag=blue.tr.eye.job,predicate=!blue:shared/has_blindness] times 20 60 20
+title @a[tag=blue.tr.eye.job,predicate=!blue:shared/has_blindness] reset
 tag @a[tag=blue.tr.eye.job,predicate=!blue:shared/has_blindness] remove blue.tr.eye.job

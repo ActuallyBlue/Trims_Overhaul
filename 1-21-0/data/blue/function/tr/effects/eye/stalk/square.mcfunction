@@ -1,0 +1,17 @@
+particle glow ^ ^ ^50 0.3 0.3 0.3 0 1 force @s
+particle electric_spark ^1.25 ^2.5 ^ 0 0 0 0 1 force @s
+particle electric_spark ^-1.25 ^2.5 ^ 0 0 0 0 1 force @s
+particle electric_spark ^1.25 ^-2.5 ^ 0 0 0 0 1 force @s
+particle electric_spark ^-1.25 ^-2.5 ^ 0 0 0 0 1 force @s
+particle electric_spark ^-2.5 ^1.25 ^ 0 0 0 0 1 force @s
+particle electric_spark ^-2.5 ^-1.25 ^ 0 0 0 0 1 force @s
+particle electric_spark ^2.5 ^1.25 ^ 0 0 0 0 1 force @s
+particle electric_spark ^2.5 ^-1.25 ^ 0 0 0 0 1 force @s
+particle electric_spark ^1 ^1 ^-60 0 0 0 0 1 force @s
+particle electric_spark ^ ^1 ^-60 0 0 0 0 1 force @s
+particle electric_spark ^-1 ^1 ^-60 0 0 0 0 1 force @s
+particle electric_spark ^1 ^-1 ^-60 0 0 0 0 1 force @s
+particle electric_spark ^ ^-1 ^-60 0 0 0 0 1 force @s
+particle electric_spark ^-1 ^-1 ^-60 0 0 0 0 1 force @s
+particle electric_spark ^-1 ^ ^-60 0 0 0 0 1 force @s
+particle electric_spark ^1 ^ ^-60 0 0 0 0 1 force @s

@@ -5,7 +5,7 @@
     "trident",
     "bow",
     "crossbow",
-    "#blue:tr/spears",
-    "mace"
+    "mace",
+    "#spears"
   ]
 }

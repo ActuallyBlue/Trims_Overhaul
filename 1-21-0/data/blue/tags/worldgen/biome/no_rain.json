@@ -1,7 +1,0 @@
-{
-  "values": [
-    "#minecraft:is_savanna",
-    "#blue:sandy",
-    {"id":"#c:is_dry/overworld","required":false}
-  ]
-}

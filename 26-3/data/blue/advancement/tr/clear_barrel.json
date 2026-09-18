@@ -1,0 +1,26 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "location",
+      "conditions": {
+        "player": {"type":"entity_properties","entity":"this","predicate":{
+          "location": {
+            "position": {
+              "x": {
+                "min": 200400,
+                "max": 200800
+              },
+              "z": {
+                "min": 200400,
+                "max": 200800
+              }
+            }
+          }
+        }}
+      }
+    }
+  },
+  "rewards": {
+    "function": "blue:tr/inv/clear_barrel"
+  }
+}

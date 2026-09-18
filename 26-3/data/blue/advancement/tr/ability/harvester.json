@@ -1,0 +1,37 @@
+{
+  "criteria": {
+    "kill": {
+      "trigger": "kill_mob_near_sculk_catalyst",
+      "conditions": {
+        "player": {"type":"all_of","terms":[
+          {
+            "type": "entity_scores",
+            "entity": "this",
+            "scores": {
+              "blue.tr.current_trim": 9
+            }
+          },
+          {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific/player": {
+                "advancements": {
+                  "blue:tr/ability/harvester": {
+                    "delay": true
+                  }
+                }
+              }
+            }
+          }
+        ]}
+      }
+    },
+    "delay": {
+      "trigger": "location"
+    }
+  },
+  "rewards": {
+    "function": "blue:tr/effects/silence/harvester"
+  }
+}

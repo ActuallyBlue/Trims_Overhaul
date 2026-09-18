@@ -1,0 +1,24 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "minecraft:summoned_entity",
+      "conditions": {
+        "player":
+          {
+            "type": "entity_scores",
+            "entity": "this",
+            "scores": {
+              "blue.tr.current_trim": 4
+            }
+          },
+
+        "entity": {"type":"entity_properties","entity":"this","predicate":{
+          "entity_type": "minecraft:iron_golem"
+        }}
+      }
+    }
+  },
+  "rewards": {
+    "function": "blue:tr/effects/host/guardian/created_golem"
+  }
+}

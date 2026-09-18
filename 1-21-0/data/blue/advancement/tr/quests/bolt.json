@@ -12,6 +12,7 @@
             }
           },
           {
+            "clock": "overworld",
             "condition": "time_check",
             "value": {
               "min": 13000,

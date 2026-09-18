@@ -1,11 +1,11 @@
 scoreboard players add @s[tag=blue.tr.eye.fear_visible] blue.tr.fear 20
 tag @s[tag=blue.tr.eye.fear_visible] remove blue.tr.eye.fear_visible
 scoreboard players set @s[scores={blue.tr.fear=..19}] blue.tr.fear 20
-execute store result score #.temp blue.misc store result score #.val blue.misc run scoreboard players remove @s blue.tr.fear 20
-scoreboard players operation #.val blue.misc *= #10000 blue.misc
+execute store result score #.temp blue.misc store result score #.temp0 blue.misc run scoreboard players remove @s blue.tr.fear 20
+scoreboard players operation #.temp0 blue.misc *= #10000 blue.misc
 scoreboard players add #.temp blue.misc 1000
-scoreboard players operation #.val blue.misc /= #.temp blue.misc
-execute unless predicate {condition:"random_chance",chance:{min:0,max:{type:"score",target:{type:"fixed",name:"#.val"},score:"blue.misc",scale:0.0001}}} run return fail
+scoreboard players operation #.temp0 blue.misc /= #.temp blue.misc
+execute unless predicate blue:tr/fear_chance run return fail
 scoreboard players operation #.temp0 blue.misc = @s blue.tr.fear
 scoreboard players operation #.temp0 blue.misc /= #10 blue.misc
 scoreboard players operation @s blue.tr.fear -= #.temp0 blue.misc

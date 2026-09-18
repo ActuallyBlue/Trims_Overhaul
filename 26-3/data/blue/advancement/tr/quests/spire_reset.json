@@ -1,0 +1,27 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "fall_from_height",
+      "conditions": {
+        "player": {"type":"entity_properties","entity":"this","predicate":{
+          "stepping_on": {
+            "block": {
+              "blocks": "end_stone"
+            }
+          },
+          "type_specific/player": {
+            "advancements": {
+              "blue:tr/quests/spire_crystals": {
+                "1": true,
+                "8": false
+              }
+            }
+          }
+        }}
+      }
+    }
+  },
+  "rewards": {
+    "function": "blue:tr/quests/spire_reset"
+  }
+}

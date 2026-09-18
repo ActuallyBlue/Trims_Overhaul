@@ -1,2 +1,2 @@
 advancement revoke @s only blue:tr/ability/harvester
-execute rotated ~ 0 run loot spawn ^ ^0.5 ^1.5 loot {pools:[{rolls:{type:"score",target:{type:"fixed",name:"#.silence.max_shards"},score:"blue.config"},entries:[{type:"empty"},{type:"item",name:"echo_shard",quality:2}]}]}
+execute rotated ~ 0 run loot spawn ^ ^0.5 ^1.5 loot blue:tr/z/harvester

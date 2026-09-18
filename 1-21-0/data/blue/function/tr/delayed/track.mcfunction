@@ -1,18 +1,18 @@
-execute if entity @s[tag=blue.tr.trim.sentry] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.sentry] eyes run return run particle dust{color:[0.29f,0.53f,0.36f],scale:0.25} ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.coast] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.coast] eyes run return run particle dust{color:[0.76f,0.78f,0.53f],scale:0.25} ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.snout] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.snout] eyes run return run particle dust{color:[0.95f,0.69f,0.1f],scale:0.25} ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.ward] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.ward] eyes run return run particle dust{color:[0.36f,0.44f,0.68f],scale:0.25} ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.host] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.host] eyes run return run particle dust{color:[0.64f,0.27f,0.27f],scale:0.25} ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.silence] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.silence] eyes run return run particle dust{color:[0.22f,0.26f,0.81f],scale:0.25} ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.raiser] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.raiser] eyes run return run particle dust{color:[0.58f,0.71f,0.14f],scale:0.09} ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.spire] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.spire] eyes run return run particle dust{color:[0.75f,0.13f,0.78f],scale:0.25} ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.dune] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.dune] eyes run return run particle dust{color:[0.91f,0.77f,0.28f],scale:0.25} ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.rib] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.rib] eyes run return run particle dust{color:[0.9f,0.28f,0.29f],scale:0.25} ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.wayfinder] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.wayfinder] eyes run return run particle dust{color:[0.95f,1f,0.78f],scale:0.25} ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.shaper] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.shaper] eyes run return run particle dust{color:[0.56f,0.56f,0.56f],scale:0.25} ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.wild] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.wild] eyes run return run particle dust{color:[0f,0.84f,0.16f],scale:0.25} ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.tide] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.tide] eyes run return run particle dust{color:[0.1f,0.61f,0.87f],scale:0.25} ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.eye] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.eye] eyes run return run particle dust{color:[0.12f,0.54f,0.27f],scale:0.25} ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.vex] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.vex] eyes run return run particle dust{color:[0.81f,0.78f,0.65f],scale:0.25} ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.bolt] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.bolt] eyes run return run particle dust{color:[0.71f,0.36f,0.1f],scale:0.25} ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
-execute if entity @s[tag=blue.tr.trim.flow] anchored eyes rotated ~ 0 facing entity @a[tag=blue.tr.flow] eyes run particle dust{color:[0.52f,0.69f,0.77f],scale:0.25} ^ ^-0.5 ^0.7 0 0 0 0 5 normal @s
+execute if entity @s[tag=blue.tr.trim.sentry] facing entity @p[tag=blue.tr.sentry] eyes rotated ~ 0 run return run particle dust{color:[0.29f,0.53f,0.36f],scale:0.25} ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.coast] facing entity @p[tag=blue.tr.coast] eyes rotated ~ 0 run return run particle dust{color:[0.76f,0.78f,0.53f],scale:0.25} ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.snout] facing entity @p[tag=blue.tr.snout] eyes rotated ~ 0 run return run particle dust{color:[0.95f,0.69f,0.1f],scale:0.25} ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.ward] facing entity @p[tag=blue.tr.ward] eyes rotated ~ 0 run return run particle dust{color:[0.36f,0.44f,0.68f],scale:0.25} ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.host] facing entity @p[tag=blue.tr.host] eyes rotated ~ 0 run return run particle dust{color:[0.64f,0.27f,0.27f],scale:0.25} ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.silence] facing entity @p[tag=blue.tr.silence] eyes rotated ~ 0 run return run particle dust{color:[0.22f,0.26f,0.81f],scale:0.25} ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.raiser] facing entity @p[tag=blue.tr.raiser] eyes rotated ~ 0 run return run particle dust{color:[0.58f,0.71f,0.14f],scale:0.09} ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.spire] facing entity @p[tag=blue.tr.spire] eyes rotated ~ 0 run return run particle dust{color:[0.75f,0.13f,0.78f],scale:0.25} ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.dune] facing entity @p[tag=blue.tr.dune] eyes rotated ~ 0 run return run particle dust{color:[0.91f,0.77f,0.28f],scale:0.25} ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.rib] facing entity @p[tag=blue.tr.rib] eyes rotated ~ 0 run return run particle dust{color:[0.9f,0.28f,0.29f],scale:0.25} ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.wayfinder] facing entity @p[tag=blue.tr.wayfinder] eyes rotated ~ 0 run return run particle dust{color:[0.95f,1f,0.78f],scale:0.25} ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.shaper] facing entity @p[tag=blue.tr.shaper] eyes rotated ~ 0 run return run particle dust{color:[0.56f,0.56f,0.56f],scale:0.25} ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.wild] facing entity @p[tag=blue.tr.wild] eyes rotated ~ 0 run return run particle dust{color:[0f,0.84f,0.16f],scale:0.25} ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.tide] facing entity @p[tag=blue.tr.tide] eyes rotated ~ 0 run return run particle dust{color:[0.1f,0.61f,0.87f],scale:0.25} ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.eye] facing entity @p[tag=blue.tr.eye] eyes rotated ~ 0 run return run particle dust{color:[0.12f,0.54f,0.27f],scale:0.25} ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.vex] facing entity @p[tag=blue.tr.vex] eyes rotated ~ 0 run return run particle dust{color:[0.81f,0.78f,0.65f],scale:0.25} ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.bolt] facing entity @p[tag=blue.tr.bolt] eyes rotated ~ 0 run return run particle dust{color:[0.71f,0.36f,0.1f],scale:0.25} ^ ^0.7 ^0.7 0 0 0 0 5 force @s
+execute if entity @s[tag=blue.tr.trim.flow] facing entity @p[tag=blue.tr.flow] eyes rotated ~ 0 run particle dust{color:[0.52f,0.69f,0.77f],scale:0.25} ^ ^0.7 ^0.7 0 0 0 0 5 force @s

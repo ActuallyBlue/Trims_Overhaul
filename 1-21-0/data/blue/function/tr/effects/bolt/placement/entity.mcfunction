@@ -1,7 +1,7 @@
 scoreboard players add @s blue.misc 1
 schedule function blue:tr/effects/bolt/placement/loop 1t
 function blue:tr/delayed/cmd/trust/define/main
-execute if predicate [{condition:"random_chance",chance:0.5},{condition:"entity_properties",entity:"this",predicate:{periodic_tick:10}}] positioned ~-1 ~-1 ~-1 as @a[dx=2,dy=2,dz=2,tag=!blue.tr.trusted_player] at @s run function blue:tr/effects/bolt/zap
+execute if predicate blue:tr/zap positioned ~-1.5 ~-1.5 ~-1.5 as @a[dx=2,dy=2,dz=2,tag=!blue.tr.trusted_player] at @s run function blue:tr/effects/bolt/zap
 tag @a[tag=blue.tr.trusted_player] remove blue.tr.trusted_player
 execute unless score @s blue.misc matches 60.. if block ~ ~ ~ #blue:shared/copper_blocks run return fail
 scoreboard players operation #.link blue.id = @s blue.id

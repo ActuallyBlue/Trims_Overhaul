@@ -1,4 +1,5 @@
 playsound ui.button.click player @s 0 -128 0 0 2 0.75
+advancement grant @s[advancements={blue:tr/display/guides/setting_note=false}] only blue:tr/display/guides/setting_note
 tellraw @s {"text":"-- -- -- -- -- -- -- -- -- -- -- --","color":"gray"}
 scoreboard players set #.temp blue.misc -123
 function blue:tr/settings/objective_type

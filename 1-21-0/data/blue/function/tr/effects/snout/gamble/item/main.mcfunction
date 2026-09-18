@@ -15,4 +15,5 @@ execute if score #.temp0 blue.misc matches 1.. run tag @s add blue.tr.gamble.wit
 execute if score #.temp blue.misc matches 1.. run function blue:tr/effects/snout/gamble/throw/entity
 scoreboard players operation @s blue.id = #.link blue.id
 tag @s add blue.tr.gamble.item
+scoreboard players set #.tr.entity_exists blue.misc 1
 tag @s add blue.tr.entity

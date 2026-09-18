@@ -1,3 +1,3 @@
 execute at @a[tag=blue.tr.mats.amethyst,tag=!blue.tr.trim.spire,gamemode=!spectator] run particle dust_color_transition{from_color:[0.5f,0f,0.7f],scale:1,to_color:[0.8f,0f,0.8f]} ~ ~0.8 ~ 0.3 0.3 0.3 0 1
-execute at @a[tag=blue.tr.mats.amethyst,tag=blue.tr.trim.spire,gamemode=!spectator] run particle dust_color_transition{from_color:[0.5f,0f,0.7f],scale:1,to_color:[0.8f,0f,0.8f]} ~ ~0.8 ~ 0.2 0.3 0.2 0 1
+execute at @a[tag=blue.tr.mats.amethyst,tag=blue.tr.trim.spire,gamemode=!spectator] run particle dust_color_transition{from_color:[0.5f,0f,0.7f],scale:0.8,to_color:[0.8f,0f,0.8f]} ~ ~0.8 ~ 0.2 0.3 0.2 0 1
 execute if entity @a[tag=blue.tr.mats.amethyst,limit=1] run schedule function blue:tr/delayed/amethyst 2t

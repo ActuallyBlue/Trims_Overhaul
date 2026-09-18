@@ -1,5 +1,4 @@
 data modify storage blue:trims inventory set from entity @s Inventory
-execute if data storage blue:trims inventory[{tag:{blue:trim}}] run function blue:tr/inv/templates/update_data
 execute if data storage blue:trims inventory[{id:"minecraft:wayfinder_armor_trim_smithing_template"}] run function blue:tr/inv/templates/wayfinder
 execute if data storage blue:trims inventory[{id:"minecraft:silence_armor_trim_smithing_template"}] run function blue:tr/inv/templates/silence
 execute if data storage blue:trims inventory[{id:"minecraft:shaper_armor_trim_smithing_template"}] run function blue:tr/inv/templates/shaper

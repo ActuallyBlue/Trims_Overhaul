@@ -1,0 +1,56 @@
+{
+  "criteria": {
+    "wind_burst": {
+      "trigger": "player_hurt_entity",
+      "conditions": {
+        "player": {"type":"entity_properties","entity":"this","predicate":{
+          "flags": {
+            "is_flying": false
+          },
+          "equipment": {
+            "mainhand": {
+              "items": "mace",
+              "predicates": {
+                "minecraft:enchantments": [
+                  {
+                    "enchantments": "minecraft:wind_burst"
+                  }
+                ]
+              }
+            }
+          },
+          "movement": {
+            "fall_distance": {
+              "min": 1.5
+            }
+          }
+        }}
+      }
+    },
+    "wind_charge": {
+      "trigger": "fall_from_height",
+      "conditions": {
+        "player":
+          {
+            "type": "inverted",
+            "term": {
+              "type": "location_check",
+              "offsetY": -1,
+              "predicate": {
+                "block": {
+                  "blocks": "#blue:shared/passable"
+                }
+              }
+            }
+          }
+
+      }
+    }
+  },
+  "requirements": [
+    [
+      "wind_charge",
+      "wind_burst"
+    ]
+  ]
+}

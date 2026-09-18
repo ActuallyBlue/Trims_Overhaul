@@ -13,9 +13,9 @@ execute if data storage blue:trims compass{id:"minecraft:compass"} store result 
 execute if data storage blue:trims temp.warp{LodestoneDimension:"minecraft:overworld"} in overworld summon marker run function blue:tr/effects/wayfinder/warp/marker
 execute if data storage blue:trims temp.warp{LodestoneDimension:"minecraft:the_end"} in the_end summon marker run function blue:tr/effects/wayfinder/warp/marker
 execute if data storage blue:trims temp.warp{LodestoneDimension:"minecraft:the_nether"} in the_nether summon marker run function blue:tr/effects/wayfinder/warp/marker
-execute if data storage blue:trims compass{id:"minecraft:compass"} run playsound block.portal.travel player @a ~ ~ ~ 0.4 0.78
+execute if data storage blue:trims compass{id:"minecraft:compass"} run playsound block.portal.travel player @a[distance=..20] ~ ~ ~ 0.4 0.78
 execute if data storage blue:trims compass{id:"minecraft:compass"} run effect give @s darkness 12 100 true
-execute unless data storage blue:trims compass{id:"minecraft:compass"} run playsound block.portal.travel player @a ~ ~ ~ 0.4 0.68
-execute unless data storage blue:trims compass{id:"minecraft:compass"} run playsound block.sculk_shrieker.shriek player @a ~ ~ ~ 0.4 0.5
+execute unless data storage blue:trims compass{id:"minecraft:compass"} run playsound block.portal.travel player @a[distance=..20] ~ ~ ~ 0.4 0.68
+execute unless data storage blue:trims compass{id:"minecraft:compass"} run playsound block.sculk_shrieker.shriek player @a[distance=..20] ~ ~ ~ 0.4 0.5
 execute unless data storage blue:trims compass{id:"minecraft:compass"} run effect give @s darkness 14 100 true
 data remove storage blue:trims temp.warp

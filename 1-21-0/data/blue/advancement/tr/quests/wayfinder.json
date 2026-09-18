@@ -20,6 +20,7 @@
     "swamp_hut":{"trigger":"location","conditions":{"player":{"location":{"structures":"swamp_hut"}}}},
     "trail_ruins":{"trigger":"location","conditions":{"player":{"location":{"structures":"trail_ruins"}}}},
     "village":{"trigger":"location","conditions":{"player":{"location":{"structures":"#village"}}}},
-    "trial_chamber":{"trigger":"location","conditions":{"player":{"location":{"structures":"trial_chambers"}}}}
+    "trial_chamber":{"trigger":"location","conditions":{"player":{"location":{"structures":"trial_chambers"}}}},
+    "abandoned_camp":{"trigger":"impossible"}
   }
 }

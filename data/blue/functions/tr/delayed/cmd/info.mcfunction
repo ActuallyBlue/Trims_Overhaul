@@ -5,7 +5,7 @@ execute if score #.temp Trims_Menu.BLUE matches 50 run tellraw @s [{"text":"-- -
 execute if score #.temp Trims_Menu.BLUE matches 50 run return 0
 execute store success score #.temp0 blue.misc if entity @s[tag=!blue.tr.trim.wayfinder,tag=!blue.tr.trim.silence,tag=!blue.tr.trim.sentry,tag=!blue.tr.trim.raiser,tag=!blue.tr.trim.shaper,tag=!blue.tr.trim.spire,tag=!blue.tr.trim.coast,tag=!blue.tr.trim.snout,tag=!blue.tr.trim.dune,tag=!blue.tr.trim.wild,tag=!blue.tr.trim.tide,tag=!blue.tr.trim.host,tag=!blue.tr.trim.ward,tag=!blue.tr.trim.rib,tag=!blue.tr.trim.vex,tag=!blue.tr.trim.eye]
 execute if score #.temp0 blue.misc matches 1 run playsound ui.button.click player @s 0 -128 0 0 0.75 1
-execute if score #.temp0 blue.misc matches 1 run tellraw @s [{"text":"- ","color":"dark_gray"},{"translate":"blue.tr.no_equipped_trim","fallback":"You don't have a trim equipped","color":"gray"}]
+execute if score #.temp0 blue.misc matches 1 run tellraw @s [{"text":"- ","color":"dark_gray"},{"translate":"blue.tr.no_equipped_trim","fallback":"You don't have a trim set equipped","color":"gray"}]
 execute if score #.temp0 blue.misc matches 1 run return 0
 execute if score #.temp0 blue.misc matches 0 unless score #.tr.ownership_system blue.config matches 0 unless score @s blue.tr.current_trim matches 1.. run playsound ui.button.click player @s 0 -128 0 0 0.75 1
 execute if score #.temp0 blue.misc matches 0 unless score #.tr.ownership_system blue.config matches 0 unless score @s blue.tr.current_trim matches 1.. run tellraw @s [{"text":"- ","color":"dark_gray"},{"translate":"blue.tr.not_trim_owner","fallback":"You aren't the owner of this trim","color":"gray"}]

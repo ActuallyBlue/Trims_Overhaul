@@ -5,7 +5,7 @@
          "id": "structure_void"
       },
       "title": {"translate":"blue.tr.adv.q5.title","fallback":"Trim Doesn't Work"},
-      "description": {"translate":"blue.tr.adv.q5.desc","fallback":"Make sure you're wearing the full set with it enabled as its owner. Check both in the main menu"},
+      "description": {"translate":"blue.tr.adv.q5.desc","fallback":"Confirm you haven't disabled your abilities through the main menu, and that you own it if that system is enabled."},
       "announce_to_chat": false,
       "show_toast": false
   },

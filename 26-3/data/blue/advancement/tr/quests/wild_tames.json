@@ -1,0 +1,109 @@
+{
+  "criteria": {
+    "cat": {
+      "trigger": "tame_animal",
+      "conditions": {
+        "entity": {"type":"entity_properties","entity":"this","predicate":{
+          "entity_type": "minecraft:cat"
+        }}
+      }
+    },
+    "wolf": {
+      "trigger": "tame_animal",
+      "conditions": {
+        "entity": {"type":"entity_properties","entity":"this","predicate":{
+          "entity_type": "minecraft:wolf"
+        }}
+      }
+    },
+    "parrot": {
+      "trigger": "tame_animal",
+      "conditions": {
+        "entity": {"type":"entity_properties","entity":"this","predicate":{
+          "entity_type": "minecraft:parrot"
+        }}
+      }
+    },
+    "horse": {
+      "trigger": "tame_animal",
+      "conditions": {
+        "entity": {"type":"entity_properties","entity":"this","predicate":{
+          "entity_type": "minecraft:horse"
+        }}
+      }
+    },
+    "donkey": {
+      "trigger": "tame_animal",
+      "conditions": {
+        "entity": {"type":"entity_properties","entity":"this","predicate":{
+          "entity_type": "minecraft:donkey"
+        }}
+      }
+    },
+    "mule": {
+      "trigger": "tame_animal",
+      "conditions": {
+        "entity": {"type":"entity_properties","entity":"this","predicate":{
+          "entity_type": "minecraft:mule"
+        }}
+      }
+    },
+    "camel": {
+      "trigger": "tame_animal",
+      "conditions": {
+        "entity": {"type":"entity_properties","entity":"this","predicate":{
+          "entity_type": "minecraft:camel"
+        }}
+      }
+    },
+    "llama": {
+      "trigger": "tame_animal",
+      "conditions": {
+        "entity": {"type":"entity_properties","entity":"this","predicate":{
+          "entity_type": "minecraft:llama"
+        }}
+      }
+    },
+    "trader_llama": {
+      "trigger": "tame_animal",
+      "conditions": {
+        "entity": {"type":"entity_properties","entity":"this","predicate":{
+          "entity_type": "minecraft:trader_llama"
+        }}
+      }
+    },
+    "skeleton_horse": {
+      "trigger": "tame_animal",
+      "conditions": {
+        "entity": {"type":"entity_properties","entity":"this","predicate":{
+          "entity_type": "minecraft:skeleton_horse"
+        }}
+      }
+    },
+    "zombie_horse": {
+      "trigger": "tame_animal",
+      "conditions": {
+        "entity": {"type":"entity_properties","entity":"this","predicate":{
+          "entity_type": "minecraft:zombie_horse"
+        }}
+      }
+    },
+    "non_vanilla": {
+      "trigger": "tame_animal",
+      "conditions": {
+        "entity":
+          {
+            "type": "inverted",
+            "term": {
+              "type": "entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "#blue:shared/peaceful"
+              }
+            }
+          }
+
+      }
+    }
+  }
+}

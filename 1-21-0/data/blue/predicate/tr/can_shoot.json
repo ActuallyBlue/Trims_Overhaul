@@ -1,6 +1,7 @@
 [
   {
     "condition": "entity_properties",
+    "type": "entity_properties",
     "entity": "this",
     "predicate": {
       "equipment": {
@@ -15,12 +16,15 @@
   },
   {
     "condition": "reference",
+    "type": "reference",
     "name": "blue:shared/is_sneaking"
   },
   {
     "condition": "inverted",
+    "type": "inverted",
     "term": {
       "condition": "entity_properties",
+      "type": "entity_properties",
       "entity": "this",
       "predicate": {
         "equipment": {

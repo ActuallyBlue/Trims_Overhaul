@@ -1,3 +1,6 @@
+$execute if items entity @s container.* *[trim~{pattern:$(trim)}] run return fail
+$execute if items entity @s armor.* *[trim~{pattern:$(trim)}] run return fail
+$execute if items entity @s container.* $(trim)_armor_trim_smithing_template run return fail
 $scoreboard players operation #.template_loot blue.misc = #.$(trim)_stored blue.misc
 $loot spawn ~ ~0.5 ~ loot blue:tr/$(trim)
 scoreboard players set #.template_loot blue.misc 1
