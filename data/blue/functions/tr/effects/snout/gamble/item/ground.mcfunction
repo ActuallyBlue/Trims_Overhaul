@@ -7,6 +7,6 @@ ride @e[tag=blue.tr.gamble.display,predicate=!blue:shared/has_vehicle,type=text_
 schedule function blue:tr/effects/snout/gamble/item/display 1t
 data merge entity @s {PickupDelay:32767s,Age:-32768s,Health:32767s}
 particle wax_on ~ ~0.25 ~ 0 0 0 3 8
-tag @s add blue.tr.ground
+tag @s add blue.tr.gamble.ground
 execute on origin unless predicate blue:shared/in_bastion run return 0
 scoreboard players set @s blue.misc 32

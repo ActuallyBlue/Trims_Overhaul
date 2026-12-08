@@ -1,0 +1,7 @@
+{
+  "condition": "location_check",
+  "predicate": {
+    "structure": "minecraft:trail_ruins",
+    "structures": "minecraft:trail_ruins"
+  }
+}

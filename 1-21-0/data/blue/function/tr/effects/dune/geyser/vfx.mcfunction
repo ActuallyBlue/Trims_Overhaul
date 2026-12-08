@@ -5,7 +5,7 @@ execute unless score @s blue.tr.ambient matches 2..10 unless score @s blue.tr.am
 execute store result storage blue:trims temp.id int 1 run scoreboard players operation #.link blue.id = @s blue.id
 execute as @a[distance=..64] run function blue:tr/delayed/cmd/trust/define/player
 execute unless block ~ ~ ~ #blue:shared/passable run return run function blue:tr/effects/dune/geyser/quiet_vfx
-execute unless score @s blue.tr.ambient matches 2..10 unless score @s blue.tr.ambient matches 12.. positioned ~-1.5 ~ ~-1.5 as @a[tag=!blue.tr.trusted_player,dx=2,dy=3,dz=2] run damage @s 7 blue:tr/fire by @a[scores={blue.tr.current_trim=2},predicate=blue:shared/id_link,limit=1]
+execute unless score @s blue.tr.ambient matches 2..10 unless score @s blue.tr.ambient matches 12.. positioned ~-1.5 ~ ~-1.5 as @a[tag=!blue.tr.trusted_player,dx=2,dy=3,dz=2] run damage @s 6 blue:tr/fire by @a[scores={blue.tr.current_trim=2},predicate=blue:shared/id_link,limit=1]
 execute unless score @s blue.tr.ambient matches 2..10 unless score @s blue.tr.ambient matches 12.. run playsound block.lava.pop player @a[tag=!blue.tr.trusted_player,distance=..24] ~ ~0.25 ~ 0.8 0.8
 particle flame ~ ~0.6 ~ 0.14 1.2 0.14 0.001 8 normal @a[tag=!blue.tr.trusted_player,distance=..64]
 particle flame ~ ~0.3 ~ 0.17 0.3 0.17 0.005 4 normal @a[tag=!blue.tr.trusted_player,scores={blue.particles=1..},distance=..64]

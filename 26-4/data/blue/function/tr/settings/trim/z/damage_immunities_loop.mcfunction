@@ -1,0 +1,4 @@
+execute unless score #.tr.damage_immunities blue.config matches 1 run return run item modify entity @s armor.body {type:set_enchantments,enchantments:{"blue:tr/immunity":0}}
+execute as @a[scores={blue.tr.current_trim=3..18}] unless items entity @s armor.body * run item replace entity @s armor.body with bundle[equippable={slot:body,swappable:false,equip_sound:"block.fungus.fall"},enchantments={"blue:tr/immunity":1,"binding_curse":1,"vanishing_curse":1},custom_data={blue:{tr:{damage_immunity:1b}}}]
+execute as @a[scores={blue.tr.current_trim=3..18}] unless items entity @s armor.body *[enchantments~[{enchantments:"blue:tr/immunity"}]] run item modify entity @s armor.body {type:set_enchantments,enchantments:{"blue:tr/immunity":1}}
+schedule function blue:tr/settings/trim/z/damage_immunities_loop 5s

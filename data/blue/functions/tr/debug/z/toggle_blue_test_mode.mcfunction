@@ -13,4 +13,5 @@ execute as ActuallyBlue if predicate blue:shared/is_sneaking at @s positioned ^ 
 execute as ActuallyBlue unless predicate blue:shared/is_sneaking at @s positioned ^ ^ ^6 run data modify storage blue:trims temp.debug_mode set from entity @e[tag=!blue.debug.display,sort=nearest,limit=1] Tags
 execute store result score #.temp blue.misc run data get storage blue:trims temp.debug_mode
 data modify entity b163102f-0-9-0-1 text set value '{"storage":"blue:trims","nbt":"temp.debug_mode","extra":[" - ",{"score":{"name":"#.temp","objective":"blue.misc"}}]}'
+data remove storage blue:trims temp.debug_mode
 tag @e[tag=b.no_tags] remove b.no_tags

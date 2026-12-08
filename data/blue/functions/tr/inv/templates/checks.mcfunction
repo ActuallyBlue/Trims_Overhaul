@@ -1,4 +1,6 @@
 data modify storage blue:trims inventory set from entity @s Inventory
+execute if data storage blue:trims inventory[{tag:{blue:{trim:true}}}] run function blue:tr/inv/templates/update_data
+scoreboard players set #.objective_temp blue.misc 2
 execute if data storage blue:trims inventory[{id:"minecraft:wayfinder_armor_trim_smithing_template"}] run function blue:tr/inv/templates/wayfinder
 execute if data storage blue:trims inventory[{id:"minecraft:silence_armor_trim_smithing_template"}] run function blue:tr/inv/templates/silence
 execute if data storage blue:trims inventory[{id:"minecraft:shaper_armor_trim_smithing_template"}] run function blue:tr/inv/templates/shaper
@@ -15,9 +17,10 @@ execute if data storage blue:trims inventory[{id:"minecraft:host_armor_trim_smit
 execute if data storage blue:trims inventory[{id:"minecraft:eye_armor_trim_smithing_template"}] run function blue:tr/inv/templates/eye
 execute if data storage blue:trims inventory[{id:"minecraft:rib_armor_trim_smithing_template"}] run function blue:tr/inv/templates/rib
 execute if data storage blue:trims inventory[{id:"minecraft:vex_armor_trim_smithing_template"}] run function blue:tr/inv/templates/vex
+scoreboard players set #.objective_temp blue.misc 0
 execute if score #.tr.template_clearing blue.config matches 0 run advancement revoke @s only blue:tr/has_template req
 execute if score #.tr.template_clearing blue.config matches 0 run return 0
-data remove storage blue:trims inventory[{tag:{blue:{trim:1b}}}]
+data remove storage blue:trims inventory[{tag:{blue:{tr:{template:1b}}}}]
 execute if entity @s[tag=blue.tr.wayfinder] if data storage blue:trims inventory[{id:"minecraft:wayfinder_armor_trim_smithing_template"}] unless score #.tr.template_clearing blue.config matches 2 store result score #.slot blue.misc run data get storage blue:trims inventory[{id:"minecraft:wayfinder_armor_trim_smithing_template"}].Slot
 execute if entity @s[tag=blue.tr.silence] if data storage blue:trims inventory[{id:"minecraft:silence_armor_trim_smithing_template"}] unless score #.tr.template_clearing blue.config matches 2 store result score #.slot blue.misc run data get storage blue:trims inventory[{id:"minecraft:silence_armor_trim_smithing_template"}].Slot
 execute if entity @s[tag=blue.tr.shaper] if data storage blue:trims inventory[{id:"minecraft:shaper_armor_trim_smithing_template"}] unless score #.tr.template_clearing blue.config matches 2 store result score #.slot blue.misc run data get storage blue:trims inventory[{id:"minecraft:shaper_armor_trim_smithing_template"}].Slot

@@ -1,0 +1,1 @@
+tag @a[tag=blue.tr.eye.scared] remove blue.tr.eye.scared

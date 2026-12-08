@@ -4,7 +4,7 @@
           "id": "bolt_armor_trim_smithing_template"
       },
       "title": {"translate":"trim_pattern.minecraft.bolt"},
-      "description": {"translate":"blue.tr.adv.bolt.desc","fallback":"Builders who learn to guide copper and currents alike can shape the world to be their own"},
+      "description": {"translate":"blue.tr.adv.bolt_description","fallback":"Beneath the night sky, the Creator's song awakened the Chamber's copper, its charge lingering long after the storm's passage."},
       "announce_to_chat": false,
       "show_toast": false
   },

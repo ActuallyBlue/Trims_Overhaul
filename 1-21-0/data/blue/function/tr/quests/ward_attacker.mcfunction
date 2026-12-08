@@ -20,12 +20,15 @@ execute if entity @s[type=piglin_brute] store success score #.temp0 blue.misc ru
 execute if entity @s[type=wither] store success score #.temp0 blue.misc run return run advancement grant @a[distance=..0.01,limit=1] only blue:tr/quests/ward_stored wither
 execute if entity @s[type=vex] store success score #.temp0 blue.misc run return run advancement grant @a[distance=..0.01,limit=1] only blue:tr/quests/ward_stored vex
 execute if entity @s[type=husk] store success score #.temp0 blue.misc run return run advancement grant @a[distance=..0.01,limit=1] only blue:tr/quests/ward_stored husk
-execute if entity @s[type=breeze] store success score #.temp0 blue.misc run return run advancement grant @a[distance=..0.01,limit=1] only blue:tr/quests/ward_stored breeze
-execute if entity @s[type=bogged] store success score #.temp0 blue.misc run return run advancement grant @a[distance=..0.01,limit=1] only blue:tr/quests/ward_stored bogged
 execute if entity @s[type=vindicator] store success score #.temp0 blue.misc run return run advancement grant @a[distance=..0.01,limit=1] only blue:tr/quests/ward_stored vindicator
 execute if entity @s[type=evoker] store success score #.temp0 blue.misc run return run advancement grant @a[distance=..0.01,limit=1] only blue:tr/quests/ward_stored evoker
 execute if entity @s[type=pillager] store success score #.temp0 blue.misc run return run advancement grant @a[distance=..0.01,limit=1] only blue:tr/quests/ward_stored pillager
 execute if entity @s[type=slime] store success score #.temp0 blue.misc run return run advancement grant @a[distance=..0.01,limit=1] only blue:tr/quests/ward_stored slime
 execute if entity @s[type=ravager] store success score #.temp0 blue.misc run return run advancement grant @a[distance=..0.01,limit=1] only blue:tr/quests/ward_stored ravager
 execute if entity @s[type=stray] store success score #.temp0 blue.misc run return run advancement grant @a[distance=..0.01,limit=1] only blue:tr/quests/ward_stored stray
-execute unless entity @s[type=!#blue:shared/peaceful] store success score #.temp0 blue.misc run advancement grant @a[distance=..0.01,limit=1] only blue:tr/quests/ward_stored unknown
+execute if entity @s[type=phantom] store success score #.temp0 blue.misc run return run advancement grant @a[distance=..0.01,limit=1] only blue:tr/quests/ward_stored phantom
+execute if entity @s[type=ghast] store success score #.temp0 blue.misc run return run advancement grant @a[distance=..0.01,limit=1] only blue:tr/quests/ward_stored ghast
+execute if entity @s[type=shulker] store success score #.temp0 blue.misc run return run advancement grant @a[distance=..0.01,limit=1] only blue:tr/quests/ward_stored shulker
+execute if entity @s[type=breeze] store success score #.temp0 blue.misc run return run advancement grant @a[distance=..0.01,limit=1] only blue:tr/quests/ward_stored breeze
+execute if entity @s[type=bogged] store success score #.temp0 blue.misc run return run advancement grant @a[distance=..0.01,limit=1] only blue:tr/quests/ward_stored bogged
+execute unless score #.temp0 blue.misc matches 1 store success score #.temp0 blue.misc run advancement grant @a[distance=..0.01,limit=1] only blue:tr/quests/ward_stored unknown

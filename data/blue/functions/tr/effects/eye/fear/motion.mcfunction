@@ -1,5 +1,5 @@
-execute if entity @s[gamemode=survival] run scoreboard players set #.temp0 blue.misc -1
-execute if entity @s[gamemode=adventure] run scoreboard players set #.temp0 blue.misc -2
+execute store success score #.gamemode_temp blue.misc if entity @s[gamemode=survival]
+execute if entity @s[gamemode=adventure] run scoreboard players set #.gamemode_temp blue.misc 2
 gamemode creative
 tp @s ~ ~1000 ~
 execute store result score #.temp blue.misc run loot spawn 0 0 0 loot blue:tr/z/rng_12
@@ -14,5 +14,5 @@ execute if score #.temp blue.misc matches 2 unless predicate blue:r/20c position
 execute if score #.temp blue.misc matches 3 unless predicate blue:r/20c positioned ~1 ~1001 ~-1 summon end_crystal run damage @s 1
 execute if score #.temp blue.misc matches 4 unless predicate blue:r/20c positioned ~-1 ~1001 ~-1 summon end_crystal run damage @s 1
 tp @s ~ ~ ~
-execute if score #.temp0 blue.misc matches -1 run gamemode survival
-execute if score #.temp0 blue.misc matches -2 run gamemode adventure
+execute if score #.gamemode_temp blue.misc matches 1 run gamemode survival
+execute if score #.gamemode_temp blue.misc matches 2 run gamemode adventure

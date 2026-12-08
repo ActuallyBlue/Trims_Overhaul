@@ -5,6 +5,7 @@
       "conditions": {
         "entity": {"type":"entity_properties","entity":"this","predicate":{
           "entity_type": "minecraft:vindicator",
+          "entity_tags": {"all_of":["blue.tr.quest.vex_quest"]},
           "equipment": {
             "legs": {
               "items": "minecraft:emerald_ore"

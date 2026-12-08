@@ -4,7 +4,7 @@
           "id": "snout_armor_trim_smithing_template"
       },
       "title": {"translate":"trim_pattern.minecraft.snout"},
-      "description": {"translate":"blue.tr.adv.snout.desc","fallback":"Those who've seen every possible outcome know just how unpredictable the exchange can be"},
+      "description": {"translate":"blue.tr.adv.snout_description","fallback":"No treasure remained beyond the Gambler's reach. Even the gods had reason to favor such fortune... or the lack thereof."},
       "announce_to_chat": false,
       "show_toast": false
   },

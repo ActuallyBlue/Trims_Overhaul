@@ -8,4 +8,4 @@ particle reverse_portal ~ ~1 ~ 0.2 0.2 0.2 3 128
 effect give @s glowing 1 0 true
 effect give @s speed 5 2 true
 effect clear @s blindness
-particle flash
+particle flash ~ ~0.5 ~

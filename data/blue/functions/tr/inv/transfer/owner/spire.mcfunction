@@ -1,10 +1,10 @@
 execute if entity @a[tag=blue.tr.transfer_target,advancements={blue:tr/blacklist={spire=true}}] run tellraw @s [{"text":"- ","color":"dark_gray"},{"selector":"@a[tag=blue.tr.transfer_target]"}," ",{"translate":"blue.tr.transfer.blacklisted","fallback":"has been blacklisted from getting","color":"gray"}," ",{"translate":"Spire","color":"#BE20C7"}]
 execute if entity @a[tag=blue.tr.transfer_target,advancements={blue:tr/blacklist={spire=true}}] run return 0
-execute unless entity @s[tag=blue.tr.trim.spire] store result score #.temp blue.misc run clear @s spire_armor_trim_smithing_template 0
-execute unless entity @s[tag=blue.tr.trim.spire] if score #.temp blue.misc matches 4.. as @a[tag=blue.tr.transfer_target,limit=1] run function blue:tr/inv/transfer/target/swap/spire
-execute unless entity @s[tag=blue.tr.trim.spire] unless entity @s[tag=blue.tr.spire] run clear @s spire_armor_trim_smithing_template
+execute if entity @s[tag=!blue.tr.trim.spire] store result score #.temp blue.misc run clear @s spire_armor_trim_smithing_template 0
+execute if entity @s[tag=!blue.tr.trim.spire] if score #.temp blue.misc matches 4.. as @a[tag=blue.tr.transfer_target,limit=1] run function blue:tr/inv/transfer/target/swap/spire
+execute if entity @s[tag=!blue.tr.trim.spire,tag=!blue.tr.spire] run clear @s spire_armor_trim_smithing_template
 execute if entity @s[tag=blue.tr.trim.spire] in overworld as @a[tag=blue.tr.transfer_target,limit=1] run function blue:tr/inv/transfer/target/armor/spire
-execute if entity @s[tag=blue.tr.trim.spire] unless entity @s[tag=blue.tr.spire] run function blue:tr/inv/transfer/owner/remove_trim
+execute if entity @s[tag=blue.tr.trim.spire,tag=!blue.tr.spire] run function blue:tr/inv/transfer/owner/remove_trim
 execute if entity @s[tag=blue.tr.spire] run function blue:tr/inv/transfer/owner/fail
 execute if entity @s[tag=blue.tr.spire] run return 0
 execute as @a[tag=blue.tr.transfer_target,limit=1] facing entity @s feet run function blue:tr/inv/transfer/raycast/spire

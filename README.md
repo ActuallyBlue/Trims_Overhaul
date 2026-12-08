@@ -1,12 +1,12 @@
 ![](https://cdn.modrinth.com/data/cached_images/edc7b63bd1a8673cc36f1a3902fee1a3b1faa228.png)
 
-> #### Lightweight datapack that gives every trim unique powers, with an optional questing system.
+> #### **Lightweight** datapack and mod that gives every armor trim unique abilities and powers, optionally locked behind challenging quests and progression, available on every Minecraft version.
 
 ### Join the [Discord](https://discord.gg/TsC8AnaZeV) for any help or issues - Check out the [Wiki](https://github.com/ActuallyBlue/Trims_Overhaul/wiki) for more information whenever
 
 #### Supports translations in: English, Español, Français, Deutsch, Polski, Italiano, Português, Türkçe, Русский, 한국어, 日本語, and 简体中文 ⁽ᴺᵒᵗ ᴾᵉʳᶠᵉᶜᵗ⁾
 
-- If you're interested in staying up to date, or enjoy the project, then please consider following.
+- If you're interested in staying up to date or enjoy the project; following on Modrinth would be greatly appreciated.
 - Feel free to use this datapack however you like, just with credit when possible.
 
 <details><summary> Installation Guides </summary>

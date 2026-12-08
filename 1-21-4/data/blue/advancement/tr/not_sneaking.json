@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+          "type_specific": {
+            "type": "player",
+            "input": {
+              "sneak": false
+            }
+          }
+        }
+      }
+    }
+  }
+}

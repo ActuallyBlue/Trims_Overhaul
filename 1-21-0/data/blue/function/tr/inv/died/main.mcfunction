@@ -1,26 +1,27 @@
-execute if entity @s[tag=blue.tr.shaper.falling] run function blue:tr/effects/shaper/fall
+advancement revoke @s only blue:tr/died req
+advancement revoke @s only blue:tr/quests/raiser
+execute if entity @s[advancements={blue:tr/quests/silence_down=true}] run function blue:tr/quests/silence_reset
 scoreboard players operation #.death_link blue.id = @s blue.id
 kill @e[tag=blue.tr.gamble.freeze,predicate=blue:shared/death_link,type=area_effect_cloud,distance=..8]
 kill @e[tag=blue.tr.wild.bind-entity,predicate=blue:shared/death_link,type=marker,distance=..8]
-advancement revoke @s only blue:tr/died req
-advancement revoke @s only blue:tr/quests/raiser
+execute if entity @s[tag=blue.tr.shaper.falling] run function blue:tr/effects/shaper/fall
 tag @s add blue.tr.respawn
 scoreboard players add #.tr.respawning blue.misc 1
-schedule function blue:tr/inv/died/loop 1t
 scoreboard players add #.18s blue.misc 3
-stopsound @s * item.elytra.flying
+schedule function blue:tr/inv/died/loop 1t
+stopsound @s master item.elytra.flying
 scoreboard players reset @s blue.tr.fear
 scoreboard players reset @s blue.tr.died
 scoreboard players set @s blue.tr.combat -5
 scoreboard players reset #.player blue.tr.died
 execute unless score #.tr.ownership_system blue.config matches 1 if score #.tr.template_clearing blue.config matches 1.. as @e[distance=..3,tag=!blue.tr.checked,type=item] run function blue:tr/inv/died/check_keep
-execute unless score #.tr.ownership_system blue.config matches 1 run return 0
+execute unless score #.tr.ownership_system blue.config matches 1 run return run advancement grant @s only blue:tr/inv_checks
 execute if score #.tr.limit_owned_trims blue.config matches 1 store success score #.player blue.tr.died if score #.tr.death_transfer_amount blue.config matches 1.. on attacker run tag @s[type=player,advancements={blue:tr/blacklist=false,blue:tr/tags={trim_limit=false}},tag=!blue.tr.respawn] add blue.tr.killer
 execute unless score #.tr.limit_owned_trims blue.config matches 1 store success score #.player blue.tr.died if score #.tr.death_transfer_amount blue.config matches 1.. on attacker run tag @s[type=player,advancements={blue:tr/blacklist=false},tag=!blue.tr.respawn] add blue.tr.killer
+execute if score #.player blue.tr.died matches 1 store result storage blue:shared player_id int 1 run scoreboard players get @a[tag=blue.tr.killer,limit=1] blue.id
+execute if score #.player blue.tr.died matches 1 run function blue:shared/get_uuid with storage blue:shared
+execute if score #.player blue.tr.died matches 1 run data modify storage blue:trims merge.item_data.Owner set from storage blue:shared UUID
 execute store result storage blue:shared player_id int 1 run scoreboard players get #.death_link blue.id
-function blue:shared/get_uuid with storage blue:shared
-data modify storage blue:trims merge.return_item.Owner set from storage blue:shared UUID
-execute if score #.player blue.tr.died matches 1 run data modify storage blue:trims merge.item_data.Owner set from entity @a[tag=blue.tr.killer,limit=1] UUID
 scoreboard players set #.drop_temp blue.misc 0
 execute if score #.tr.death_transfer_amount blue.config matches 1000 if score @s blue.tr.current_trim matches 1.. run function blue:tr/inv/died/hardcore
 data remove storage blue:trims fake_inv
@@ -48,6 +49,7 @@ execute if entity @s[tag=blue.tr.rib] if entity @a[tag=blue.tr.killer,tag=!blue.
 execute if entity @s[tag=blue.tr.vex] if entity @a[tag=blue.tr.killer,tag=!blue.tr.vex,advancements={blue:tr/blacklist={vex=false}},limit=1] run function blue:tr/inv/died/macro {trim:vex,translate:"Vex","color":"#CFC6A5"}
 tag @a[tag=blue.tr.killer,limit=1] remove blue.tr.killer
 execute if score #.drop_temp blue.misc matches 0 run return 0
+execute if entity @s[tag=blue.tr.trim.any] run function blue:tr/inv/force_update
 playsound block.beacon.deactivate player @a[distance=..40] ~ ~ ~ 2 0.8
 playsound block.beacon.deactivate player @a[distance=..40] ~ ~ ~ 2 1.9
 particle enchant ~ ~1 ~ 0.3 0.4 0.3 0 64

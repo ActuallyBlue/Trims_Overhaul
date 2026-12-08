@@ -3,8 +3,8 @@
       "icon": {
           "id": "eye_armor_trim_smithing_template"
       },
-      "title": {"translate":"trim_pattern.minecraft.eye"},
-      "description": {"translate":"blue.tr.adv.eye.desc","fallback":"Even sight cannot be trusted, for as what can be seen is not real; it's merely a show"},
+      "title": {"translate":"trim_pattern.minecraft.eye","extra":["  "]},
+      "description": {"translate":"blue.tr.adv.eye_description","fallback":"Through a sea of Glowing faces appeared the Watcher in its midst, every resulting gaze turning into a source of despair."},
       "announce_to_chat": false,
       "show_toast": false
   },

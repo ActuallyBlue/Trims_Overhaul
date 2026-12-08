@@ -8,9 +8,9 @@ execute if score #.tr.template_clearing blue.config matches 0 run return fail
 execute on origin run tag @s add blue.tr.quick_return
 tp @s @a[tag=blue.tr.quick_return,limit=1]
 tag @a[tag=blue.tr.quick_return,limit=1] remove blue.tr.quick_return
-execute unless items entity @s contents *[custom_data~{blue:{trim:1b}}] run return fail
+execute unless items entity @s contents *[custom_data~{blue:{tr:{template:1b}}}] run return fail
 tag @s add blue.tr.return
-schedule function blue:tr/inv/item/store 2t replace
+schedule function blue:tr/inv/item/find_store 5s
 execute if items entity @s contents silence_armor_trim_smithing_template run return run function blue:tr/inv/item/tag {trim:"silence"}
 execute if items entity @s contents shaper_armor_trim_smithing_template run return run function blue:tr/inv/item/tag {trim:"shaper"}
 execute if items entity @s contents spire_armor_trim_smithing_template run return run function blue:tr/inv/item/tag {trim:"spire"}

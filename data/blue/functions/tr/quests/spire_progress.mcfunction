@@ -1,0 +1,10 @@
+advancement revoke @s only blue:tr/quests/spire_progress req
+execute if score #.tr.require_unlock blue.config matches 1 if entity @s[advancements={blue:tr/tags={unlocked_spire=false}}] run return 0
+tellraw @s[advancements={blue:tr/quests/spire_crystals={1=false}}] [{"text":" 1","color":"light_purple","italic":true},{"text":"/","extra":["8 ",{"translate":"entity.minecraft.end_crystal"},"s"],"color":"dark_purple"}]
+tellraw @s[advancements={blue:tr/quests/spire_crystals={1=true,2=false}}] [{"text":" 2","color":"light_purple","italic":true},{"text":"/","extra":["8 ",{"translate":"entity.minecraft.end_crystal"},"s"],"color":"dark_purple"}]
+tellraw @s[advancements={blue:tr/quests/spire_crystals={2=true,3=false}}] [{"text":" 3","color":"light_purple","italic":true},{"text":"/","extra":["8 ",{"translate":"entity.minecraft.end_crystal"},"s"],"color":"dark_purple"}]
+tellraw @s[advancements={blue:tr/quests/spire_crystals={3=true,4=false}}] [{"text":" 4","color":"light_purple","italic":true},{"text":"/","extra":["8 ",{"translate":"entity.minecraft.end_crystal"},"s"],"color":"dark_purple"}]
+tellraw @s[advancements={blue:tr/quests/spire_crystals={4=true,5=false}}] [{"text":" 5","color":"light_purple","italic":true},{"text":"/","extra":["8 ",{"translate":"entity.minecraft.end_crystal"},"s"],"color":"dark_purple"}]
+tellraw @s[advancements={blue:tr/quests/spire_crystals={5=true,6=false}}] [{"text":" 6","color":"light_purple","italic":true},{"text":"/","extra":["8 ",{"translate":"entity.minecraft.end_crystal"},"s"],"color":"dark_purple"}]
+tellraw @s[advancements={blue:tr/quests/spire_crystals={6=true,7=false}}] [{"text":" 7","color":"light_purple","italic":true},{"text":"/","extra":["8 ",{"translate":"entity.minecraft.end_crystal"},"s"],"color":"dark_purple"}]
+playsound block.amethyst_block.step player @s

@@ -1,0 +1,41 @@
+{
+  "function": "sequence",
+  "functions": [
+    {
+      "function": "set_item",
+      "item": "poisonous_potato"
+    },
+    {
+      "function": "set_components",
+      "components": {
+        "enchantment_glint_override": true,
+        "max_stack_size": 18,
+        "!food": {},
+        "damage_resistant": {"types":"#no_knockback"},
+        "consumable": {"animation":"block","consume_seconds":1000000,"has_consume_particles":false}
+      }
+    },
+    {
+      "function": "set_custom_data",
+      "tag": {"blue":{"tr":{"trophy":{"valid":true}}},"smithed":{"ignore":{"crafting":true,"functionality":true}}}
+    },
+    {"function":"filtered","item_filter":{"predicates":{"custom_data":{"blue":{"tr":{"trophy":{"coast":true}}}}}},"modifier":{"function":"set_components","components":{"item_model":"fishing_rod"}}},
+    {"function":"filtered","item_filter":{"predicates":{"custom_data":{"blue":{"tr":{"trophy":{"dune":true}}}}}},"modifier":{"function":"set_components","components":{"item_model":"suspicious_sand"}}},
+    {"function":"filtered","item_filter":{"predicates":{"custom_data":{"blue":{"tr":{"trophy":{"eye":true}}}}}},"modifier":{"function":"set_components","components":{"item_model":"ender_eye"}}},
+    {"function":"filtered","item_filter":{"predicates":{"custom_data":{"blue":{"tr":{"trophy":{"host":true}}}}}},"modifier":{"function":"set_components","components":{"item_model":"redstone"}}},
+    {"function":"filtered","item_filter":{"predicates":{"custom_data":{"blue":{"tr":{"trophy":{"raiser":true}}}}}},"modifier":{"function":"set_components","components":{"item_model":"experience_bottle"}}},
+    {"function":"filtered","item_filter":{"predicates":{"custom_data":{"blue":{"tr":{"trophy":{"rib":true}}}}}},"modifier":{"function":"set_components","components":{"item_model":"fire_charge"}}},
+    {"function":"filtered","item_filter":{"predicates":{"custom_data":{"blue":{"tr":{"trophy":{"sentry":true}}}}}},"modifier":{"function":"set_components","components":{"item_model":"emerald"}}},
+    {"function":"filtered","item_filter":{"predicates":{"custom_data":{"blue":{"tr":{"trophy":{"shaper":true}}}}}},"modifier":{"function":"set_components","components":{"item_model":"tnt"}}},
+    {"function":"filtered","item_filter":{"predicates":{"custom_data":{"blue":{"tr":{"trophy":{"silence":true}}}}}},"modifier":{"function":"set_components","components":{"item_model":"sculk_catalyst"}}},
+    {"function":"filtered","item_filter":{"predicates":{"custom_data":{"blue":{"tr":{"trophy":{"snout":true}}}}}},"modifier":{"function":"set_components","components":{"item_model":"gold_block"}}},
+    {"function":"filtered","item_filter":{"predicates":{"custom_data":{"blue":{"tr":{"trophy":{"spire":true}}}}}},"modifier":{"function":"set_components","components":{"item_model":"end_crystal"}}},
+    {"function":"filtered","item_filter":{"predicates":{"custom_data":{"blue":{"tr":{"trophy":{"tide":true}}}}}},"modifier":{"function":"set_components","components":{"item_model":"heart_of_the_sea"}}},
+    {"function":"filtered","item_filter":{"predicates":{"custom_data":{"blue":{"tr":{"trophy":{"vex":true}}}}}},"modifier":{"function":"set_components","components":{"item_model":"quartz"}}},
+    {"function":"filtered","item_filter":{"predicates":{"custom_data":{"blue":{"tr":{"trophy":{"ward":true}}}}}},"modifier":{"function":"set_components","components":{"item_model":"iron_block"}}},
+    {"function":"filtered","item_filter":{"predicates":{"custom_data":{"blue":{"tr":{"trophy":{"wayfinder":true}}}}}},"modifier":{"function":"set_components","components":{"item_model":"compass"}}},
+    {"function":"filtered","item_filter":{"predicates":{"custom_data":{"blue":{"tr":{"trophy":{"wild":true}}}}}},"modifier":{"function":"set_components","components":{"item_model":"torchflower"}}},
+    {"function":"filtered","item_filter":{"predicates":{"custom_data":{"blue":{"tr":{"trophy":{"bolt":true}}}}}},"modifier":{"function":"set_components","components":{"item_model":"copper_block"}}},
+    {"function":"filtered","item_filter":{"predicates":{"custom_data":{"blue":{"tr":{"trophy":{"flow":true}}}}}},"modifier":{"function":"set_components","components":{"item_model":"wind_charge"}}}
+  ]
+}

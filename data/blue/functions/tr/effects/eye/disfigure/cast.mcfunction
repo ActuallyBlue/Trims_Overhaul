@@ -1,2 +1,2 @@
 execute if block ~ ~ ~ #blue:shared/transparent if block ^ ^ ^0.8 #blue:shared/transparent if block ^ ^ ^1.6 #blue:shared/transparent positioned ^ ^ ^2.5 if entity @s[distance=..144] run function blue:tr/effects/eye/disfigure/cast
-execute as @e[type=#blue:tr/disfigurable,tag=!blue.tr.eye.tick,distance=..4] at @s run function blue:tr/effects/eye/disfigure/entity
+execute as @e[type=#blue:tr/disfigurable,tag=!blue.tr.eye.tick,tag=!blue.tr.dune.thrown,distance=..4] positioned as @s run function blue:tr/effects/eye/disfigure/entity

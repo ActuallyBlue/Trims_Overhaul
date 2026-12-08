@@ -1,5 +1,5 @@
 advancement revoke @s only blue:tr/quests/eye req
-execute if score #.tr.eye_completed blue.config matches 2 unless entity @s[tag=blue.tr.eye] run return 0
+execute if score #.tr.eye_completed blue.config matches 2 if entity @s[tag=!blue.tr.eye] run return 0
 execute if score #.tr.eye_completed blue.config matches 3 if entity @s[tag=blue.tr.eye] run return 0
 execute if score #.tr.require_unlock blue.config matches 1 if entity @s[advancements={blue:tr/tags={unlocked_eye=false}}] run return 0
 execute if score #.tr.limit_owned_trims blue.config matches 1.. if entity @s[advancements={blue:tr/tags={trim_limit=true}}] run return 0
@@ -9,5 +9,6 @@ execute anchored eyes if block ^ ^ ^4 #blue:shared/transparent if block ^ ^ ^5.5
 title @s actionbar [{"score":{"name":"#.temp","objective":"blue.misc"},"color":"green"},{"text":"/","color":"gray"},{"score":{"name":"#.tr.eye_quest","objective":"blue.config"},"color":"dark_green"}]
 execute unless score #.temp blue.misc >= #.tr.eye_quest blue.config run return 0
 title @s actionbar [{"score":{"name":"#.temp","objective":"blue.misc"},"color":"green"},{"text":"/","color":"gray"},{"score":{"name":"#.tr.eye_quest","objective":"blue.config"}}]
-scoreboard objectives add blue.tr.used_pearl used:ender_pearl
+playsound entity.glow_squid.death player @a[distance=..20] ~ ~ ~ 1 0.8
+scoreboard objectives add blue.tr.used_pearl.obj used:ender_pearl
 function blue:tr/quests/eye_reveal

@@ -1,6 +1,5 @@
 execute on origin run return fail
-execute unless items entity @s contents sand[count=1] run return fail
-particle dust_pillar{block_state:{Name:"sand",id:"sand"}} ~0.5 ~ ~0.5 0.3 0.4 0.3 0 64
+particle dust_pillar{block_state:sand} ~0.5 ~ ~0.5 0.3 0.4 0.3 0 64
 scoreboard players set #.tr.entity_exists blue.misc 1
 execute if score #.temp blue.misc matches 1 run summon falling_block ~0.5 ~0.75 ~0.5 {Time:-120,Motion:[0.0d,0.375d,0.0d],Tags:["blue.tr.dune.block","blue.tr.dune.raisure","blue.tr.entity","smithed.entity"],BlockState:{Name:"sand",id:"sand"},Passengers:[{id:"interaction",Tags:["blue.tr.dune.hitbox","blue.tr.dune.raisure","blue.tr.entity"],height:-2.25,width:1.75},{id:"interaction",Tags:["blue.tr.dune.hitbox","blue.tr.dune.raisure","blue.tr.entity"],height:0.5,width:1.75}]}
 execute if score #.temp blue.misc matches 0 run summon falling_block ~0.5 ~0.75 ~0.5 {Time:-120,Motion:[0.0d,0.75d,0.0d],Tags:["blue.tr.dune.block","blue.tr.dune.raisure","blue.tr.entity","smithed.entity"],BlockState:{Name:"sand",id:"sand"},Passengers:[{id:"interaction",Tags:["blue.tr.dune.hitbox","blue.tr.dune.raisure","blue.tr.entity"],height:-2.25,width:1.75},{id:"interaction",Tags:["blue.tr.dune.hitbox","blue.tr.dune.raisure","blue.tr.entity"],height:0.4,width:1.75}]}

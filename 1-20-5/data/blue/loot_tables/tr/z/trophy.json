@@ -1,0 +1,138 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "functions": [[{"function":"set_components","components":{"enchantment_glint_override":true,"max_stack_size":18}},{"function":"set_custom_data","tag":{"blue":{"tr":{"trophy":{"valid":true}}},"smithed":{"ignore":{"crafting":true,"functionality":true}}}}]],
+      "entries": [
+        {
+          "name":"fishing_rod","type":"item",
+          "conditions": [{"scores":{"blue.tr.current_trim":1},"condition":"entity_scores","entity":"this"}],
+          "functions": [{"function":"set_custom_data","tag":{"blue":{"tr":{"trophy":{"coast":true}}}}},{"function":"set_components","components":{"unbreakable":{}}},
+            {"name":{"translate":"blue.tr.coast.trophy.name","fallback":"Catch of the Week","color":"#C1C888","italic":false,"extra": [" 🏆"]},"function":"set_name"},
+            {"lore":[{"translate":"blue.tr.coast.trophy.description_1","fallback":"Pull a target in with a propelled Harpoon, then blast it","italic":false,"color":"gray"}, {"translate":"blue.tr.coast.trophy.description_2","fallback":"with the additional Pufferfish from a fishing streak.","italic":false,"color":"gray"},{"translate":"blue.tr.trophy.credit","fallback":"#%s • Obtained by: %s","color":"dark_gray","with":[{"storage":"blue:trims","nbt":"logs.trophy_counter.coast"},{"selector":"@s"}]}],"entity":"this","mode":"replace_all","function":"set_lore"}
+          ]
+        },
+        {
+          "name":"suspicious_sand","type":"item",
+          "conditions": [{"scores":{"blue.tr.current_trim":2},"condition":"entity_scores","entity":"this"}],
+          "functions": [{"function":"set_custom_data","tag":{"blue":{"tr":{"trophy":{"dune":true}}}}},
+            {"name":{"translate":"blue.tr.dune.trophy.name","fallback":"Everlasting Dust","color":"#E7C547","italic":false,"extra": [" 🏆"]},"function":"set_name"},
+            {"lore":[{"translate":"blue.tr.dune.trophy.description_1","fallback":"Utilize every use of blocks that have been aged,","italic":false,"color":"gray"}, {"translate":"blue.tr.dune.trophy.description_2","fallback":"extending their resulting durations.","italic":false,"color":"gray"},{"translate":"blue.tr.trophy.credit","fallback":"#%s • Obtained by: %s","color":"dark_gray","with":[{"storage":"blue:trims","nbt":"logs.trophy_counter.dune"},{"selector":"@s"}]}],"entity":"this","mode":"replace_all","function":"set_lore"}
+          ]
+        },
+        {
+          "name":"ender_eye","type":"item",
+          "conditions": [{"scores":{"blue.tr.current_trim":3},"condition":"entity_scores","entity":"this"}],
+          "functions": [{"function":"set_custom_data","tag":{"blue":{"tr":{"trophy":{"eye":true}}}}},
+            {"name":{"translate":"blue.tr.eye.trophy.name","fallback":"Mind’s Eye Unraveled","color":"#1F8A46","italic":false,"extra": [" 🏆"]},"function":"set_name"},
+            {"lore":[{"translate":"blue.tr.eye.trophy.description_1","fallback":"Quickly Scare and Disfigure a Revealed player","italic":false,"color":"gray"}, {"translate":"blue.tr.eye.trophy.description_2","fallback":"to drown them in truly crippling despair","italic":false,"color":"gray"},{"translate":"blue.tr.trophy.credit","fallback":"#%s • Obtained by: %s","color":"dark_gray","with":[{"storage":"blue:trims","nbt":"logs.trophy_counter.eye"},{"selector":"@s"}]}],"entity":"this","mode":"replace_all","function":"set_lore"}
+          ]
+        },
+        {
+          "name":"redstone","type":"item",
+          "conditions": [{"scores":{"blue.tr.current_trim":4},"condition":"entity_scores","entity":"this"}],
+          "functions": [{"function":"set_custom_data","tag":{"blue":{"tr":{"trophy":{"host":true}}}}},
+            {"name":{"translate":"blue.tr.host.trophy.name","fallback":"Borrowed Heartbeat","color":"#A34646","italic":false,"extra": [" 🏆"]},"function":"set_name"},
+            {"lore":[{"translate":"blue.tr.host.trophy.description_1","fallback":"Let your Guardian bear the cost of Sacrifice","italic":false,"color":"gray"}, {"translate":"blue.tr.host.trophy.description_2","fallback":"through Exchange's life-saving intervention.","italic":false,"color":"gray"},{"translate":"blue.tr.trophy.credit","fallback":"#%s • Obtained by: %s","color":"dark_gray","with":[{"storage":"blue:trims","nbt":"logs.trophy_counter.host"},{"selector":"@s"}]}],"entity":"this","mode":"replace_all","function":"set_lore"}
+          ]
+        },
+        {
+          "name":"experience_bottle","type":"item",
+          "conditions": [{"scores":{"blue.tr.current_trim":5},"condition":"entity_scores","entity":"this"}],
+          "functions": [{"function":"set_custom_data","tag":{"blue":{"tr":{"trophy":{"raiser":true}}}}},
+            {"name":{"translate":"blue.tr.raiser.trophy.name","fallback":"Piercing Radiance","color":"#95B623","italic":false,"extra": [" 🏆"]},"function":"set_name"},
+            {"lore":[{"translate":"blue.tr.raiser.trophy.description_1","fallback":"Melt a resilient target with an overheld Piercer,","italic":false,"color":"gray"}, {"translate":"blue.tr.raiser.trophy.description_2","fallback":"unleashed after its charge exceeds the maximum.","italic":false,"color":"gray"},{"translate":"blue.tr.trophy.credit","fallback":"#%s • Obtained by: %s","color":"dark_gray","with":[{"storage":"blue:trims","nbt":"logs.trophy_counter.raiser"},{"selector":"@s"}]}],"entity":"this","mode":"replace_all","function":"set_lore"}
+          ]
+        },
+        {
+          "name":"fire_charge","type":"item",
+          "conditions": [{"scores":{"blue.tr.current_trim":6},"condition":"entity_scores","entity":"this"}],
+          "functions": [{"function":"set_custom_data","tag":{"blue":{"tr":{"trophy":{"rib":true}}}}},
+            {"name":{"translate":"blue.tr.rib.trophy.name","fallback":"Ashes Rise","color":"#E6484B","italic":false,"extra": [" 🏆"]},"function":"set_name"},
+            {"lore":[{"translate":"blue.tr.rib.trophy.description_1","fallback":"Overfill your soul meter with a single fireball","italic":false,"color":"gray"}, {"translate":"blue.tr.rib.trophy.description_2","fallback":"to ignite Ashen Trance from its final embers.","italic":false,"color":"gray"},{"translate":"blue.tr.trophy.credit","fallback":"#%s • Obtained by: %s","color":"dark_gray","with":[{"storage":"blue:trims","nbt":"logs.trophy_counter.rib"},{"selector":"@s"}]}],"entity":"this","mode":"replace_all","function":"set_lore"}
+          ]
+        },
+        {
+          "name":"emerald","type":"item",
+          "conditions": [{"scores":{"blue.tr.current_trim":7},"condition":"entity_scores","entity":"this"}],
+          "functions": [{"function":"set_custom_data","tag":{"blue":{"tr":{"trophy":{"sentry":true}}}}},
+            {"name":{"translate":"blue.tr.sentry.trophy.name","fallback":"Line of the Horde","color":"#4B885B","italic":false,"extra": [" 🏆"]},"function":"set_name"},
+            {"lore":[{"translate":"blue.tr.sentry.trophy.description_1","fallback":"Pierce many Raiders using a single Ballista shot","italic":false,"color":"gray"}, {"translate":"blue.tr.sentry.trophy.description_2","fallback":"from within the boundaries of a Village","italic":false,"color":"gray"},{"translate":"blue.tr.trophy.credit","fallback":"#%s • Obtained by: %s","color":"dark_gray","with":[{"storage":"blue:trims","nbt":"logs.trophy_counter.sentry"},{"selector":"@s"}]}],"entity":"this","mode":"replace_all","function":"set_lore"}
+          ]
+        },
+        {
+          "name":"tnt","type":"item",
+          "conditions": [{"scores":{"blue.tr.current_trim":8},"condition":"entity_scores","entity":"this"}],
+          "functions": [{"function":"set_custom_data","tag":{"blue":{"tr":{"trophy":{"shaper":true}}}}},
+            {"name":{"translate":"blue.tr.shaper.trophy.name","fallback":"Falling Cataclysm","color":"#8F8F8F","italic":false,"extra": [" 🏆"]},"function":"set_name"},
+            {"lore":[{"translate":"blue.tr.shaper.trophy.description_1","fallback":"Bring down a bombardment of destruction","italic":false,"color":"gray"}, {"translate":"blue.tr.shaper.trophy.description_2","fallback":"amidst your own powerful Impact Blast.","italic":false,"color":"gray"},{"translate":"blue.tr.trophy.credit","fallback":"#%s • Obtained by: %s","color":"dark_gray","with":[{"storage":"blue:trims","nbt":"logs.trophy_counter.shaper"},{"selector":"@s"}]}],"entity":"this","mode":"replace_all","function":"set_lore"}
+          ]
+        },
+        {
+          "name":"sculk_catalyst","type":"item",
+          "conditions": [{"scores":{"blue.tr.current_trim":9},"condition":"entity_scores","entity":"this"}],
+          "functions": [{"function":"set_custom_data","tag":{"blue":{"tr":{"trophy":{"silence":true}}}}},
+            {"name":{"translate":"blue.tr.silence.trophy.name","fallback":"The Unheard Verdict","color":"#3842CF","italic":false,"extra": [" 🏆"]},"function":"set_name"},
+            {"lore":[{"translate":"blue.tr.silence.trophy.description_1","fallback":"Vanquish an unangered Warden with Vortex","italic":false,"color":"gray"}, {"translate":"blue.tr.silence.trophy.description_2","fallback":"and harvest bonus Echo Shards.","italic":false,"color":"gray"},{"translate":"blue.tr.trophy.credit","fallback":"#%s • Obtained by: %s","color":"dark_gray","with":[{"storage":"blue:trims","nbt":"logs.trophy_counter.silence"},{"selector":"@s"}]}],"entity":"this","mode":"replace_all","function":"set_lore"}
+          ]
+        },
+        {
+          "name":"gold_block","type":"item",
+          "conditions": [{"scores":{"blue.tr.current_trim":10},"condition":"entity_scores","entity":"this"}],
+          "functions": [{"function":"set_custom_data","tag":{"blue":{"tr":{"trophy":{"snout":true}}}}},
+            {"name":{"translate":"blue.tr.snout.trophy.name","fallback":"Lucky Seven","color":"#F2B01A","italic":false,"extra": [" 🏆"]},"function":"set_name"},
+            {"lore":[{"translate":"blue.tr.snout.trophy.description_1","fallback":"Land 7 positive Gamble rolls in a single second","italic":false,"color":"gray"}, {"translate":"blue.tr.snout.trophy.description_2","fallback":"to push Gluttony beyond its limits, if used.","italic":false,"color":"gray"},{"translate":"blue.tr.trophy.credit","fallback":"#%s • Obtained by: %s","color":"dark_gray","with":[{"storage":"blue:trims","nbt":"logs.trophy_counter.snout"},{"selector":"@s"}]}],"entity":"this","mode":"replace_all","function":"set_lore"}
+          ]
+        },
+        {
+          "name":"end_crystal","type":"item",
+          "conditions": [{"scores":{"blue.tr.current_trim":11},"condition":"entity_scores","entity":"this"}],
+          "functions": [{"function":"set_custom_data","tag":{"blue":{"tr":{"trophy":{"spire":true}}}}},
+            {"name":{"translate":"blue.tr.spire.trophy.name","fallback":"Gate of the Abyss","color":"#BE20C7","italic":false,"extra": [" 🏆"]},"function":"set_name"},
+            {"lore":[{"translate":"blue.tr.spire.trophy.description_1","fallback":"Land on a target using the strengthened Void Plunge","italic":false,"color":"gray"}, {"translate":"blue.tr.spire.trophy.description_2","fallback":"that dives straight down from an Aperture.","italic":false,"color":"gray"},{"translate":"blue.tr.trophy.credit","fallback":"#%s • Obtained by: %s","color":"dark_gray","with":[{"storage":"blue:trims","nbt":"logs.trophy_counter.spire"},{"selector":"@s"}]}],"entity":"this","mode":"replace_all","function":"set_lore"}
+          ]
+        },
+        {
+          "name":"heart_of_the_sea","type":"item",
+          "conditions": [{"scores":{"blue.tr.current_trim":12},"condition":"entity_scores","entity":"this"}],
+          "functions": [{"function":"set_custom_data","tag":{"blue":{"tr":{"trophy":{"tide":true}}}}},
+            {"name":{"translate":"blue.tr.tide.trophy.name","fallback":"Tidecaller’s Echo","color":"#199ADD","italic":false,"extra": [" 🏆"]},"function":"set_name"},
+            {"lore":[{"translate":"blue.tr.tide.trophy.description_1","fallback":"Strike two targets with an empowered, ranged Tidal Burst,","italic":false,"color":"gray"}, {"translate":"blue.tr.tide.trophy.description_2","fallback":"then follow through with a torrential Tidal Surge.","italic":false,"color":"gray"},{"translate":"blue.tr.trophy.credit","fallback":"#%s • Obtained by: %s","color":"dark_gray","with":[{"storage":"blue:trims","nbt":"logs.trophy_counter.tide"},{"selector":"@s"}]}],"entity":"this","mode":"replace_all","function":"set_lore"}
+          ]
+        },
+        {
+          "name":"quartz","type":"item",
+          "conditions": [{"scores":{"blue.tr.current_trim":13},"condition":"entity_scores","entity":"this"}],
+          "functions": [{"function":"set_custom_data","tag":{"blue":{"tr":{"trophy":{"vex":true}}}}},
+            {"name":{"translate":"blue.tr.vex.trophy.name","fallback":"Vengeful Flurry","color":"#CFC6A5","italic":false,"extra": [" 🏆"]},"function":"set_name"},
+            {"lore":[{"translate":"blue.tr.vex.trophy.description_1","fallback":"Chain Lunges in rapid succession with an axe,","italic":false,"color":"gray"}, {"translate":"blue.tr.vex.trophy.description_2","fallback":"keeping your momentum unbroken for another.","italic":false,"color":"gray"},{"translate":"blue.tr.trophy.credit","fallback":"#%s • Obtained by: %s","color":"dark_gray","with":[{"storage":"blue:trims","nbt":"logs.trophy_counter.vex"},{"selector":"@s"}]}],"entity":"this","mode":"replace_all","function":"set_lore"}
+          ]
+        },
+        {
+          "name":"iron_block","type":"item",
+          "conditions": [{"scores":{"blue.tr.current_trim":14},"condition":"entity_scores","entity":"this"}],
+          "functions": [{"function":"set_custom_data","tag":{"blue":{"tr":{"trophy":{"ward":true}}}}},
+            {"name":{"translate":"blue.tr.ward.trophy.name","fallback":"Sanctified Riposte","color":"#5C70AE","italic":false,"extra": [" 🏆"]},"function":"set_name"},
+            {"lore":[{"translate":"blue.tr.ward.trophy.description_1","fallback":"Parry a heavy blow, then turn its force against","italic":false,"color":"gray"}, {"translate":"blue.tr.ward.trophy.description_2","fallback":"your attacker with the resulting kinetic charge.","italic":false,"color":"gray"},{"translate":"blue.tr.trophy.credit","fallback":"#%s • Obtained by: %s","color":"dark_gray","with":[{"storage":"blue:trims","nbt":"logs.trophy_counter.ward"},{"selector":"@s"}]}],"entity":"this","mode":"replace_all","function":"set_lore"}
+          ]
+        },
+        {
+          "name":"compass","type":"item",
+          "conditions": [{"scores":{"blue.tr.current_trim":15},"condition":"entity_scores","entity":"this"}],
+          "functions": [{"function":"set_custom_data","tag":{"blue":{"tr":{"trophy":{"wayfinder":true}}}}},
+            {"name":{"translate":"blue.tr.wayfinder.trophy.name","fallback":"The Long Way Home","color":"#F1FFC8","italic":false,"extra": [" 🏆"]},"function":"set_name"},
+            {"lore":[{"translate":"blue.tr.wayfinder.trophy.description_1","fallback":"Warp 10,000 blocks within a dimension while Explorer","italic":false,"color":"gray"}, {"translate":"blue.tr.wayfinder.trophy.description_2","fallback":"is active to arrive with its stride fully charged.","italic":false,"color":"gray"},{"translate":"blue.tr.trophy.credit","fallback":"#%s • Obtained by: %s","color":"dark_gray","with":[{"storage":"blue:trims","nbt":"logs.trophy_counter.wayfinder"},{"selector":"@s"}]}],"entity":"this","mode":"replace_all","function":"set_lore"}
+          ]
+        },
+        {
+          "name":"torchflower","type":"item",
+          "conditions": [{"scores":{"blue.tr.current_trim":16},"condition":"entity_scores","entity":"this"}],
+          "functions": [{"function":"set_custom_data","tag":{"blue":{"tr":{"trophy":{"wild":true}}}}},
+            {"name":{"translate":"blue.tr.wild.trophy.name","fallback":"Garden of Thorns","color":"#00D529","italic":false,"extra": [" 🏆"]},"function":"set_name"},
+            {"lore":[{"translate":"blue.tr.wild.trophy.description_1","fallback":"Withstand your own Wither-inflicting Grass Trap","italic":false,"color":"gray"}, {"translate":"blue.tr.wild.trophy.description_2","fallback":"through Zoologist's maximum negation bonus.","italic":false,"color":"gray"},{"translate":"blue.tr.trophy.credit","fallback":"#%s • Obtained by: %s","color":"dark_gray","with":[{"storage":"blue:trims","nbt":"logs.trophy_counter.wild"},{"selector":"@s"}]}],"entity":"this","mode":"replace_all","function":"set_lore"}
+          ]
+        }
+      ]
+    }
+  ]
+}

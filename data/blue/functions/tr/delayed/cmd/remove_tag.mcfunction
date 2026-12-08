@@ -1,0 +1,1 @@
+tag @a[tag=blue.tr.relinquish_confirmation] remove blue.tr.relinquish_confirmation

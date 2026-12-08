@@ -1,0 +1,54 @@
+execute if score #.temp blue.misc matches 1 if score #.tr.trim_description_access blue.config matches 1 if entity @s[tag=!blue.tr.coast] run return fail
+execute if score #.temp blue.misc matches 1 run data modify storage blue:trims dialog.screen.title[-1] set value [{"translate":"blue.trims_placeholder","fallback":"","with":[{"translate":"coast","font":"blue:tr/glyphs"}]}," ",{"translate":"Coast","color":"#C1C888","underlined":true}]
+execute if score #.temp blue.misc matches 1 run return run data modify storage blue:trims dialog.screen.body[0].item.id set value "coast_armor_trim_smithing_template"
+execute if score #.temp blue.misc matches 2 if score #.tr.trim_description_access blue.config matches 1 if entity @s[tag=!blue.tr.dune] run return fail
+execute if score #.temp blue.misc matches 2 run data modify storage blue:trims dialog.screen.title[-1] set value [{"translate":"blue.trims_placeholder","fallback":"","with":[{"translate":"dune","font":"blue:tr/glyphs"}]}," ",{"translate":"Dune","color":"#E7C547","underlined":true}]
+execute if score #.temp blue.misc matches 2 run return run data modify storage blue:trims dialog.screen.body[0].item.id set value "dune_armor_trim_smithing_template"
+execute if score #.temp blue.misc matches 3 if score #.tr.trim_description_access blue.config matches 1 if entity @s[tag=!blue.tr.eye] run return fail
+execute if score #.temp blue.misc matches 3 run data modify storage blue:trims dialog.screen.title[-1] set value [{"translate":"blue.trims_placeholder","fallback":"","with":[{"translate":"eye","font":"blue:tr/glyphs"}]}," ",{"translate":"Eye","color":"#1F8A46","underlined":true}]
+execute if score #.temp blue.misc matches 3 run return run data modify storage blue:trims dialog.screen.body[0].item.id set value "eye_armor_trim_smithing_template"
+execute if score #.temp blue.misc matches 4 if score #.tr.trim_description_access blue.config matches 1 if entity @s[tag=!blue.tr.host] run return fail
+execute if score #.temp blue.misc matches 4 run data modify storage blue:trims dialog.screen.title[-1] set value [{"translate":"blue.trims_placeholder","fallback":"","with":[{"translate":"host","font":"blue:tr/glyphs"}]}," ",{"translate":"Host","color":"#A34646","underlined":true}]
+execute if score #.temp blue.misc matches 4 run return run data modify storage blue:trims dialog.screen.body[0].item.id set value "host_armor_trim_smithing_template"
+execute if score #.temp blue.misc matches 5 if score #.tr.trim_description_access blue.config matches 1 if entity @s[tag=!blue.tr.raiser] run return fail
+execute if score #.temp blue.misc matches 5 run data modify storage blue:trims dialog.screen.title[-1] set value [{"translate":"blue.trims_placeholder","fallback":"","with":[{"translate":"raiser","font":"blue:tr/glyphs"}]}," ",{"translate":"Raiser","color":"#95B623","underlined":true}]
+execute if score #.temp blue.misc matches 5 run return run data modify storage blue:trims dialog.screen.body[0].item.id set value "raiser_armor_trim_smithing_template"
+execute if score #.temp blue.misc matches 6 if score #.tr.trim_description_access blue.config matches 1 if entity @s[tag=!blue.tr.rib] run return fail
+execute if score #.temp blue.misc matches 6 run data modify storage blue:trims dialog.screen.title[-1] set value [{"translate":"blue.trims_placeholder","fallback":"","with":[{"translate":"rib","font":"blue:tr/glyphs"}]}," ",{"translate":"Rib","color":"#E6484B","underlined":true}]
+execute if score #.temp blue.misc matches 6 run return run data modify storage blue:trims dialog.screen.body[0].item.id set value "rib_armor_trim_smithing_template"
+execute if score #.temp blue.misc matches 7 if score #.tr.trim_description_access blue.config matches 1 if entity @s[tag=!blue.tr.sentry] run return fail
+execute if score #.temp blue.misc matches 7 run data modify storage blue:trims dialog.screen.title[-1] set value [{"translate":"blue.trims_placeholder","fallback":"","with":[{"translate":"sentry","font":"blue:tr/glyphs"}]}," ",{"translate":"Sentry","color":"#4B885B","underlined":true}]
+execute if score #.temp blue.misc matches 7 run return run data modify storage blue:trims dialog.screen.body[0].item.id set value "sentry_armor_trim_smithing_template"
+execute if score #.temp blue.misc matches 8 if score #.tr.trim_description_access blue.config matches 1 if entity @s[tag=!blue.tr.shaper] run return fail
+execute if score #.temp blue.misc matches 8 run data modify storage blue:trims dialog.screen.title[-1] set value [{"translate":"blue.trims_placeholder","fallback":"","with":[{"translate":"shaper","font":"blue:tr/glyphs"}]}," ",{"translate":"Shaper","color":"#8F8F8F","underlined":true}]
+execute if score #.temp blue.misc matches 8 run return run data modify storage blue:trims dialog.screen.body[0].item.id set value "shaper_armor_trim_smithing_template"
+execute if score #.temp blue.misc matches 9 if score #.tr.trim_description_access blue.config matches 1 if entity @s[tag=!blue.tr.silence] run return fail
+execute if score #.temp blue.misc matches 9 run data modify storage blue:trims dialog.screen.title[-1] set value [{"translate":"blue.trims_placeholder","fallback":"","with":[{"translate":"silence","font":"blue:tr/glyphs"}]}," ",{"translate":"Silence","color":"#3842Cf","underlined":true}]
+execute if score #.temp blue.misc matches 9 run return run data modify storage blue:trims dialog.screen.body[0].item.id set value "silence_armor_trim_smithing_template"
+execute if score #.temp blue.misc matches 10 if score #.tr.trim_description_access blue.config matches 1 if entity @s[tag=!blue.tr.snout] run return fail
+execute if score #.temp blue.misc matches 10 run data modify storage blue:trims dialog.screen.title[-1] set value [{"translate":"blue.trims_placeholder","fallback":"","with":[{"translate":"snout","font":"blue:tr/glyphs"}]}," ",{"translate":"Snout","color":"#F2B01A","underlined":true}]
+execute if score #.temp blue.misc matches 10 run return run data modify storage blue:trims dialog.screen.body[0].item.id set value "snout_armor_trim_smithing_template"
+execute if score #.temp blue.misc matches 11 if score #.tr.trim_description_access blue.config matches 1 if entity @s[tag=!blue.tr.spire] run return fail
+execute if score #.temp blue.misc matches 11 run data modify storage blue:trims dialog.screen.title[-1] set value [{"translate":"blue.trims_placeholder","fallback":"","with":[{"translate":"spire","font":"blue:tr/glyphs"}]}," ",{"translate":"Spire","color":"#BE20C7","underlined":true}]
+execute if score #.temp blue.misc matches 11 run return run data modify storage blue:trims dialog.screen.body[0].item.id set value "spire_armor_trim_smithing_template"
+execute if score #.temp blue.misc matches 12 if score #.tr.trim_description_access blue.config matches 1 if entity @s[tag=!blue.tr.tide] run return fail
+execute if score #.temp blue.misc matches 12 run data modify storage blue:trims dialog.screen.title[-1] set value [{"translate":"blue.trims_placeholder","fallback":"","with":[{"translate":"tide","font":"blue:tr/glyphs"}]}," ",{"translate":"Tide","color":"#199ADD","underlined":true}]
+execute if score #.temp blue.misc matches 12 run return run data modify storage blue:trims dialog.screen.body[0].item.id set value "tide_armor_trim_smithing_template"
+execute if score #.temp blue.misc matches 13 if score #.tr.trim_description_access blue.config matches 1 if entity @s[tag=!blue.tr.vex] run return fail
+execute if score #.temp blue.misc matches 13 run data modify storage blue:trims dialog.screen.title[-1] set value [{"translate":"blue.trims_placeholder","fallback":"","with":[{"translate":"vex","font":"blue:tr/glyphs"}]}," ",{"translate":"Vex","color":"#CFC6A5","underlined":true}]
+execute if score #.temp blue.misc matches 13 run return run data modify storage blue:trims dialog.screen.body[0].item.id set value "vex_armor_trim_smithing_template"
+execute if score #.temp blue.misc matches 14 if score #.tr.trim_description_access blue.config matches 1 if entity @s[tag=!blue.tr.ward] run return fail
+execute if score #.temp blue.misc matches 14 run data modify storage blue:trims dialog.screen.title[-1] set value [{"translate":"blue.trims_placeholder","fallback":"","with":[{"translate":"ward","font":"blue:tr/glyphs"}]}," ",{"translate":"Ward","color":"#5C70AE","underlined":true}]
+execute if score #.temp blue.misc matches 14 run return run data modify storage blue:trims dialog.screen.body[0].item.id set value "ward_armor_trim_smithing_template"
+execute if score #.temp blue.misc matches 15 if score #.tr.trim_description_access blue.config matches 1 if entity @s[tag=!blue.tr.wayfinder] run return fail
+execute if score #.temp blue.misc matches 15 run data modify storage blue:trims dialog.screen.title[-1] set value [{"translate":"blue.trims_placeholder","fallback":"","with":[{"translate":"wayfinder","font":"blue:tr/glyphs"}]}," ",{"translate":"Wayfinder","color":"#F1FFC8","underlined":true}]
+execute if score #.temp blue.misc matches 15 run return run data modify storage blue:trims dialog.screen.body[0].item.id set value "wayfinder_armor_trim_smithing_template"
+execute if score #.temp blue.misc matches 16 if score #.tr.trim_description_access blue.config matches 1 if entity @s[tag=!blue.tr.wild] run return fail
+execute if score #.temp blue.misc matches 16 run data modify storage blue:trims dialog.screen.title[-1] set value [{"translate":"blue.trims_placeholder","fallback":"","with":[{"translate":"wild","font":"blue:tr/glyphs"}]}," ",{"translate":"Wild","color":"#00D529","underlined":true}]
+execute if score #.temp blue.misc matches 16 run return run data modify storage blue:trims dialog.screen.body[0].item.id set value "wild_armor_trim_smithing_template"
+execute if score #.temp blue.misc matches 17 if score #.tr.trim_description_access blue.config matches 1 if entity @s[tag=!blue.tr.bolt] run return fail
+execute if score #.temp blue.misc matches 17 run data modify storage blue:trims dialog.screen.title[-1] set value [{"translate":"blue.trims_placeholder","fallback":"","with":[{"translate":"bolt","font":"blue:tr/glyphs"}]}," ",{"translate":"Bolt","color":"#B65D1A","underlined":true}]
+execute if score #.temp blue.misc matches 17 run return run data modify storage blue:trims dialog.screen.body[0].item.id set value "bolt_armor_trim_smithing_template"
+execute if score #.temp blue.misc matches 18 if score #.tr.trim_description_access blue.config matches 1 if entity @s[tag=!blue.tr.flow] run return fail
+execute if score #.temp blue.misc matches 18 run data modify storage blue:trims dialog.screen.title[-1] set value [{"translate":"blue.trims_placeholder","fallback":"","with":[{"translate":"flow","font":"blue:tr/glyphs"}]}," ",{"translate":"Flow","color":"#85B2C5","underlined":true}]
+execute if score #.temp blue.misc matches 18 run return run data modify storage blue:trims dialog.screen.body[0].item.id set value "flow_armor_trim_smithing_template"

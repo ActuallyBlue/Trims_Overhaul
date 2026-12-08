@@ -1,3 +1,4 @@
+execute positioned as @e[tag=blue.tr.wild.trap,type=marker,distance=..4,sort=nearest,limit=1] if block ~ ~2 ~ #flowers positioned ~ ~2 ~ run function blue:tr/effects/wild/trap/flower
 damage @s 6 blue:tr/trap by @a[tag=blue.tr.current_tick,limit=1]
 effect give @s nausea 10 100
 effect give @s hunger 1 100 true

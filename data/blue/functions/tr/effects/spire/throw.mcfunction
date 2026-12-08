@@ -9,4 +9,4 @@ execute on origin run tag @s add blue.tr.spire.breath_cooldown
 scoreboard players set #.tr.entity_exists blue.misc 1
 data merge entity @s {Invulnerable:1b,Age:5740s,PickupDelay:32767s,Tags:["blue.tr.checked","blue.tr.blast-o-breath","blue.tr.entity","blue.tr.deflectable"]}
 data modify entity @s Motion set from storage blue:shared Pos
-playsound entity.witch.throw player @a[distance=..40] ~ ~ ~ 1.5 0.5
+playsound entity.witch.throw player @a[distance=..40] ^ ^ ^0.5 1.5 0.5

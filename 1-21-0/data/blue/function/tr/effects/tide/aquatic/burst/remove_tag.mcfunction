@@ -1,0 +1,1 @@
+tag @e[tag=blue.tr.tide_trophy] remove blue.tr.tide_trophy

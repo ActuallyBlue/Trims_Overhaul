@@ -83,7 +83,7 @@ window.addEventListener('load', () => {
     .then(r => r.text().then(t => { if (t !== 'valid') throw 0; }))
     .catch(() => {
       const d = document.createElement('div');
-      d.innerText = '"Tracking" blocked - please enable it (for this site) to help me out.\n(Anonymously sends me the selected version, language, and pack type)';
+      d.innerText = '"Tracking" blocked - enable it (for this site) to help me out.\n(Anonymously sends me the selected version, language, and pack type)';
       d.style = "position:fixed;top:6rem;left:50%;transform:translateX(-50%);z-index:9999;background:var(--card);padding:1rem 1.4rem;border-radius:10px;border:1px solid #30363d;box-shadow:0 6px 18px #0006;white-space:pre-line;text-align:center;cursor:pointer";
       d.title = "Click to dismiss";
       d.addEventListener('click', () => d.remove(), { once: true });
@@ -98,7 +98,7 @@ SUPPORTED_VERSIONS=[
   '1.20.0','1.20.1','1.20.2','1.20.3','1.20.4','1.20.5','1.20.6',
   '1.21.0','1.21.1','1.21.2','1.21.3','1.21.4','1.21.5','1.21.6',
   '1.21.7','1.21.8','1.21.9','1.21.10','1.21.11',
-  '26.1','26.1.1','26.1.2','26.2','26.3'
+  '26.1','26.1.1','26.1.2','26.2','26.3','26.4'
 ],
 DONT_COMPRESS_RE=/\.(nbt|ogg|jar|zip)$/i,
 TYPE_CODE={data_pack:'DP',resource_pack:'RP',data_resource_pack:'DP_RP',mod:'MOD'};
@@ -255,7 +255,7 @@ btn.addEventListener('click',async()=>{
         const buf=await fetchBuf(raw(langPath));
         entries[langPath]=new TextEncoder().encode(JSON.stringify(Object.fromEntries(Object.entries(JSON.parse(new TextDecoder().decode(buf))).slice(0,24))));
       }catch{}
-      else{let merged={};try{const buf=await fetchBuf(raw(langPath));merged=JSON.parse(new TextDecoder().decode(buf))}catch{}for(const[k,v]of Object.entries({"blue.gap.1":"\uE99A","blue.gap.2":"\uE99B","blue.gap.3":"\uE99C","blue.gap.5":"\uE99D"}))merged[k]=v;entries[langPath]=new TextEncoder().encode(JSON.stringify(merged));doneWeight+=0.5;updateProg()}
+      else{let merged={};try{const buf=await fetchBuf(raw(langPath));merged=JSON.parse(new TextDecoder().decode(buf))}catch{}for(const[k,v]of Object.entries({"blue.gap.1":"\uE99A","blue.gap.2":"\uE99B","blue.gap.3":"\uE99C","blue.trims_placeholder":"%s"}))merged[k]=v;entries[langPath]=new TextEncoder().encode(JSON.stringify(merged));doneWeight+=0.5;updateProg()}
     }
 
     if(dataNeeded) await addMany(entries,dataPaths,3,(w)=>{doneWeight+=w;updateProg()});

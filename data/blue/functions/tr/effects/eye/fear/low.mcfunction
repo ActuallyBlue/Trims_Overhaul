@@ -10,7 +10,7 @@ execute if score #.temp blue.misc matches 21..24 run playsound entity.player.big
 execute if score #.temp blue.misc matches 20..30 run effect give @s glowing 3 0 true
 execute if score #.temp blue.misc matches 25..28 run function blue:tr/effects/eye/fear/blocks
 execute if score #.temp blue.misc matches 29..32 run function blue:tr/effects/eye/fear/float_weak
-execute if score #.temp blue.misc matches 33..35 run tp @s ~ ~ ~ ~30 ~
-execute if score #.temp blue.misc matches 36..38 run tp @s ~ ~ ~ ~ ~20
+execute if score #.temp blue.misc matches 33..35 run tp @s[tag=!global.no_rotate] ~ ~ ~ ~30 ~
+execute if score #.temp blue.misc matches 36..38 run tp @s[tag=!global.no_rotate] ~ ~ ~ ~ ~20
 execute if score #.temp blue.misc matches 39..41 run effect give @s darkness 5 0
 execute if score #.temp blue.misc matches 42..44 run effect give @s blindness 4 0

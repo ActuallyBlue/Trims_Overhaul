@@ -96,6 +96,22 @@
         }
       }
     },
+    "zombie_nautilus": {
+      "trigger": "tame_animal",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:zombie_nautilus"
+        }
+      }
+    },
+    "camel_husk": {
+      "trigger": "tame_animal",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:camel_husk"
+        }
+      }
+    },
     "non_vanilla": {
       "trigger": "tame_animal",
       "conditions": {

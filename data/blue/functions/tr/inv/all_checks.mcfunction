@@ -9,10 +9,8 @@ data modify storage blue:trims armor.head set from storage blue:trims inventory[
 data modify storage blue:trims armor.chest set from storage blue:trims inventory[{Slot:2b}].tag.Trim
 data modify storage blue:trims armor.legs set from storage blue:trims inventory[{Slot:1b}].tag.Trim
 data modify storage blue:trims armor.feet set from storage blue:trims inventory[{Slot:0b}].tag.Trim
-execute if entity @s[tag=blue.tr.mats.pieces] run function blue:tr/inv/mats/remove/checks
+execute if entity @s[tag=blue.tr.trim.any] run function blue:tr/inv/unequip/any
 execute if entity @s[tag=blue.tr.mats.set] run function blue:tr/inv/mats/find
-execute if score @s blue.tr.current_trim matches 13..18 run function blue:tr/inv/unequip/3rd
-execute if score @s blue.tr.current_trim matches 7..12 run function blue:tr/inv/unequip/2nd
-execute if score @s blue.tr.current_trim matches 1..6 run function blue:tr/inv/unequip/1st
-execute unless score @s blue.tr.current_trim matches 1.. if data storage blue:trims armor run function blue:tr/inv/equip/checks
-execute unless entity @s[tag=blue.tr.mats.set] if data storage blue:trims armor run function blue:tr/inv/mats/checks
+execute if entity @s[tag=blue.tr.mats.pieces] run function blue:tr/inv/mats/remove/checks
+execute if entity @s[tag=!blue.tr.trim.any] if data storage blue:trims armor run function blue:tr/inv/equip/checks
+execute if entity @s[tag=!blue.tr.mats.set] if data storage blue:trims armor run function blue:tr/inv/mats/checks

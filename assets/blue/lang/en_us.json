@@ -1,0 +1,21 @@
+{
+  "coast": "\u0001",
+  "dune": "\u0002",
+  "eye": "\u0003",
+  "host": "\u0004",
+  "raiser": "\u0005",
+  "rib": "\u0006",
+  "sentry": "\u0007",
+  "shaper": "\u0008",
+  "silence": "\u0009",
+  "snout": "\u0010",
+  "spire": "\u0011",
+  "tide": "\u0012",
+  "vex": "\u0013",
+  "ward": "\u0014",
+  "wayfinder": "\u0015",
+  "wild": "\u0016",
+  "bolt": "\u0017",
+  "flow": "\u0018",
+  "mxsfit": "\uEABF"
+}

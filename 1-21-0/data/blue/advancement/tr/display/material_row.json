@@ -4,7 +4,7 @@
           "id": "written_book"
       },
       "title": {"translate":"blue.tr.adv.vanilla_materials.title","fallback":"Vanilla Materials"},
-      "description": [{"translate":"blue.tr.adv.vanilla_materials.desc","fallback":"When worn, they grant small stackable bonuses. A full set grants an additional stack, while synergies double it."},{"translate":"blue.tr.vanilla_mat.note","fallback":" (~10%% Buff)","color":"dark_gray"}],
+      "description": [{"translate":"blue.tr.adv.vanilla_materials.desc","fallback":"When worn, they each grant small stackable bonuses. A full set grants an additional stack, while synergies double it."},{"translate":"blue.tr.vanilla_mat.note","fallback":" (~10%% Buff)","color":"dark_gray"}],
       "announce_to_chat": false,
       "show_toast": false
   },

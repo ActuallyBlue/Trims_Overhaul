@@ -4,7 +4,7 @@
           "id": "wayfinder_armor_trim_smithing_template"
       },
       "title": {"translate":"trim_pattern.minecraft.wayfinder"},
-      "description": {"translate":"blue.tr.adv.wayfinder.desc","fallback":"Exploring structure after structure sharpens your sense of direction, making paths feel shorter than they are"},
+      "description": {"translate":"blue.tr.adv.wayfinder_description","fallback":"A full collection of structures, each a new mark upon the Traveller's map. The world seemed smaller with each discovery."},
       "announce_to_chat": false,
       "show_toast": false
   },

@@ -1,0 +1,1 @@
+$data modify block 0 0 0 message set value "Trims Log: $(name) $(msg)"

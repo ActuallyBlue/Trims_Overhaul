@@ -1,4 +1,4 @@
-execute if items entity @s contents #fishes[count=1] on origin if entity @s[tag=blue.tr.current_tick] run scoreboard players set #.temp0 blue.misc -596
+execute on origin if entity @s[tag=blue.tr.current_tick] run scoreboard players set #.temp0 blue.misc -596
 execute unless score #.temp0 blue.misc matches -596 run return fail
 scoreboard players reset #.temp0 blue.misc
 execute on origin run scoreboard players operation #.temp blue.misc = @s blue.tr.primary_cooldown

@@ -11,4 +11,3 @@ attribute @s max_health modifier remove blue:tr.legs
 attribute @s armor modifier remove blue:tr.legs
 attribute @s luck modifier remove blue:tr.legs
 tag @s remove blue.tr.mats.legs
-tag @s[tag=!blue.tr.mats.head,tag=!blue.tr.mats.chest,tag=!blue.tr.mats.feet] remove blue.tr.mats.pieces

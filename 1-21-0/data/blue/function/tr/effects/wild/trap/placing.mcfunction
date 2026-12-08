@@ -1,3 +1,4 @@
+execute if score #.wild.trap_limit blue.config matches ..0 run return run title @s actionbar [{"translate":"blue.tr.grass_trap_name","fallback":"Grass Trap","color":"#00ff00"},{"translate":"blue.tr.is_disabled","fallback":" is disabled on this server","color":"gray"}]
 execute positioned ~ ~-1.25 ~ if entity @e[tag=blue.tr.wild.trap,distance=..1.5,limit=1,type=marker] run return run title @s actionbar {"translate":"blue.tr.too_close","fallback":"Too close to another trap","color":"dark_green"}
 scoreboard players add @s blue.tr.primary_data 2
 execute if score @s blue.tr.combat matches ..0 run scoreboard players remove @s blue.tr.primary_data 1

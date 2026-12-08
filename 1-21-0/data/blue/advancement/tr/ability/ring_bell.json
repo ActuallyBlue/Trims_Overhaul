@@ -1,0 +1,27 @@
+{
+  "criteria": {
+    "ring": {
+      "trigger": "minecraft:any_block_use",
+      "conditions": {
+        "player": [
+          {
+            "condition": "entity_scores",
+            "entity": "this",
+            "scores": {
+              "blue.tr.current_trim": 7
+            }
+          }
+        ],
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "bell"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "blue:tr/effects/sentry/ring_bell"
+  }
+}

@@ -1,4 +1,4 @@
-execute if score #.temp blue.misc matches 1 run data merge entity @s {Tags:["blue.tr.host.guardian"],active_effects:[{id:"glowing",duration:100},{id:"fire_resistance",duration:1200,amplifier:2},{id:"resistance",duration:1200,amplifier:1},{id:"speed",duration:1200},{id:"weakness",duration:1200}],ActiveEffects:[{Id:24,Duration:100},{Id:12,Duration:1200,Amplifier:2},{Id:11,Duration:1200},{Id:1,Duration:1200},{Id:18,Duration:1200,Amplifier:1}],DeathLootTable:""}
+execute if score #.temp blue.misc matches 1 run data merge entity @s {Tags:["blue.tr.host.guardian"],active_effects:[{id:"glowing",duration:100},{id:"fire_resistance",duration:1200,amplifier:2},{id:"resistance",duration:1200,amplifier:1},{id:"speed",duration:1200},{id:"weakness",duration:1200}],ActiveEffects:[{Id:24,Duration:100},{Id:12,Duration:1200,Amplifier:2},{Id:11,Duration:1200,Amplifier:1},{Id:1,Duration:1200},{Id:18,Duration:1200}],DeathLootTable:""}
 execute if score #.temp blue.misc matches 0 run data merge entity @s {Tags:["blue.tr.host.guardian"],DeathLootTable:""}
 scoreboard players operation @s blue.id = #.link blue.id
 playsound entity.iron_golem.repair player @a[distance=..40] ~ ~ ~ 1.5 0.5

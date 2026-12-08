@@ -1,0 +1,14 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+          "flags": {
+            "is_sneaking": false
+          }
+        }
+      }
+    }
+  }
+}

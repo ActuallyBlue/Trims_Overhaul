@@ -2,7 +2,7 @@ tag @s[predicate=blue:r/2c] add blue.tr.gamble.none
 execute if entity @s[tag=blue.tr.gamble.none] on passengers run data modify entity @s text set value {"text":"☐","color":"gray"}
 execute if entity @s[tag=blue.tr.gamble.none] run return run playsound block.fire.extinguish player @a[distance=..20] ~ ~ ~ 1 1.5
 execute store result score #.temp0 blue.misc run data get entity @s Item.count
-execute unless entity @s[tag=blue.tr.gold_nugget] run scoreboard players operation #.temp0 blue.misc *= #9 blue.misc
+execute if entity @s[tag=!blue.tr.gold_nugget] run scoreboard players operation #.temp0 blue.misc *= #9 blue.misc
 execute if entity @s[tag=blue.tr.gold_block] run scoreboard players operation #.temp0 blue.misc *= #9 blue.misc
 scoreboard players operation #.temp blue.misc = #.temp0 blue.misc
 scoreboard players operation #.temp0 blue.misc *= #.snout.gamble_multiplier blue.config

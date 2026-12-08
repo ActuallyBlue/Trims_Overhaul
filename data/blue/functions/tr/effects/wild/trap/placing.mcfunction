@@ -1,3 +1,5 @@
+execute if score #.wild.trap_limit blue.config matches ..0 run title @s actionbar [{"translate":"blue.tr.grass_trap_name","fallback":"Grass Trap","color":"#00ff00"},{"translate":"blue.tr.is_disabled","fallback":" is disabled on this server","color":"gray"}]
+execute if score #.wild.trap_limit blue.config matches ..0 run return 0
 execute summon area_effect_cloud run data modify storage blue:shared Pos set from entity @s Pos
 execute store result score #x blue.misc run data get storage blue:shared Pos[0] 1000
 execute store result score #y blue.misc run data get storage blue:shared Pos[1] 1000

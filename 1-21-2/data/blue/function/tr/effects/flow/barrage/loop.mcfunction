@@ -17,4 +17,5 @@ particle small_gust ~ ~-3 ~ 0.2 0 0.2 0 1
 execute unless block ~ ~ ~ #air unless block ~ ~-1 ~ #air unless block ~ ~-2 ~ #air unless block ~ ~-3 ~ #air run scoreboard players operation @s blue.tr.primary_data = #.flow.wind_barrage_duration blue.config
 execute unless score @s blue.tr.primary_data >= #.flow.wind_barrage_duration blue.config run return fail
 scoreboard players reset @s blue.tr.primary_data
+scoreboard players reset @s blue.tr.fourth_data
 effect give @s slow_falling 2 0 true

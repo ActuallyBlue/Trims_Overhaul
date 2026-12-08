@@ -1,18 +1,17 @@
 execute if score #.wayfinder.grapple_halt blue.config matches 1 run tp @s @s
-scoreboard players reset #.temp blue.misc
-execute if entity @s[gamemode=survival] run scoreboard players set #.temp blue.misc -1
-execute if entity @s[gamemode=adventure] run scoreboard players set #.temp blue.misc -2
+execute store success score #.gamemode_temp blue.misc if entity @s[gamemode=survival]
+execute if entity @s[gamemode=adventure] run scoreboard players set #.gamemode_temp blue.misc 2
 gamemode creative
 tp @s ~ ~1000 ~
 execute positioned ^ ^ ^-1.6 positioned ~ ~1002 ~ summon end_crystal run damage @s 1
 execute positioned ^ ^ ^-1.6 positioned ~ ~1002 ~ summon end_crystal run damage @s 1
 tp @s ~ ~0.5 ~
-execute if score #.temp blue.misc matches -1 run gamemode survival
-execute if score #.temp blue.misc matches -2 run gamemode adventure
+execute if score #.gamemode_temp blue.misc matches 1 run gamemode survival
+execute if score #.gamemode_temp blue.misc matches 2 run gamemode adventure
 playsound entity.leash_knot.place player @s ~ ~ ~ 2 0.5
 execute store result score @s blue.tr.schedule_context run schedule function blue:tr/effects/wayfinder/sound 2t append
 item replace block 200600 2 200600 container.10 from entity @s weapon
-execute store result score #.temp blue.misc run data get block 200600 2 200600 Items[-1].tag.Enchantments[{id:"minecraft:unbreaking"}].lvl
+execute store result score #.temp blue.misc run data get block 200600 2 200600 Items[{Slot:10b}].tag.Enchantments[{id:"minecraft:unbreaking"}].lvl
 execute if score #.temp blue.misc matches ..0 run scoreboard players set #.temp blue.misc -10000
 execute if score #.temp blue.misc matches 1 run scoreboard players set #.temp blue.misc -8000
 execute if score #.temp blue.misc matches 2 run scoreboard players set #.temp blue.misc -6000

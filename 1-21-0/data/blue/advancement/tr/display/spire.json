@@ -3,8 +3,8 @@
       "icon": {
           "id": "spire_armor_trim_smithing_template"
       },
-      "title": {"translate":"trim_pattern.minecraft.spire"},
-      "description": {"translate":"blue.tr.adv.spire.desc","fallback":"Endless skies lift the chosen upward, their natural guidance surpassing even the Dragon's"},
+      "title": {"translate":"trim_pattern.minecraft.spire","extra":["  "]},
+      "description": {"translate":"blue.tr.adv.spire_description","fallback":"Crystals could not break the climber, nor could its final prize remain beyond reach; gravity itself answering their command."},
       "announce_to_chat": false,
       "show_toast": false
   },

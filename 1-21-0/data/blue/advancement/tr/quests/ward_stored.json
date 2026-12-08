@@ -22,14 +22,20 @@
     "wither":{"trigger":"impossible"},
     "vex":{"trigger":"impossible"},
     "husk":{"trigger":"impossible"},
-    "breeze":{"trigger":"impossible"},
-    "bogged":{"trigger":"impossible"},
     "vindicator":{"trigger":"impossible"},
     "evoker":{"trigger":"impossible"},
     "pillager":{"trigger":"impossible"},
     "slime":{"trigger":"impossible"},
     "ravager":{"trigger":"impossible"},
     "stray":{"trigger":"impossible"},
-    "unknown":{"trigger":"impossible"}
+    "phantom":{"trigger":"impossible"},
+    "ghast":{"trigger":"impossible"},
+    "shulker":{"trigger":"impossible"},
+    "unknown":{"trigger":"impossible"},
+    "breeze":{"trigger":"impossible"},
+    "bogged":{"trigger":"impossible"},
+    "creaking":{"trigger":"impossible"},
+    "parched":{"trigger":"impossible"},
+    "frostbite":{"trigger":"impossible"}
   }
 }

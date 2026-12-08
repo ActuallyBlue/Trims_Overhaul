@@ -5,7 +5,7 @@
          "id": "wild_armor_trim_smithing_template"
       },
       "title": {"translate":"trim_pattern.minecraft.wild"},
-      "description": {"translate":"blue.tr.adv.wild.desc","fallback":"Taming the world reveals more than loyalty; it brings new strength to the nature around you"},
+      "description": {"translate":"blue.tr.adv.wild_description","fallback":"Many kinds of creatures followed their keeper into the lush depths. For once and then fourth, all of nature moved as one."},
       "announce_to_chat": false,
       "show_toast": false
   },

@@ -9,3 +9,4 @@ execute if score @s blue.tr.secondary_data matches 60.. run effect give @s speed
 execute if score @s blue.tr.secondary_data matches 75.. run effect give @s speed 1 9
 execute if score @s blue.tr.secondary_data matches 75.. run effect give @s jump_boost 1 1 true
 execute unless predicate blue:r/40c unless dimension overworld unless dimension the_end unless dimension the_nether run scoreboard players add @s blue.tr.secondary_data 1
+execute if predicate blue:shared/in_trail_ruins run scoreboard players add @s blue.tr.secondary_data 1

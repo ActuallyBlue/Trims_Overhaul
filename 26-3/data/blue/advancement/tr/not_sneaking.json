@@ -1,0 +1,16 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {"type":"entity_properties","entity":"this","predicate":{
+          "type_specific/player": {
+            "input": {
+              "sneak": false
+            }
+          }
+        }}
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+scoreboard players reset #.objective_temp blue.misc

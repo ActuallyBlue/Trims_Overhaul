@@ -5,10 +5,10 @@
       "conditions": {
         "entity":
           {
-            "type": "entity_scores",
+            "type": "entity_properties",
             "entity": "this",
-            "scores": {
-              "blue.misc": -721
+            "predicate": {
+              "entity_tags": {"any_of":["blue.tr.wild.tamed"]}
             }
           }
 

@@ -1,0 +1,19 @@
+execute as @a[scores={blue.tr.current_trim=1}] run scoreboard players add .Coast blue.usage_tracker 1
+execute as @a[scores={blue.tr.current_trim=2}] run scoreboard players add .Dune blue.usage_tracker 1
+execute as @a[scores={blue.tr.current_trim=3}] run scoreboard players add .Eye blue.usage_tracker 1
+execute as @a[scores={blue.tr.current_trim=4}] run scoreboard players add .Host blue.usage_tracker 1
+execute as @a[scores={blue.tr.current_trim=5}] run scoreboard players add .Raiser blue.usage_tracker 1
+execute as @a[scores={blue.tr.current_trim=6}] run scoreboard players add .Rib blue.usage_tracker 1
+execute as @a[scores={blue.tr.current_trim=7}] run scoreboard players add .Sentry blue.usage_tracker 1
+execute as @a[scores={blue.tr.current_trim=8}] run scoreboard players add .Shaper blue.usage_tracker 1
+execute as @a[scores={blue.tr.current_trim=9}] run scoreboard players add .Silence blue.usage_tracker 1
+execute as @a[scores={blue.tr.current_trim=10}] run scoreboard players add .Snout blue.usage_tracker 1
+execute as @a[scores={blue.tr.current_trim=11}] run scoreboard players add .Spire blue.usage_tracker 1
+execute as @a[scores={blue.tr.current_trim=12}] run scoreboard players add .Tide blue.usage_tracker 1
+execute as @a[scores={blue.tr.current_trim=13}] run scoreboard players add .Vex blue.usage_tracker 1
+execute as @a[scores={blue.tr.current_trim=14}] run scoreboard players add .Ward blue.usage_tracker 1
+execute as @a[scores={blue.tr.current_trim=15}] run scoreboard players add .Wayfinder blue.usage_tracker 1
+execute as @a[scores={blue.tr.current_trim=16}] run scoreboard players add .Wild blue.usage_tracker 1
+execute as @a[scores={blue.tr.current_trim=17}] run scoreboard players add .Bolt blue.usage_tracker 1
+execute as @a[scores={blue.tr.current_trim=18}] run scoreboard players add .Flow blue.usage_tracker 1
+schedule function blue:tr/settings/trim/z/usage_tracker_loop 1s

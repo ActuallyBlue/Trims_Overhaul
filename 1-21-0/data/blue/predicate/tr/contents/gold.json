@@ -1,0 +1,16 @@
+{
+  "condition": "entity_properties",
+  "type": "entity_properties",
+  "entity": "this",
+  "predicate": {
+    "slots": {
+      "contents": {
+        "items": [
+          "gold_block",
+          "gold_ingot",
+          "gold_nugget"
+        ]
+      }
+    }
+  }
+}

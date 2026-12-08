@@ -13,5 +13,6 @@ scoreboard players set #.eye.disfigure_time blue.misc 7
 execute if entity @s[tag=blue.tr.checked] run return 0
 tag @s add blue.tr.checked
 execute on origin if entity @s[tag=blue.tr.current_tick] run return 0
+execute unless entity @s[type=!endermite,type=!silverfish] run return 0
 scoreboard players operation @s blue.tr.fear = #.eye.disfigure_time blue.config
 scoreboard players operation @s blue.tr.fear /= #2 blue.misc

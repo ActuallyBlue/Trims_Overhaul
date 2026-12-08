@@ -6,7 +6,7 @@ tag @s remove blue.tr.tide.owned
 tag @s add blue.tr.tide.checked
 execute if dimension the_nether if predicate blue:r/20c run function blue:tr/effects/tide/loyalty/fizzle
 execute on origin run tag @s add blue.tr.current_tick
-execute unless score #.tide.cancel blue.misc matches 1 if block ~ ~ ~ water positioned ~ ~-0.7 ~ run function blue:tr/effects/tide/aquatic/burst/water
+execute unless score #.tide.cancel blue.misc matches 1 if predicate blue:shared/in_water positioned ~ ~-0.7 ~ run function blue:tr/effects/tide/aquatic/burst/water
 execute unless score #.tide.cancel blue.misc matches 1 positioned ~ ~-0.7 ~ run function blue:tr/effects/tide/aquatic/burst/normal
 execute on origin run tag @s remove blue.tr.current_tick
 scoreboard players reset #.tide.cancel blue.misc

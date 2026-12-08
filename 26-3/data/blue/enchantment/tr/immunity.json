@@ -1,0 +1,84 @@
+{
+  "description": {"translate":"blue.tr.internal_enchant","fallback":"Unusable enchant from Trims Overhaul - check FAQs (wiki) for more info"},
+  "min_cost": {"base":0,"per_level_above_first":0},
+  "max_cost": {"base":0,"per_level_above_first":0},
+  "weight":1,"anvil_cost":0,"max_level":1,
+  "supported_items": "air",
+  "slots": ["body","saddle"],
+  "effects": {
+    "minecraft:prevent_armor_change": {},
+    "minecraft:prevent_equipment_drop": {},
+    "tick": [
+      {
+        "requirements": {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:score",
+            "target": {
+              "type": "minecraft:fixed",
+              "name": "#.tr.damage_immunities"
+            },
+            "score": "blue.config"
+          },
+          "test": 0
+        },
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "blue:tr/settings/trim/z/damage_immunities_loop"
+        }
+      }
+    ],
+    "damage_immunity": [
+      {
+        "effect": {},
+        "requirements": {
+          "type": "any_of",
+          "terms": [
+            {
+              "type": "all_of",
+              "terms": [
+                {"type": "entity_scores", "entity": "this", "scores": {"blue.tr.current_trim": 3}},
+                {"type": "damage_source_properties", "predicate": {"tags": [{"id": "#blue:ender_pearl", "expected": true}]}}
+              ]
+            },
+            {
+              "type": "all_of",
+              "terms": [
+                {"type": "entity_scores", "entity": "this", "scores": {"blue.tr.current_trim": 8}},
+                {"type": "damage_source_properties", "predicate": {"tags": [{"id": "#is_explosion", "expected": true}]}}
+              ]
+            },
+            {
+              "type": "all_of",
+              "terms": [
+                {"type": "entity_scores", "entity": "this", "scores": {"blue.tr.current_trim": 11}},
+                {"type": "damage_source_properties", "predicate": {"tags": [{"id": "#blue:dragon_breath", "expected": true}]}}
+              ]
+            },
+            {
+              "type": "all_of",
+              "terms": [
+                {"type": "entity_scores", "entity": "this", "scores": {"blue.tr.current_trim": 16}},
+                {"type": "damage_source_properties", "predicate": {"tags": [{"id": "#blue:sweet_berry_bush", "expected": true}]}}
+              ]
+            },
+            {
+              "type": "all_of",
+              "terms": [
+                {"type": "entity_scores", "entity": "this", "scores": {"blue.tr.current_trim": 17}},
+                {"type": "damage_source_properties", "predicate": {"tags": [{"id": "#blue:lightning_bolt", "expected": true}]}}
+              ]
+            },
+            {
+              "type": "all_of",
+              "terms": [
+                {"type": "entity_scores", "entity": "this", "scores": {"blue.tr.current_trim": 18}},
+                {"type": "damage_source_properties", "predicate": {"tags": [{"id": "#blue:tr/projectile_immunity", "expected": true}]}}
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

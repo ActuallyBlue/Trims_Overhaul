@@ -1,0 +1,1 @@
+execute if entity @s[tag=blue.tr.shaper] run function blue:tr/debug/revoke/z/main {trim:"shaper","log":{"translate":"Shaper","color":"#8F8F8F"}}

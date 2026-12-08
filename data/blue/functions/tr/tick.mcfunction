@@ -4,6 +4,6 @@ execute as @a[scores={blue.tr.current_trim=7..12},tag=!blue.trim_disabled,gamemo
 execute as @a[scores={blue.tr.current_trim=1..6},tag=!blue.trim_disabled,gamemode=!spectator] at @s run function blue:tr/effects/first
 execute if score #.tr.entity_exists blue.misc matches 1 as @e[tag=blue.tr.entity] run function blue:tr/effects/entity
 execute as @e[tag=!blue.tr.checked,type=item] run function blue:tr/inv/item/check
-execute if score #.20 blue.misc matches 20.. run scoreboard players reset #.20 blue.misc
+execute if score #.20 blue.misc matches 20.. run scoreboard players set #.20 blue.misc 0
 scoreboard players add #.20 blue.misc 1
 scoreboard players add #.60 blue.misc 1

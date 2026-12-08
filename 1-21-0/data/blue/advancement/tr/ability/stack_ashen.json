@@ -40,10 +40,64 @@
         ]
       }
     },
+    "fireball": {
+      "trigger": "player_killed_entity",
+      "conditions": {
+        "killing_blow": {
+          "direct_entity": {
+            "type": "fireball"
+          }
+        },
+        "player": [
+          {
+            "condition": "entity_scores",
+            "entity": "this",
+            "scores": {
+              "blue.tr.current_trim": 6
+            }
+          },
+          {
+            "condition": "entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "player",
+                "advancements": {
+                  "blue:tr/ability/stack_ashen": {
+                    "delay": true
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "entity": [
+          {
+            "condition": "inverted",
+            "term": {
+              "condition": "entity_properties",
+              "entity": "this",
+              "predicate": {
+                "team": "blue.tr.rib"
+              }
+            }
+          }
+        ]
+      }
+    },
     "delay": {
       "trigger": "location"
     }
   },
+  "requirements": [
+    [
+      "kill",
+      "fireball"
+    ],
+    [
+      "delay"
+    ]
+  ],
   "rewards": {
     "function": "blue:tr/effects/rib/ashen/stack"
   }

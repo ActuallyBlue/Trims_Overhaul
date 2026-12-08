@@ -1,5 +1,6 @@
+scoreboard players remove @s[scores={blue.tr.secondary_cooldown=1..}] blue.tr.secondary_cooldown 1
 scoreboard players operation #.link blue.id = @s blue.id
-execute if score #.20 blue.misc matches 7 unless entity @s[tag=blue.tr.wild.placing] run particle spore_blossom_air ~ ~0.9 ~ 0.1 0.3 0.1 0 1 normal @a[scores={blue.particles=1..},distance=..64]
+execute if score #.20 blue.misc matches 7 if entity @s[tag=!blue.tr.wild.placing] run particle spore_blossom_air ~ ~0.9 ~ 0.1 0.3 0.1 0 1 normal @a[scores={blue.particles=1..},distance=..64]
 execute if score #.20 blue.misc matches 15 run function blue:tr/effects/wild/zoologist
 execute unless score @s blue.tr.secondary_cooldown matches 1.. if predicate blue:tr/florist anchored eyes run function blue:tr/effects/wild/florist/main
 execute if entity @s[tag=blue.tr.wild.florist,predicate=!blue:tr/florist] run function blue:tr/effects/wild/florist/reset
@@ -15,5 +16,5 @@ execute if score @s blue.tr.secondary_data matches 1.. positioned ^ ^ ^1 facing 
 tag @a[tag=blue.tr.trusted_player] remove blue.tr.trusted_player
 execute if entity @s[tag=blue.tr.wild.looking] unless score #.temp blue.misc matches -1 run function blue:tr/effects/wild/trap/reset_looking
 execute if block ~ ~-1 ~ #blue:trims/trap_placeable if predicate blue:shared/is_sneaking unless predicate blue:shared/moving align xyz positioned ~0.5 ~ ~0.5 unless score @s blue.tr.primary_cooldown matches 1.. run function blue:tr/effects/wild/trap/placing
-execute if score @s blue.tr.primary_data matches 1.. unless entity @s[tag=blue.tr.wild.placing] run function blue:tr/effects/wild/trap/reset
+execute if score @s blue.tr.primary_data matches 1.. if entity @s[tag=!blue.tr.wild.placing] run function blue:tr/effects/wild/trap/reset
 tag @s[tag=blue.tr.wild.placing] remove blue.tr.wild.placing

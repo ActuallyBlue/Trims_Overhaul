@@ -4,7 +4,7 @@
           "id": "silence_armor_trim_smithing_template"
       },
       "title": {"translate":"trim_pattern.minecraft.silence"},
-      "description": {"translate":"blue.tr.adv.silence.desc","fallback":"Surpassing the Wardens granted you their secrets, inflicting the fear you conquered to those around"},
+      "description": {"translate":"blue.tr.adv.silence_description","fallback":"Twice the Warden was silenced, once in the depths and once beneath open sky, dominion over its powers being claimed."},
       "announce_to_chat": false,
       "show_toast": false
   },

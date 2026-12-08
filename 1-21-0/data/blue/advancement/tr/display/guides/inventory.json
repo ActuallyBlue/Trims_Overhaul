@@ -4,7 +4,7 @@
          "id": "knowledge_book"
       },
       "title": [{"translate":"blue.tr.adv.keep_inv.title","fallback":"Keep Inventory"}," ☠"],
-      "description": {"translate":"blue.tr.adv.keep_inv.desc","fallback":"Dropped trims will teleport back into your inventory whenever you respawn. If you were killed by a player, then they'll instead receive one trim from your inventory, alongside ownership over them."},
+      "description": {"translate":"blue.tr.adv.keep_inv.desc","fallback":"Dropped trims will return to your inventory whenever you respawn. If you were killed by a player, then %s of the trims in your inventory will instead be stolen, including its ownership.","with":[{"score":{"name":"#.tr.death_transfer_amount","objective":"blue.config"}}]},
       "announce_to_chat": false
   },
   "parent": "blue:tr/display/guides/ownership",

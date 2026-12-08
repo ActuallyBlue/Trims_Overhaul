@@ -1,0 +1,13 @@
+{
+  "condition": "entity_properties",
+  "type": "entity_properties",
+  "entity": "this",
+  "predicate": {
+    "slots": {
+      "contents": {
+        "items": "#fishes",
+        "count": 1
+      }
+    }
+  }
+}

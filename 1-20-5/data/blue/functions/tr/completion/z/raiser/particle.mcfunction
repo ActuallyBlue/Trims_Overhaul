@@ -1,0 +1,1 @@
+particle item{item:raiser_armor_trim_smithing_template} ~ ~ ~ 0.25 0.25 0.25 0.03 4 force

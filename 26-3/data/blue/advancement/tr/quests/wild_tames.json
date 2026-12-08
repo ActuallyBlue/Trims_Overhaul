@@ -88,6 +88,30 @@
         }}
       }
     },
+    "nautilus": {
+      "trigger": "tame_animal",
+      "conditions": {
+        "entity": {"type":"entity_properties","entity":"this","predicate":{
+          "entity_type": "minecraft:nautilus"
+        }}
+      }
+    },
+    "zombie_nautilus": {
+      "trigger": "tame_animal",
+      "conditions": {
+        "entity": {"type":"entity_properties","entity":"this","predicate":{
+          "entity_type": "minecraft:zombie_nautilus"
+        }}
+      }
+    },
+    "camel_husk": {
+      "trigger": "tame_animal",
+      "conditions": {
+        "entity": {"type":"entity_properties","entity":"this","predicate":{
+          "entity_type": "minecraft:camel_husk"
+        }}
+      }
+    },
     "non_vanilla": {
       "trigger": "tame_animal",
       "conditions": {

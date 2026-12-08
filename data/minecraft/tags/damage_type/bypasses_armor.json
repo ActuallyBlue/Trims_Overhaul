@@ -1,8 +1,10 @@
 {
   "values": [
+    "blue:tr/void_plunge",
     "blue:tr/sacrifice",
     "blue:tr/ballista",
     "blue:tr/piercer",
+    "blue:tr/gamble",
     "blue:tr/lunge",
     "blue:tr/fire"
   ]

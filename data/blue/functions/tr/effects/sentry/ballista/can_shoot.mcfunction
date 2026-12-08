@@ -1,3 +1,5 @@
+execute if score #.sentry.charge_speed blue.config matches -1 run title @s actionbar [{"translate":"blue.tr.ballista_name","fallback":"Ballista","color":"#3b9d72"},{"translate":"blue.tr.is_disabled","fallback":" is disabled on this server","color":"gray"}]
+execute if score #.sentry.charge_speed blue.config matches -1 run return 0
 execute if score @s blue.tr.primary_cooldown matches 1.. run function blue:tr/effects/display_primary_cooldown
 execute if score @s blue.tr.primary_cooldown matches 1.. run return 0
 scoreboard players operation @s blue.tr.primary_data += #.sentry.charge_speed blue.config

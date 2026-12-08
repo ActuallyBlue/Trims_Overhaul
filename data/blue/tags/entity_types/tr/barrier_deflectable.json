@@ -2,7 +2,11 @@
   "values": [
     "#blue:shared/projectiles",
     "falling_block",
+    "ender_pearl",
     "item",
-    "tnt"
+    "tnt",
+    {"id":"potion","required":false},
+    {"id":"splash_potion","required":false},
+    {"id":"lingering_potion","required":false}
   ]
 }

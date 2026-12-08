@@ -1,49 +1,5 @@
 playsound ui.button.click player @s 0 -128 0 0 1 0.75
-execute store result storage blue:trims temp.export.objective_type int 1 run scoreboard players get #.tr.objective_type blue.config
-execute store result storage blue:trims temp.export.objective_announcements int 1 run scoreboard players get #.tr.objective_announcements blue.config
-execute store result storage blue:trims temp.export.template_clearing int 1 run scoreboard players get #.tr.template_clearing blue.config
-execute store result storage blue:trims temp.export.require_unlock int 1 run scoreboard players get #.tr.require_unlock blue.config
-execute store result storage blue:trims temp.export.limit_owned_trims int 1 run scoreboard players get #.tr.limit_owned_trims blue.config
-execute store result storage blue:trims temp.export.random_task_defender int 1 run scoreboard players get #.tr.random_task_defender blue.config
-execute store result storage blue:trims temp.export.death_transfer_amount int 1 run scoreboard players get #.tr.death_transfer_amount blue.config
-execute store result storage blue:trims temp.export.manual_transferring int 1 run scoreboard players get #.tr.manual_transferring blue.config
-execute store result storage blue:trims temp.export.manual_untrimming int 1 run scoreboard players get #.tr.manual_untrimming blue.config
-execute store result storage blue:trims temp.export.owner_finder int 1 run scoreboard players get #.tr.owner_finder blue.config
-execute store result storage blue:trims temp.export.reload_message int 1 run scoreboard players get #.tr.reload_message blue.config
-execute store result storage blue:trims temp.export.wind_barrage_duration int 1 run scoreboard players get #.flow.wind_barrage_duration blue.config
-execute store result storage blue:trims temp.export.throw_cooldown int 1 run scoreboard players get #.shaper.throw_cooldown blue.config
-execute store result storage blue:trims temp.export.disfigure_time int 1 run scoreboard players get #.eye.disfigure_time blue.config
-execute store result storage blue:trims temp.export.auto_damage int 1 run scoreboard players get #.ward.auto_damage blue.config
-execute store result storage blue:trims temp.export.trap_limit int 1 run scoreboard players get #.wild.trap_limit blue.config
-execute store result storage blue:trims temp.export.gamble_multiplier int 1 run scoreboard players get #.snout.gamble_multiplier blue.config
-execute store result storage blue:trims temp.export.gamble_limit int 1 run scoreboard players get #.snout.gamble_limit blue.config
-execute store result storage blue:trims temp.export.tracker_range int 1 run scoreboard players get #.wayfinder.tracker_range blue.config
-execute store result storage blue:trims temp.export.void_return int 1 run scoreboard players get #.wayfinder.void_return blue.config
-execute store result storage blue:trims temp.export.strict_projectile int 1 run scoreboard players get #.rib.strict_projectile blue.config
-execute store result storage blue:trims temp.export.strict_ashen int 1 run scoreboard players get #.rib.strict_ashen blue.config
-execute store result storage blue:trims temp.export.strict_scorch int 1 run scoreboard players get #.rib.strict_scorch blue.config
-execute store result storage blue:trims temp.export.strict_spawn int 1 run scoreboard players get #.rib.strict_spawn blue.config
-execute store result storage blue:trims temp.export.origin_tp int 1 run scoreboard players get #.spire.origin_tp blue.config
-execute store result storage blue:trims temp.export.aperture int 1 run scoreboard players get #.spire.aperture blue.config
-execute store result storage blue:trims temp.export.bonus_emeralds int 1 run scoreboard players get #.sentry.bonus_emeralds blue.config
-execute store result storage blue:trims temp.export.max_shards int 1 run scoreboard players get #.silence.max_shards blue.config
-execute store result storage blue:trims temp.export.vortex_griefing int 1 run scoreboard players get #.silence.vortex_griefing blue.config
-execute store result storage blue:trims temp.export.quick_lunge int 1 run scoreboard players get #.vex.quick_lunge blue.config
-execute store result storage blue:trims temp.export.tnt_bounce int 1 run scoreboard players get #.shaper.tnt_bounce blue.config
-execute store result storage blue:trims temp.export.warp_type int 1 run scoreboard players get #.wayfinder.warp_type blue.config
-execute store result storage blue:trims temp.export.guidance_range int 1 run scoreboard players get #.spire.guidance_range blue.config
-execute store result storage blue:trims temp.export.limit_plunge int 1 run scoreboard players get #.spire.limit_plunge blue.config
-execute store result storage blue:trims temp.export.egg_bonus int 1 run scoreboard players get #.tr.egg_bonus blue.config
-execute store result storage blue:trims temp.export.gust_strength int 1 run scoreboard players get #.flow.gust_strength blue.config
-execute store result storage blue:trims temp.export.placement_range int 1 run scoreboard players get #.bolt.placement_range blue.config
-execute store result storage blue:trims temp.export.charge_speed int 1 run scoreboard players get #.sentry.charge_speed blue.config
-execute store result storage blue:trims temp.export.limit int 1 run scoreboard players get #.raiser.limit blue.config
-execute store result storage blue:trims temp.export.multiplier int 1 run scoreboard players get #.raiser.multiplier blue.config
-execute store result storage blue:trims temp.export.death_untrim int 1 run scoreboard players get #.tr.death_untrim blue.config
-execute store result storage blue:trims temp.export.trim_locator_bar int 1 run scoreboard players get #.tr.trim_locator_bar blue.config
-execute store result storage blue:trims temp.export.ability_shortcuts int 1 run scoreboard players get #.tr.ability_shortcuts blue.config
-execute store result storage blue:trims temp.export.ownership_system int 1 run scoreboard players get #.tr.ownership_system blue.config
-execute store result storage blue:trims temp.export.objective_completion int 1 run scoreboard players get #.tr.objective_completion blue.config
-execute store result storage blue:trims temp.export.vortex_scale int 1 run scoreboard players get #.silence.vortex_scale blue.config
+data modify storage blue:trims temp.export.list set value [{s:"#.dune.archaeology_apple"},{s:"#.dune.archaeology_totem"},{s:"#.silence.vortex_scale"},{s:"#.flow.wind_barrage_duration"},{s:"#.flow.gust_strength"},{s:"#.bolt.placement_range"},{s:"#.eye.disfigure_time"},{s:"#.ward.auto_damage"},{s:"#.wild.trap_limit"},{s:"#.snout.gamble_multiplier"},{s:"#.snout.gamble_limit"},{s:"#.shaper.throw_cooldown"},{s:"#.shaper.tnt_bounce"},{s:"#.wayfinder.tracker_range"},{s:"#.wayfinder.void_return"},{s:"#.wayfinder.grapple_halt"},{s:"#.wayfinder.warp_type"},{s:"#.rib.strict_projectile"},{s:"#.rib.strict_scorch"},{s:"#.rib.strict_ashen"},{s:"#.rib.strict_spawn"},{s:"#.spire.origin_tp"},{s:"#.spire.aperture"},{s:"#.spire.guidance_range"},{s:"#.spire.limit_plunge"},{s:"#.sentry.charge_speed"},{s:"#.sentry.bonus_emeralds"},{s:"#.silence.max_shards"},{s:"#.silence.vortex_griefing"},{s:"#.vex.quick_lunge"},{s:"#.raiser.limit"},{s:"#.raiser.multiplier"},{s:"#.tr.objective_type"},{s:"#.tr.objective_completion"},{s:"#.tr.repeat_objective_completion"},{s:"#.tr.objective_announcements"},{s:"#.tr.random_task_defender"},{s:"#.tr.require_unlock"},{s:"#.tr.ownership_system"},{s:"#.tr.limit_owned_trims"},{s:"#.tr.owner_finder"},{s:"#.tr.death_transfer_amount"},{s:"#.tr.manual_transferring"},{s:"#.tr.template_clearing"},{s:"#.tr.manual_untrimming"},{s:"#.tr.ability_shortcuts"},{s:"#.tr.egg_bonus"},{s:"#.tr.death_untrim"},{s:"#.tr.trim_locator_bar"},{s:"#.tr.reload_message"},{s:"#.tr.public_trim_data"},{s:"#.tr.trust_compact"},{s:"#.tr.wild_task_breed"},{s:"#.tr.wild_task_tame"},{s:"#.tr.wayfinder_task"},{s:"#.tr.silence_task"},{s:"#.tr.sentry_task"},{s:"#.tr.raiser_task"},{s:"#.tr.shaper_task"},{s:"#.tr.spire_task"},{s:"#.tr.coast_task"},{s:"#.tr.snout_task"},{s:"#.tr.dune_task"},{s:"#.tr.tide_task"},{s:"#.tr.host_task"},{s:"#.tr.bolt_task"},{s:"#.tr.flow_task"},{s:"#.tr.ward_task"},{s:"#.tr.rib_task"},{s:"#.tr.vex_task"},{s:"#.tr.eye_task"},{s:"#.tr.sentry_quest"},{s:"#.tr.eye_quest"},{s:"#.tr.dune_quest"},{s:"#.tr.host_quest"},{s:"#.tr.ward_quest"},{s:"#.tr.rally_cooldown"},{s:"#.tr.wild_quest_tames"},{s:"#.tr.wild_quest_cave"},{s:"#.tr.wayfinder_toggle"},{s:"#.tr.silence_toggle"},{s:"#.tr.shaper_toggle"},{s:"#.tr.raiser_toggle"},{s:"#.tr.sentry_toggle"},{s:"#.tr.spire_toggle"},{s:"#.tr.coast_toggle"},{s:"#.tr.snout_toggle"},{s:"#.tr.bolt_toggle"},{s:"#.tr.flow_toggle"},{s:"#.tr.ward_toggle"},{s:"#.tr.dune_toggle"},{s:"#.tr.wild_toggle"},{s:"#.tr.tide_toggle"},{s:"#.tr.host_toggle"},{s:"#.tr.eye_toggle"},{s:"#.tr.rib_toggle"},{s:"#.tr.vex_toggle"},{s:"#.tr.warp_cooldown"},{s:"#.tr.wind_barrage_cooldown"},{s:"#.tr.vortex_cooldown"},{s:"#.tr.allow_breeze_afk"},{s:"#.tr.no_force_update"},{s:"#.tr.trim_description_access"},{s:"#.tr.disable_relinquishment"},{s:"#.tr.wind_absorption_cooldown"},{s:"#.tr.no_trim_teams"},{s:"#.tr.auto_blacklist"}]
+function blue:tr/settings/z/generate
 function blue:tr/settings/z/export with storage blue:trims temp.export
 data remove storage blue:trims temp.export

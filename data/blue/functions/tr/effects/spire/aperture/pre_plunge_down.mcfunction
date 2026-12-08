@@ -1,0 +1,2 @@
+execute store result score #.temp blue.misc run time query gametime
+execute as @a[scores={blue.tr.current_trim=11}] if score @s blue.tr.schedule_context = #.temp blue.misc at @s run function blue:tr/effects/spire/aperture/plunge_down

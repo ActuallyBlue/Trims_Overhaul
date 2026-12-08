@@ -1,0 +1,1 @@
+execute if entity @s[tag=blue.tr.wild] run function blue:tr/debug/revoke/z/main {trim:"wild","log":{"translate":"Wild","color":"#00D529"}}

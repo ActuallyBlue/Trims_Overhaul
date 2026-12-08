@@ -1,0 +1,1 @@
+execute if entity @s[tag=blue.tr.wayfinder] run function blue:tr/debug/revoke/z/main {trim:"wayfinder","log":{"translate":"Wayfinder","color":"#F1FFC8"}}

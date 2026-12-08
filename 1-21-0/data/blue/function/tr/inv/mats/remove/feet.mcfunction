@@ -8,4 +8,3 @@ attribute @s generic.max_health modifier remove blue:tr.feet
 attribute @s generic.armor modifier remove blue:tr.feet
 attribute @s generic.luck modifier remove blue:tr.feet
 tag @s remove blue.tr.mats.feet
-tag @s[tag=!blue.tr.mats.head,tag=!blue.tr.mats.chest,tag=!blue.tr.mats.legs] remove blue.tr.mats.pieces

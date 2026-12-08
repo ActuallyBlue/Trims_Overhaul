@@ -1,6 +1,3 @@
-tag @s[scores={blue.tr.primary_cooldown=..10}] add blue.tr.actionbar
-tag @s[scores={blue.tr.primary_cooldown=..10}] remove blue.tr.actionbar-2
-execute if score @s blue.tr.primary_cooldown matches ..10 run schedule function blue:tr/effects/display_reset 2t
 scoreboard players operation #x blue.misc = @s blue.tr.primary_cooldown
 scoreboard players operation #x blue.misc *= #20 blue.misc
 execute store result score #z blue.misc store result storage blue:trims temp.int int 0.1 run scoreboard players operation #x blue.misc /= #40 blue.misc

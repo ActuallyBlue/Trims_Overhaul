@@ -5,7 +5,7 @@
          "id": "rib_armor_trim_smithing_template"
       },
       "title": {"translate":"trim_pattern.minecraft.rib"},
-      "description": {"translate":"blue.tr.adv.rib.desc","fallback":"Ash and bone remember fire, charged flames upheld, strikes spreading the Wither's influence"},
+      "description": {"translate":"blue.tr.adv.rib_description","fallback":"A Ghast's flame felled the Wither, and ash remembered its origin, the new unyielding flames persisting across the dimensions."},
       "announce_to_chat": false,
       "show_toast": false
   },

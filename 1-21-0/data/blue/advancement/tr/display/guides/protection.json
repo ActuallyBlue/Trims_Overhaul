@@ -4,7 +4,7 @@
          "id": "knowledge_book"
       },
       "title": {"translate":"blue.tr.adv.protection.title","fallback":"Template Protection"},
-      "description": {"translate":"blue.tr.adv.protection.desc","fallback":"Multiple systems are in place to make trims nearly impossible to lose (since only 4 templates exist without commands), such as item immortality and low-durability trim removal. However, none of them can interfere with crafting menus or vanishing curse, so be careful."},
+      "description": {"translate":"blue.tr.adv.protection.desc","fallback":"Multiple systems are in place to make trims nearly impossible to lose incase only few exist, such as item immortality and low-durability trim removal. Be warned that crafting menus and enchantments aren't detectable by these safeguards."},
       "announce_to_chat": false
   },
   "parent": "blue:tr/display/guides/inventory",

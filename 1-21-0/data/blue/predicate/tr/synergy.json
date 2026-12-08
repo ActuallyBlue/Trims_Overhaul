@@ -1,0 +1,29 @@
+{
+  "condition": "minecraft:any_of",
+  "terms": [
+    {
+      "condition": "entity_properties",
+      "entity": "this",
+      "predicate": {
+        "type_specific": {
+          "type": "player",
+          "advancements": {
+            "blue:tr/killed_wither": true
+          }
+        }
+      }
+    },
+    {
+      "condition": "value_check",
+      "value": {
+        "type": "score",
+        "target": {
+          "type": "fixed",
+          "name": "#.tr.synergy_condition"
+        },
+        "score": "blue.config"
+      },
+      "range": 0
+    }
+  ]
+}

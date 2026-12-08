@@ -7,7 +7,7 @@ execute anchored eyes positioned ^ ^ ^1.5 run function blue:tr/effects/eye/stalk
 tag @s remove blue.tr.current_tick
 execute if score @s blue.tr.secondary_data matches 1.. unless entity @a[tag=blue.tr.stalk_limit,limit=1] run function blue:tr/effects/eye/stalk/decay
 tag @a[tag=blue.tr.stalk_limit] remove blue.tr.stalk_limit
-execute if score @s blue.tr.secondary_cooldown matches 1.. run return run title @s actionbar {"text":"##########","color":"dark_green","italic":true,"obfuscated":true}
+execute if score @s blue.tr.primary_cooldown matches 1.. run return run title @s actionbar {"text":"##########","color":"dark_green","italic":true,"obfuscated":true}
 execute unless score @s blue.tr.secondary_data matches 19.. run return run title @s actionbar {"text":"👁👁👁👁👁👁👁👁👁👁","color":"dark_green","italic":true}
 execute if score @s blue.tr.secondary_data matches 20..39 run title @s actionbar ["",{"text":"👁","color":"green","bold":true},{"text":"👁👁👁👁👁👁👁👁👁","color":"dark_green","italic":true}]
 execute if score @s blue.tr.secondary_data matches 40..59 run title @s actionbar ["",{"text":"👁👁","color":"green","bold":true},{"text":"👁👁👁👁👁👁👁👁","color":"dark_green","italic":true}]

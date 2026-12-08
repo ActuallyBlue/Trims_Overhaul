@@ -1,0 +1,1 @@
+execute if entity @s[tag=blue.tr.spire] run function blue:tr/debug/revoke/z/main {trim:"spire","log":{"translate":"Spire","color":"#BE20C7"}}

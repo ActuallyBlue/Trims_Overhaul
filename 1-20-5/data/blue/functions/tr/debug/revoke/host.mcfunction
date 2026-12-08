@@ -1,0 +1,1 @@
+execute if entity @s[tag=blue.tr.host] run function blue:tr/debug/revoke/z/main {trim:"host","log":{"translate":"Host","color":"#A34646"}}

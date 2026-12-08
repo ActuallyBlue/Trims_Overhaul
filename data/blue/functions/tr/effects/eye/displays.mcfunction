@@ -12,7 +12,7 @@ execute if score #.temp blue.misc matches 200.. run playsound item.totem.use pla
 execute if score #.temp blue.misc matches 200.. anchored eyes positioned ^ ^ ^1.5 run function blue:tr/effects/eye/stalk/cast
 execute if score #.temp blue.misc matches 200.. run tag @a[tag=blue.tr.stalk_limit] remove blue.tr.stalk_limit
 execute store result score @s blue.tr.schedule_context run schedule function blue:tr/effects/eye/stalk/actionbar 3t append
-execute if score @s blue.tr.secondary_cooldown matches 1.. run return 0
+execute if score @s blue.tr.primary_cooldown matches 1.. run return 0
 execute unless score #.temp blue.misc matches 20.. run title @s actionbar {"text":"👁👁👁👁👁👁👁👁👁👁","color":"dark_gray","italic":true}
 execute if score #.temp blue.misc matches 20..39 run title @s actionbar ["",{"text":"👁","color":"gray","bold":true},{"text":"👁👁👁👁👁👁👁👁👁","color":"dark_gray","italic":true}]
 execute if score #.temp blue.misc matches 40..59 run title @s actionbar ["",{"text":"👁👁","color":"gray","bold":true},{"text":"👁👁👁👁👁👁👁👁","color":"dark_gray","italic":true}]

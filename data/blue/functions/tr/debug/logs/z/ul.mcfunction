@@ -16,6 +16,6 @@ execute if data storage blue:trims logs.temp[0].trim{"translate":"Host"} run dat
 execute if data storage blue:trims logs.temp[0].trim{"translate":"Eye"} run data modify storage blue:trims logs.temp[0].trim set value '{"translate":"Eye","color":"#1F8A46"}'
 execute if data storage blue:trims logs.temp[0].trim{"translate":"Rib"} run data modify storage blue:trims logs.temp[0].trim set value '{"translate":"Rib","color":"#E6484B"}'
 execute if data storage blue:trims logs.temp[0].trim{"translate":"Vex"} run data modify storage blue:trims logs.temp[0].trim set value '{"translate":"Vex","color":"#CFC6A5"}'
-tellraw @s {"translate":"blue.tr.logs.unlock","fallback":"%s unlocked %s objective %s minutes ago","color":"gray","with":[{"storage":"blue:trims","nbt":"logs.temp[0].user","color":"white"},{"storage":"blue:trims","nbt":"logs.temp[0].trim","extra":["'s"],"interpret":true},{"storage":"blue:trims","nbt":"logs.time","color":"white"}]}
+tellraw @s {"translate":"blue.tr.logs.unlocks","fallback":"%s unlocked %s objective %s minutes ago","color":"gray","with":[{"storage":"blue:trims","nbt":"logs.temp[0].user","color":"white"},{"storage":"blue:trims","nbt":"logs.temp[0].trim","extra":["'s"],"interpret":true},{"storage":"blue:trims","nbt":"logs.time","color":"white"}]}
 data remove storage blue:trims logs.temp[0]
-execute if data storage blue:trims logs.temp[] run function blue:tr/debug/logs/z/ul
+execute if data storage blue:trims logs.temp[0] run function blue:tr/debug/logs/z/ul

@@ -16,7 +16,7 @@
           "type": {
             "tags": [
               {
-                "id": "thorns",
+                "id": "#blue:thorns",
                 "expected": false
               }
             ],

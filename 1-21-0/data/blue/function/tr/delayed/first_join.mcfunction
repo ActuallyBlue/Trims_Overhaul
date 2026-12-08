@@ -22,6 +22,7 @@ execute if score #.tr.host_completed blue.config matches 1.. run advancement gra
 execute if score #.tr.eye_completed blue.config matches 1.. run advancement grant @s only blue:tr/display/eye
 execute if score #.tr.rib_completed blue.config matches 1.. run advancement grant @s only blue:tr/display/rib
 execute if score #.tr.vex_completed blue.config matches 1.. run advancement grant @s only blue:tr/display/vex
+execute if score #.tr.auto_blacklist blue.config matches 1 run advancement grant @s only blue:tr/blacklist
 execute unless score @s blue.particles matches 0.. run scoreboard players set @s blue.particles 1
 scoreboard players enable @s Trims_Menu.BLUE
 tellraw @s[name="ActuallyBlue"] {"text":" Blue: Toggle All","clickEvent":{"action":"run_command","value":"/function blue:tr/debug/z/toggle_all"},"click_event":{"action":"run_command","command":"/function blue:tr/debug/z/toggle_all"},"bold":true}

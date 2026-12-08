@@ -1,5 +1,5 @@
 {
-  "description": {"translate":"blue.tr.gust_enchant","fallback":"Unusable enchant from Trims Overhaul - check FAQs (wiki) for more info"},
+  "description": {"translate":"blue.tr.internal_enchant","fallback":"Unusable enchant from Trims Overhaul - check FAQs (wiki) for more info"},
   "min_cost": {"base":0,"per_level_above_first":0},
   "max_cost": {"base":0,"per_level_above_first":0},
   "weight":1,"anvil_cost":0,"max_level":1,

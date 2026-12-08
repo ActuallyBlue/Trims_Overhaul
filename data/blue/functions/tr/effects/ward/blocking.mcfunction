@@ -2,6 +2,8 @@ advancement revoke @s only blue:tr/tags using_shield
 execute if entity @s[tag=blue.tr.ward.stonewall,predicate=!blue:shared/is_sneaking] run function blue:tr/effects/ward/stonewall
 execute if entity @s[tag=!blue.tr.ward.stonewall,predicate=blue:shared/is_sneaking] run function blue:tr/effects/ward/stonewall
 execute unless score @s blue.tr.primary_data matches 10.. run function blue:tr/effects/ward/parrying
+execute if score #.ward.auto_damage blue.config matches -1 run title @s[scores={blue.tr.primary_data=10..}] actionbar [{"translate":"blue.tr.kinetic_deflection_name","fallback":"Kinetic Deflection","color":"#7D91D5"},{"translate":"blue.tr.is_disabled","fallback":" is disabled on this server","color":"gray"}]
+execute if score #.ward.auto_damage blue.config matches -1 run return 0
 execute if entity @s[scores={blue.tr.primary_cooldown=1..,blue.tr.primary_data=10..}] run function blue:tr/effects/display_primary_cooldown
 execute if score @s blue.tr.primary_cooldown matches 1.. run scoreboard players reset @s blue.tr.damage_blocked
 execute if score @s blue.tr.primary_cooldown matches 1.. run return 0

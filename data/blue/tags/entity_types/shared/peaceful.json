@@ -72,6 +72,7 @@
     {"id":"twilightforest:penguin","required":false},
     {"id":"ecologics:coconut_crab","required":false},
     {"id":"ecologics:penguin","required":false},
-    {"id":"ecologics:squirrel","required":false}
+    {"id":"ecologics:squirrel","required":false},
+    {"id":"goblintraders:goblin_trader","required":false}
   ]
 }

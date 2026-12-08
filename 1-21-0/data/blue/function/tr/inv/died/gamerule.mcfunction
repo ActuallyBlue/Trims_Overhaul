@@ -1,1 +1,1 @@
-execute store success score #.temp blue.misc run gamerule keepInventory
+execute store result score #.temp blue.misc run gamerule keepInventory

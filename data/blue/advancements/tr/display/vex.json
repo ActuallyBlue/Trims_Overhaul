@@ -5,7 +5,7 @@
          "id": "vex_armor_trim_smithing_template"
       },
       "title": {"translate":"trim_pattern.minecraft.vex"},
-      "description": {"translate":"blue.tr.adv.vex.desc","fallback":"Enemies caught away from allies quickly realize how punishing their disadvantage can be"},
+      "description": {"translate":"blue.tr.adv.vex_description","fallback":"The mimic's defeat taught the Isolator more value in solitude. With no others beside it, every strike grew sharper."},
       "announce_to_chat": false,
       "show_toast": false
   },

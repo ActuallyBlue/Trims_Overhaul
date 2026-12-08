@@ -1,0 +1,9 @@
+attribute @s fall_damage_multiplier modifier remove blue:tr.trim
+attribute @s safe_fall_distance modifier remove blue:tr.trim
+attribute @s attack_knockback modifier remove blue:tr.trim
+attribute @s gravity modifier remove blue:tr.trim
+attribute @s gravity modifier remove blue:tr.trial_chambers
+attribute @s block_interaction_range modifier remove blue:tr.trim
+attribute @s block_break_speed modifier remove blue:tr.trim
+attribute @s mining_efficiency modifier remove blue:tr.trim
+attribute @s step_height modifier remove blue:tr.trim

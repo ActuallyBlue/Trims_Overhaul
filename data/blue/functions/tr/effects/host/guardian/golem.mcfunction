@@ -1,6 +1,6 @@
 schedule function blue:tr/effects/host/guardian/loop 2t
 scoreboard players operation #.link blue.id = @s blue.id
-execute store success score #.temp blue.misc run advancement revoke @a[scores={blue.tr.current_trim=4},predicate=blue:shared/id_link,limit=1] only blue:tr/tags heavy_hit
+execute store success score #.temp blue.misc run advancement revoke @a[scores={blue.tr.current_trim=4},predicate=blue:shared/id_link,limit=1] only blue:tr/tags sacrifice_hit
 execute if score #.temp blue.misc matches 1 run scoreboard players add @a[scores={blue.tr.current_trim=4},predicate=blue:shared/id_link,limit=1] blue.tr.secondary_data 1
 execute as @a[scores={blue.tr.current_trim=4,blue.tr.secondary_data=2..},predicate=blue:shared/id_link,limit=1] at @s run function blue:tr/effects/host/sacrifice
 scoreboard players add @s blue.misc 1

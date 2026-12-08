@@ -1,6 +1,6 @@
 advancement revoke @s only blue:tr/quests/shaper_kill
-execute if score #.tr.shaper_completed blue.config matches 2 unless entity @s[tag=blue.tr.shaper] run advancement revoke @s only blue:tr/quests/shaper_multi
-execute if score #.tr.shaper_completed blue.config matches 2 unless entity @s[tag=blue.tr.shaper] run return 0
+execute if score #.tr.shaper_completed blue.config matches 2 if entity @s[tag=!blue.tr.shaper] run advancement revoke @s only blue:tr/quests/shaper_multi
+execute if score #.tr.shaper_completed blue.config matches 2 if entity @s[tag=!blue.tr.shaper] run return 0
 execute if score #.tr.shaper_completed blue.config matches 3 if entity @s[tag=blue.tr.shaper] run advancement revoke @s only blue:tr/quests/shaper_multi
 execute if score #.tr.shaper_completed blue.config matches 3 if entity @s[tag=blue.tr.shaper] run return 0
 execute if score #.tr.require_unlock blue.config matches 1 if entity @s[advancements={blue:tr/tags={unlocked_shaper=false}}] run advancement revoke @s only blue:tr/quests/shaper_multi

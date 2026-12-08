@@ -1,3 +1,4 @@
+execute if score @s blue.tr.secondary_cooldown matches 1.. run function blue:tr/effects/secondary_cooldown
 scoreboard players set #.tide.recharge blue.misc 90
 execute store success score #.swimming blue.misc if predicate blue:shared/is_swimming
 execute store success score @s blue.tr.ambient unless score @s blue.tr.ambient matches 1
@@ -10,7 +11,7 @@ execute if predicate blue:tr/holding_conduit run function blue:tr/effects/tide/c
 execute store success score #.temp blue.misc if predicate blue:tr/hold_trident
 execute unless score #.temp blue.misc = @s blue.tr.fourth_data run function blue:tr/effects/tide/technique
 execute if biome ~ ~ ~ #is_ocean if entity @s[y=0,dy=500] run function blue:tr/effects/tide/aquatic/in_ocean
-execute if entity @s[predicate=blue:shared/is_sneaking,advancements={blue:tr/tags={not_sneaking=true}}] run function blue:tr/effects/tide/tap_sneak
+execute if entity @s[predicate=blue:shared/is_sneaking,advancements={blue:tr/not_sneaking=true}] run function blue:tr/effects/tide/tap_sneak
 execute if score @s blue.tr.ambient matches 1 as @e[tag=!blue.tr.tide.checked,type=trident,distance=..16] run function blue:tr/effects/tide/loyalty/check
 execute if score #.60 blue.misc matches 30 if block ~ ~ ~ lava run function blue:tr/effects/tide/aquatic/lava
 execute if score #.tide.recharge blue.misc matches 90 run scoreboard players reset @s blue.tr.primary_data

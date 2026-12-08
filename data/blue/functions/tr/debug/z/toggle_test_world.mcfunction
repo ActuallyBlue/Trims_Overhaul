@@ -32,98 +32,98 @@ give @s zombie_spawn_egg
 advancement grant @s only blue:tr/inv_checks
 function blue:tr/inv/unequip/attributes
 function blue:tr/inv/unequip/scores
-execute if score #t Set_Trim matches 2 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:wayfinder",material:netherite}}
-execute if score #t Set_Trim matches 2 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:wayfinder",material:netherite}}
-execute if score #t Set_Trim matches 2 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:wayfinder",material:netherite}}
-execute if score #t Set_Trim matches 2 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:wayfinder",material:netherite}}
+execute if score #t Set_Trim matches 2 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:wayfinder",material:"minecraft:netherite"}}
+execute if score #t Set_Trim matches 2 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:wayfinder",material:"minecraft:netherite"}}
+execute if score #t Set_Trim matches 2 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:wayfinder",material:"minecraft:netherite"}}
+execute if score #t Set_Trim matches 2 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:wayfinder",material:"minecraft:netherite"}}
 execute if score #t Set_Trim matches 2 run give @s compass
 execute if score #t Set_Trim matches 2 run give @s lodestone
 execute if score #t Set_Trim matches 2 run give @s filled_map
 execute if score #t Set_Trim matches 2 run give @s fishing_rod
-execute if score #t Set_Trim matches 3 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:silence",material:diamond}}
-execute if score #t Set_Trim matches 3 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:silence",material:diamond}}
-execute if score #t Set_Trim matches 3 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:silence",material:diamond}}
-execute if score #t Set_Trim matches 3 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:silence",material:diamond}}
+execute if score #t Set_Trim matches 3 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:silence",material:"minecraft:diamond"}}
+execute if score #t Set_Trim matches 3 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:silence",material:"minecraft:diamond"}}
+execute if score #t Set_Trim matches 3 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:silence",material:"minecraft:diamond"}}
+execute if score #t Set_Trim matches 3 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:silence",material:"minecraft:diamond"}}
 execute if score #t Set_Trim matches 3 run give @s echo_shard 64
-execute if score #t Set_Trim matches 4 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:shaper",material:copper}}
-execute if score #t Set_Trim matches 4 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:shaper",material:copper}}
-execute if score #t Set_Trim matches 4 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:shaper",material:copper}}
-execute if score #t Set_Trim matches 4 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:shaper",material:copper}}
+execute if score #t Set_Trim matches 4 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:shaper",material:"minecraft:copper"}}
+execute if score #t Set_Trim matches 4 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:shaper",material:"minecraft:copper"}}
+execute if score #t Set_Trim matches 4 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:shaper",material:"minecraft:copper"}}
+execute if score #t Set_Trim matches 4 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:shaper",material:"minecraft:copper"}}
 execute if score #t Set_Trim matches 4 run give @s diamond_pickaxe
 execute if score #t Set_Trim matches 4 run give @s tnt 32
-execute if score #t Set_Trim matches 5 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:sentry",material:diamond}}
-execute if score #t Set_Trim matches 5 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:sentry",material:diamond}}
-execute if score #t Set_Trim matches 5 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:sentry",material:diamond}}
-execute if score #t Set_Trim matches 5 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:sentry",material:diamond}}
+execute if score #t Set_Trim matches 5 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:sentry",material:"minecraft:diamond"}}
+execute if score #t Set_Trim matches 5 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:sentry",material:"minecraft:diamond"}}
+execute if score #t Set_Trim matches 5 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:sentry",material:"minecraft:diamond"}}
+execute if score #t Set_Trim matches 5 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:sentry",material:"minecraft:diamond"}}
 execute if score #t Set_Trim matches 5 run give @s crossbow{Enchantments:[{lvl:3s,id:quick_charge}]}
 execute if score #t Set_Trim matches 5 run give @s arrow 16
-execute if score #t Set_Trim matches 6 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:raiser",material:lapis}}
-execute if score #t Set_Trim matches 6 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:raiser",material:lapis}}
-execute if score #t Set_Trim matches 6 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:raiser",material:lapis}}
-execute if score #t Set_Trim matches 6 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:raiser",material:lapis}}
+execute if score #t Set_Trim matches 6 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:raiser",material:"minecraft:lapis"}}
+execute if score #t Set_Trim matches 6 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:raiser",material:"minecraft:lapis"}}
+execute if score #t Set_Trim matches 6 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:raiser",material:"minecraft:lapis"}}
+execute if score #t Set_Trim matches 6 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:raiser",material:"minecraft:lapis"}}
 execute if score #t Set_Trim matches 6 run give @s experience_bottle
 execute if score #t Set_Trim matches 6 run xp set @s 60 levels
-execute if score #t Set_Trim matches 7 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:coast",material:emerald}}
-execute if score #t Set_Trim matches 7 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:coast",material:emerald}}
-execute if score #t Set_Trim matches 7 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:coast",material:emerald}}
-execute if score #t Set_Trim matches 7 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:coast",material:emerald}}
+execute if score #t Set_Trim matches 7 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:coast",material:"minecraft:emerald"}}
+execute if score #t Set_Trim matches 7 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:coast",material:"minecraft:emerald"}}
+execute if score #t Set_Trim matches 7 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:coast",material:"minecraft:emerald"}}
+execute if score #t Set_Trim matches 7 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:coast",material:"minecraft:emerald"}}
 execute if score #t Set_Trim matches 7 run give @s trident{Enchantments:[{lvl:3s,id:loyalty}]}
 execute if score #t Set_Trim matches 7 run give @s cod 32
 execute if score #t Set_Trim matches 7 run give @s pufferfish 32
 execute if score #t Set_Trim matches 7 run give @s salmon 32
 execute if score #t Set_Trim matches 7 run give @s tropical_fish 32
-execute if score #t Set_Trim matches 8 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:snout",material:gold}}
-execute if score #t Set_Trim matches 8 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:snout",material:gold}}
-execute if score #t Set_Trim matches 8 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:snout",material:gold}}
-execute if score #t Set_Trim matches 8 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:snout",material:gold}}
+execute if score #t Set_Trim matches 8 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:snout",material:"minecraft:gold"}}
+execute if score #t Set_Trim matches 8 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:snout",material:"minecraft:gold"}}
+execute if score #t Set_Trim matches 8 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:snout",material:"minecraft:gold"}}
+execute if score #t Set_Trim matches 8 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:snout",material:"minecraft:gold"}}
 execute if score #t Set_Trim matches 8 run give @s gold_nugget 32
 execute if score #t Set_Trim matches 8 run give @s gold_ingot 32
 execute if score #t Set_Trim matches 8 run give @s gold_block 32
-execute if score #t Set_Trim matches 9 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:spire",material:amethyst}}
-execute if score #t Set_Trim matches 9 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:spire",material:amethyst}}
-execute if score #t Set_Trim matches 9 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:spire",material:amethyst}}
-execute if score #t Set_Trim matches 9 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:spire",material:amethyst}}
+execute if score #t Set_Trim matches 9 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:spire",material:"minecraft:amethyst"}}
+execute if score #t Set_Trim matches 9 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:spire",material:"minecraft:amethyst"}}
+execute if score #t Set_Trim matches 9 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:spire",material:"minecraft:amethyst"}}
+execute if score #t Set_Trim matches 9 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:spire",material:"minecraft:amethyst"}}
 execute if score #t Set_Trim matches 9 run give @s dragon_breath 16
-execute if score #t Set_Trim matches 10 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:dune",material:iron}}
-execute if score #t Set_Trim matches 10 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:dune",material:iron}}
-execute if score #t Set_Trim matches 10 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:dune",material:iron}}
-execute if score #t Set_Trim matches 10 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:dune",material:iron}}
+execute if score #t Set_Trim matches 10 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:dune",material:"minecraft:iron"}}
+execute if score #t Set_Trim matches 10 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:dune",material:"minecraft:iron"}}
+execute if score #t Set_Trim matches 10 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:dune",material:"minecraft:iron"}}
+execute if score #t Set_Trim matches 10 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:dune",material:"minecraft:iron"}}
 execute if score #t Set_Trim matches 10 run give @s sand 32
-execute if score #t Set_Trim matches 11 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:ward",material:netherite}}
-execute if score #t Set_Trim matches 11 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:ward",material:netherite}}
-execute if score #t Set_Trim matches 11 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:ward",material:netherite}}
-execute if score #t Set_Trim matches 11 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:ward",material:netherite}}
+execute if score #t Set_Trim matches 11 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:ward",material:"minecraft:netherite"}}
+execute if score #t Set_Trim matches 11 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:ward",material:"minecraft:netherite"}}
+execute if score #t Set_Trim matches 11 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:ward",material:"minecraft:netherite"}}
+execute if score #t Set_Trim matches 11 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:ward",material:"minecraft:netherite"}}
 execute if score #t Set_Trim matches 11 run give @s shield
-execute if score #t Set_Trim matches 12 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:host",material:redstone}}
-execute if score #t Set_Trim matches 12 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:host",material:redstone}}
-execute if score #t Set_Trim matches 12 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:host",material:redstone}}
-execute if score #t Set_Trim matches 12 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:host",material:redstone}}
+execute if score #t Set_Trim matches 12 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:host",material:"minecraft:redstone"}}
+execute if score #t Set_Trim matches 12 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:host",material:"minecraft:redstone"}}
+execute if score #t Set_Trim matches 12 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:host",material:"minecraft:redstone"}}
+execute if score #t Set_Trim matches 12 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:host",material:"minecraft:redstone"}}
 execute if score #t Set_Trim matches 12 run give @s iron_golem_spawn_egg
-execute if score #t Set_Trim matches 14 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:tide",material:lapis}}
-execute if score #t Set_Trim matches 14 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:tide",material:lapis}}
-execute if score #t Set_Trim matches 14 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:tide",material:lapis}}
-execute if score #t Set_Trim matches 14 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:tide",material:lapis}}
+execute if score #t Set_Trim matches 14 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:tide",material:"minecraft:lapis"}}
+execute if score #t Set_Trim matches 14 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:tide",material:"minecraft:lapis"}}
+execute if score #t Set_Trim matches 14 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:tide",material:"minecraft:lapis"}}
+execute if score #t Set_Trim matches 14 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:tide",material:"minecraft:lapis"}}
 execute if score #t Set_Trim matches 14 run give @s trident{Enchantments:[{lvl:3s,id:riptide}]}
 execute if score #t Set_Trim matches 14 run give @s trident{Enchantments:[{lvl:3s,id:loyalty}]}
-execute if score #t Set_Trim matches 16 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:eye",material:gold}}
-execute if score #t Set_Trim matches 16 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:eye",material:gold}}
-execute if score #t Set_Trim matches 16 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:eye",material:gold}}
-execute if score #t Set_Trim matches 16 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:eye",material:gold}}
+execute if score #t Set_Trim matches 16 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:eye",material:"minecraft:gold"}}
+execute if score #t Set_Trim matches 16 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:eye",material:"minecraft:gold"}}
+execute if score #t Set_Trim matches 16 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:eye",material:"minecraft:gold"}}
+execute if score #t Set_Trim matches 16 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:eye",material:"minecraft:gold"}}
 execute if score #t Set_Trim matches 16 run give @s ender_pearl 8
 execute if score #t Set_Trim matches 16 run give @s ender_eye 4
 execute if score #t Set_Trim matches 16 run give @s spyglass
-execute if score #t Set_Trim matches 17 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:vex",material:quartz}}
-execute if score #t Set_Trim matches 17 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:vex",material:quartz}}
-execute if score #t Set_Trim matches 17 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:vex",material:quartz}}
-execute if score #t Set_Trim matches 17 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:vex",material:quartz}}
+execute if score #t Set_Trim matches 17 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:vex",material:"minecraft:quartz"}}
+execute if score #t Set_Trim matches 17 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:vex",material:"minecraft:quartz"}}
+execute if score #t Set_Trim matches 17 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:vex",material:"minecraft:quartz"}}
+execute if score #t Set_Trim matches 17 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:vex",material:"minecraft:quartz"}}
 execute if score #t Set_Trim matches 17 run give @s diamond_axe
 execute if score #t Set_Trim matches 18 run give @s cornflower 16
-execute if score #t Set_Trim matches 18 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:wild",material:emerald}}
-execute if score #t Set_Trim matches 18 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:wild",material:emerald}}
-execute if score #t Set_Trim matches 18 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:wild",material:emerald}}
-execute if score #t Set_Trim matches 18 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:wild",material:emerald}}
+execute if score #t Set_Trim matches 18 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:wild",material:"minecraft:emerald"}}
+execute if score #t Set_Trim matches 18 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:wild",material:"minecraft:emerald"}}
+execute if score #t Set_Trim matches 18 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:wild",material:"minecraft:emerald"}}
+execute if score #t Set_Trim matches 18 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:wild",material:"minecraft:emerald"}}
 execute if score #t Set_Trim matches 19 run scoreboard players set @s blue.tr.combat -2400
-execute if score #t Set_Trim matches 19 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:rib",material:redstone}}
-execute if score #t Set_Trim matches 19 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:rib",material:redstone}}
-execute if score #t Set_Trim matches 19 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:rib",material:redstone}}
-execute if score #t Set_Trim matches 19 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:rib",material:redstone}}
+execute if score #t Set_Trim matches 19 run item replace entity @s armor.head with diamond_helmet{Trim:{pattern:"minecraft:rib",material:"minecraft:redstone"}}
+execute if score #t Set_Trim matches 19 run item replace entity @s armor.chest with diamond_chestplate{Trim:{pattern:"minecraft:rib",material:"minecraft:redstone"}}
+execute if score #t Set_Trim matches 19 run item replace entity @s armor.legs with diamond_leggings{Trim:{pattern:"minecraft:rib",material:"minecraft:redstone"}}
+execute if score #t Set_Trim matches 19 run item replace entity @s armor.feet with diamond_boots{Trim:{pattern:"minecraft:rib",material:"minecraft:redstone"}}

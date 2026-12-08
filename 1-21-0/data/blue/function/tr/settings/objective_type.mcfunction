@@ -1,3 +1,4 @@
+execute unless score #.temp blue.misc matches -123 run function blue:tr/debug/console/setting {msg:"changed objective_type"}
 execute unless score #.temp blue.misc matches -123 run scoreboard players operation #.temp blue.misc = #.tr.objective_type blue.config
 execute if score #.temp blue.misc matches 3 run scoreboard players set #.tr.objective_type blue.config 0
 execute if score #.temp blue.misc matches 3 run playsound block.note_block.chime player @s ~ ~ ~ 1 0.6

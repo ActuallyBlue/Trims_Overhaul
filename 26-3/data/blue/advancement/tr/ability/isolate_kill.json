@@ -15,7 +15,7 @@
         "killing_blow": {
           "tags": [
             {
-              "id": "thorns",
+              "id": "#blue:thorns",
               "expected": false
             }
           ],

@@ -53,7 +53,6 @@ advancement grant @s only blue:tr/inv_checks
 function blue:tr/inv/unequip/attributes
 function blue:tr/inv/unequip/scores
 scoreboard players reset @s blue.tr.combat
-execute unless entity @s[name="Fake_Player"] run scoreboard players operation fake_player Set_Trim = #t Set_Trim
 execute if score #t Set_Trim matches 21.. run item replace entity @s armor.head with diamond_helmet[custom_data={t:i},enchantments={protection:4}]
 execute if score #t Set_Trim matches 21.. run item replace entity @s armor.chest with diamond_chestplate[custom_data={t:i},enchantments={protection:4}]
 execute if score #t Set_Trim matches 21.. run item replace entity @s armor.legs with diamond_leggings[custom_data={t:i},enchantments={protection:4}]

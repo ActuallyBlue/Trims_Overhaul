@@ -1,0 +1,40 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_scores",
+            "entity": "this",
+            "scores": {
+              "blue.tr.primary_data": {
+                "min": 600
+              }
+            }
+          }
+        ],
+        "entity": {
+          "effects": {
+            "minecraft:resistance": {
+              "amplifier": {
+                "min": 3
+              }
+            }
+          }
+        },
+        "killing_blow": {
+          "tags": [
+            {
+              "id": "blue:tr/piercer",
+              "expected": true
+            }
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "blue:tr/effects/raiser/piercer/kill"
+  }
+}

@@ -3,7 +3,7 @@ execute unless score #.tr.ability_shortcuts blue.config matches 1..2 run return 
 execute if score @s blue.tr.current_trim matches 6 unless score @s blue.tr.primary_cooldown matches 1.. if score #.rib.strict_projectile blue.config matches 1 unless score @s blue.tr.combat matches 200.. anchored eyes run function blue:tr/effects/rib/proj/fireball/activate
 execute if score @s blue.tr.current_trim matches 6 unless score @s blue.tr.primary_cooldown matches 1.. unless score #.rib.strict_projectile blue.config matches 1 anchored eyes run function blue:tr/effects/rib/proj/fireball/activate
 execute if score @s blue.tr.current_trim matches 11 if block ~ ~-0.5 ~ #replaceable unless score @s blue.tr.secondary_cooldown matches 1.. run function blue:tr/effects/spire/guidance
-execute if score @s blue.tr.current_trim matches 11 unless predicate blue:shared/out_of_world unless score @s blue.tr.secondary_cooldown matches 1.. run function blue:tr/effects/spire/guidance
+execute if score @s blue.tr.current_trim matches 11 unless predicate blue:shared/in_world unless score @s blue.tr.secondary_cooldown matches 1.. run function blue:tr/effects/spire/guidance
 execute if score @s blue.tr.current_trim matches 12 unless score @s blue.tr.primary_cooldown matches 1.. if score @s blue.tr.third_data matches 1.. if score #.temp blue.misc matches 1 run function blue:tr/effects/tide/aquatic/burst/checks
 execute if score @s blue.tr.current_trim matches 13 if score @s blue.tr.primary_data matches 0.. rotated ~ -10 run function blue:tr/effects/vex/lunge/start
 execute if score @s blue.tr.current_trim matches 15 run effect give @s slow_falling 2 0 true

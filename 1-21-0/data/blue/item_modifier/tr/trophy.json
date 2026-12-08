@@ -1,0 +1,16 @@
+[
+  {
+    "function": "set_components",
+    "type": "set_components",
+    "components": {
+      "enchantment_glint_override": true,
+      "max_stack_size": 18,
+      "!food": {}
+    }
+  },
+  {
+    "function": "set_custom_data",
+    "type": "set_custom_data",
+    "tag": {"blue":{"tr":{"trophy":{"valid":true}}},"smithed":{"ignore":{"crafting":true,"functionality":true}}}
+  }
+]

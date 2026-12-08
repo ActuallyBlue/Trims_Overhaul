@@ -2,7 +2,8 @@
   "values": [
     "#compasses",
     "filled_map",
+    "map",
     "#spears",
-    "map"
+    {"id":"#clonable_maps","required":false}
   ]
 }

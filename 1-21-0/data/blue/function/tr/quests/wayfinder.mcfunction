@@ -1,5 +1,5 @@
 advancement revoke @s only blue:tr/quests/wayfinder_display
-execute if score #.tr.wayfinder_completed blue.config matches 1.. unless entity @s[tag=blue.tr.wayfinder] run return fail
+execute if score #.tr.wayfinder_completed blue.config matches 1.. if entity @s[tag=!blue.tr.wayfinder] run return fail
 execute if score #.tr.limit_owned_trims blue.config matches 1.. if entity @s[advancements={blue:tr/tags={trim_limit=true}}] run return fail
 scoreboard players operation #.temp blue.misc = @s blue.tr.structures
 scoreboard players set @s blue.tr.structures 0
@@ -25,7 +25,10 @@ scoreboard players add @s[advancements={blue:tr/quests/wayfinder={trail_ruins=tr
 scoreboard players add @s[advancements={blue:tr/quests/wayfinder={village=true}}] blue.tr.structures 1
 scoreboard players add @s[advancements={blue:tr/quests/wayfinder={trial_chamber=true}}] blue.tr.structures 1
 scoreboard players add @s[advancements={blue:tr/quests/wayfinder={abandoned_camp=true}}] blue.tr.structures 1
+function #blue:tr/compat/wayfinder_quest
 execute unless score #.temp blue.misc < @s blue.tr.structures run return fail
-playsound block.note_block.bell player @s[tag=!blue.tr.no_display] ~ ~ ~ 0.5 2
-title @s[tag=!blue.tr.no_display] actionbar [{"translate":"blue.tr.wayfinder_quest_info","fallback":"New Structure!","color":"#F1FFC8"},{"text":" • ","color":"gray"},{"score":{"name":"@s","objective":"blue.tr.structures"}},"/17"]
-execute if score @s blue.tr.structures matches 17 run function blue:tr/completion/wayfinder
+effect give @s[scores={blue.tr.current_trim=15}] speed 8 3 true
+particle enchant ~ ~2 ~ 0.3 0.4 0.3 1 8 force
+playsound entity.villager.work_cartographer player @s[tag=!blue.tr.no_display] ~ ~ ~ 0.7 0.9
+title @s[tag=!blue.tr.no_display] actionbar [{"translate":"blue.tr.wayfinder_quest_info","fallback":"New Structure!","color":"#F1FFC8"},{"text":" • ","color":"gray"},{"score":{"name":"@s","objective":"blue.tr.structures"}},"/",{"score":{"name":"#.tr.wayfinder_quest","objective":"blue.config"}}]
+execute if score @s blue.tr.structures >= #.tr.wayfinder_quest blue.config run function blue:tr/completion/z/wayfinder/start

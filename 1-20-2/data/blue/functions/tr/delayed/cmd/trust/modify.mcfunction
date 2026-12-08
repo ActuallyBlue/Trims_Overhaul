@@ -1,2 +1,2 @@
-$execute if entity @s[tag=blue.tr.trusted_player] run return run data remove storage blue:trims trust_list.$(id).$(target_id)
-$execute unless entity @s[tag=blue.tr.trusted_player] run data modify storage blue:trims trust_list.$(id).$(target_id) set value true
+$execute if entity @s[tag=blue.tr.trusted_player] run data remove storage blue:trims trust_list.$(id).$(target_id)
+$execute if entity @s[tag=!blue.tr.trusted_player] run data modify storage blue:trims trust_list.$(id).$(target_id) set value true

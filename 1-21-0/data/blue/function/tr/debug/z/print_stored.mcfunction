@@ -1,0 +1,3 @@
+$data modify entity b163102f-0-c-0-1 equipment.mainhand set value {"id":"$(id)",components:$(components)}
+execute as b163102f-0-c-0-1 run loot replace entity @s weapon.offhand fish {pools:[{rolls:1,entries:[{type:item,name:stone,modifier:[{type:copy_components,source:tool}]}]}]} ~ ~ ~ mainhand
+$tellraw @s {"translate":" %s x%s (%s)","color":"gray","with":[{"entity":"b163102f-0-c-0-1","nbt":"equipment.offhand.components.minecraft:item_name","italic":true,"interpret":true,"hoverEvent":{"action":"show_item","contents":{"id":"$(id)","components":$(components)}},"hover_event":{"action":"show_item","id":"$(id)","components":$(components)}},"$(count)",{"storage":"blue:shared","nbt":"players[{id:$(player_id)}].name","interpret":true,"color":"white"}]}

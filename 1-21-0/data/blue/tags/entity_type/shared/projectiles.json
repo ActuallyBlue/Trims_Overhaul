@@ -8,6 +8,7 @@
     "snowball",
     "#arrows",
     "egg",
+    {"id":"ice_ball","required":false},
     {"id":"#c:arrows","required":false},
     {"id":"archery:arrow_entity","required":false},
     {"id":"projectiles:arrow","required":false},

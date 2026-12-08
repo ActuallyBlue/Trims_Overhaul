@@ -1,0 +1,47 @@
+{
+  "criteria": {
+    "any": {
+      "trigger": "player_killed_entity",
+      "conditions": {
+        "killing_blow": {
+          "tags": [
+            {
+              "id": "blue:tr/vortex",
+              "expected": true
+            }
+          ]
+        }
+      }
+    },
+    "warden": {
+      "trigger": "player_killed_entity",
+      "conditions": {
+        "killing_blow": {
+          "tags": [
+            {
+              "id": "blue:tr/vortex",
+              "expected": true
+            }
+          ]
+        },
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "warden",
+            "team": "blue.tr.silence"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "any",
+      "warden"
+    ]
+  ],
+  "rewards": {
+    "function": "blue:tr/effects/silence/vortex/kill"
+  }
+}

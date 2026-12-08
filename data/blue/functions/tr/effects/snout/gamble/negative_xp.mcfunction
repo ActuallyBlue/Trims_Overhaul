@@ -1,3 +1,3 @@
 title @s actionbar {"translate":"blue.tr.gamble.negative_experience","fallback":"Negative Experience","color":"gray"}
-execute at @a[tag=!blue.tr.trusted_player,distance=..12,gamemode=!spectator,gamemode=!creative] run function blue:tr/effects/snout/gamble/give_xp
-execute as @a[tag=blue.tr.trusted_player,distance=..12,gamemode=!spectator,gamemode=!creative] at @s run function blue:tr/effects/snout/gamble/remove_xp
+execute positioned as @a[tag=!blue.tr.trusted_player,distance=..12,gamemode=!spectator,gamemode=!creative] run function blue:tr/effects/snout/gamble/give_xp
+execute as @a[tag=blue.tr.trusted_player,distance=..12,gamemode=!spectator,gamemode=!creative] positioned as @s run function blue:tr/effects/snout/gamble/remove_xp

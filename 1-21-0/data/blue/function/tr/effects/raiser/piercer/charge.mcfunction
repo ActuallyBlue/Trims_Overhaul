@@ -1,4 +1,4 @@
-particle effect ~ ~-0.1 ~ 0.2 0.35 0.2 1 1
+particle effect ~ ~-0.1 ~ 0.2 0.35 0.2 1 1 normal @a[scores={blue.particles=1..},distance=..32]
 scoreboard players add @s blue.tr.primary_data 2
 scoreboard players remove @s[scores={blue.tr.primary_data=1..,blue.tr.primary_cooldown=1..}] blue.tr.primary_data 1
 execute if items entity @s weapon experience_bottle run scoreboard players set @s blue.tr.primary_data 2

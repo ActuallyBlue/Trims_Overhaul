@@ -1,2 +1,2 @@
 execute if items entity @s contents #blue:tr/undermine positioned ^ ^-0.5 ^-1.5 if entity @a[distance=..0.01,tag=blue.tr.current_tick,predicate=blue:shared/is_sneaking,limit=1] at @s if block ~ ~-1 ~ #blue:trims/undermine run return run fill ~ ~-1 ~ ~ ~-1 ~ air destroy
-execute if items entity @s contents tnt[count=1] run function blue:tr/effects/shaper/tnt/check
+execute if items entity @s contents tnt[count=1,!custom_data~{blue:{tr:{trophy:{valid:1b}}}}] run function blue:tr/effects/shaper/tnt/check

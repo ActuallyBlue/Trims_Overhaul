@@ -1,0 +1,1 @@
+execute if entity @s[tag=blue.tr.vex] run function blue:tr/debug/revoke/z/main {trim:"vex","log":{"translate":"Vex","color":"#CFC6A5"}}

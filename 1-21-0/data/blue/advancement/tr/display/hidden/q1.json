@@ -4,7 +4,7 @@
           "id": "structure_void"
       },
       "title": {"translate":"blue.tr.adv.q1.title","fallback":"Objective Not Working"},
-      "description": {"translate":"blue.tr.adv.q1.desc","fallback":"If you're positive you're doing it correctly, then the objective has either already been completed, or the server has changed it to another type."},
+      "description": {"translate":"blue.tr.adv.q1.desc","fallback":"If it's unlocked, incomplete, and you aren't blacklisted then ask for help in the Discord. Can all be viewed in the [Info] -> [Objectives] menu."},
       "announce_to_chat": false,
       "show_toast": false
   },

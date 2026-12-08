@@ -1,3 +1,4 @@
+execute unless score #.temp blue.misc matches -123 run function blue:tr/debug/console/setting {msg:"changed reload_message"}
 execute unless score #.temp blue.misc matches -123 store success score #.tr.reload_message blue.config unless score #.tr.reload_message blue.config matches 1
 execute unless score #.temp blue.misc matches -123 if score #.tr.reload_message blue.config matches 0 run playsound block.note_block.chime player @s ~ ~ ~ 0.5 0.6
 execute unless score #.temp blue.misc matches -123 if score #.tr.reload_message blue.config matches 1 run playsound block.note_block.chime player @s ~ ~ ~ 0.5 0.9

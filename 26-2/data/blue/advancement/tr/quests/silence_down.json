@@ -19,7 +19,8 @@
               {"condition":"location_check","offsetY":-1,"offsetX":1,"predicate":{"block":{"blocks":["minecraft:reinforced_deepslate"]}}},
               {"condition":"location_check","offsetY":-1,"offsetX":-1,"predicate":{"block":{"blocks":["minecraft:reinforced_deepslate"]}}},
               {"condition":"location_check","offsetY":-1,"offsetZ":1,"predicate":{"block":{"blocks":["minecraft:reinforced_deepslate"]}}},
-              {"condition":"location_check","offsetY":-1,"offsetZ":-1,"predicate":{"block":{"blocks":["minecraft:reinforced_deepslate"]}}}
+              {"condition":"location_check","offsetY":-1,"offsetZ":-1,"predicate":{"block":{"blocks":["minecraft:reinforced_deepslate"]}}},
+              {"condition":"entity_properties","entity":"this","predicate":{"effects":{"resistance":{}}}}
             ]
           },
           {"condition":"inverted","term":{"condition":"value_check","value":{"type":"score","target":{"type":"fixed","name":"#.tr.silence_completed"},"score":"blue.config"},"range":1}},
@@ -38,6 +39,6 @@
     }
   },
   "rewards": {
-    "function": "blue:tr/quests/silence"
+    "function": "blue:tr/quests/silence_down"
   }
 }

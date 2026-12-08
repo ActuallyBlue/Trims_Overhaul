@@ -1,0 +1,1 @@
+$data modify storage blue:trims dialog.screen.title[-1].text set from storage blue:shared players[{id:$(id)}].name

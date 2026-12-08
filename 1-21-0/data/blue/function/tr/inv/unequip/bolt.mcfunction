@@ -1,3 +1,3 @@
 function blue:tr/inv/unequip/scores
-function blue:tr/inv/unequip/attributes
 tag @s remove blue.tr.trim.bolt
+function blue:tr/inv/unequip/new_attributes

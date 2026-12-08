@@ -1,4 +1,4 @@
-data modify storage blue:trims item set from entity @s
+data modify storage blue:trims item.Motion set from entity @s Motion
 execute if data storage blue:trims item.Item.tag.Trim{pattern:"minecraft:eye"} run item replace entity b163102f-0-0-0-100000000 weapon with eye_armor_trim_smithing_template
 execute if data storage blue:trims item.Item.tag.Trim{pattern:"minecraft:rib"} run item replace entity b163102f-0-0-0-100000000 weapon with rib_armor_trim_smithing_template
 execute if data storage blue:trims item.Item.tag.Trim{pattern:"minecraft:vex"} run item replace entity b163102f-0-0-0-100000000 weapon with vex_armor_trim_smithing_template
@@ -17,16 +17,18 @@ execute if data storage blue:trims item.Item.tag.Trim{pattern:"minecraft:silence
 execute if data storage blue:trims item.Item.tag.Trim{pattern:"minecraft:wayfinder"} run item replace entity b163102f-0-0-0-100000000 weapon with wayfinder_armor_trim_smithing_template
 scoreboard players set #.template_loot blue.misc 1
 item modify entity b163102f-0-0-0-100000000 weapon blue:tr/template
-execute if data storage blue:trims item.Item.tag.Trim{material:"minecraft:quartz"} run summon item ~ ~ ~ {PickupDelay:40s,Item:{id:"quartz",Count:1b},Tags:["blue.tr.checked","blue.tr.untrim_temp"]}
-execute if data storage blue:trims item.Item.tag.Trim{material:"minecraft:iron"} run summon item ~ ~ ~ {PickupDelay:40s,Item:{id:"iron_ingot",Count:1b},Tags:["blue.tr.checked","blue.tr.untrim_temp"]}
-execute if data storage blue:trims item.Item.tag.Trim{material:"minecraft:gold"} run summon item ~ ~ ~ {PickupDelay:40s,Item:{id:"gold_ingot",Count:1b},Tags:["blue.tr.checked","blue.tr.untrim_temp"]}
-execute if data storage blue:trims item.Item.tag.Trim{material:"minecraft:emerald"} run summon item ~ ~ ~ {PickupDelay:40s,Item:{id:"emerald",Count:1b},Tags:["blue.tr.checked","blue.tr.untrim_temp"]}
-execute if data storage blue:trims item.Item.tag.Trim{material:"minecraft:diamond"} run summon item ~ ~ ~ {PickupDelay:40s,Item:{id:"diamond",Count:1b},Tags:["blue.tr.checked","blue.tr.untrim_temp"]}
-execute if data storage blue:trims item.Item.tag.Trim{material:"minecraft:redstone"} run summon item ~ ~ ~ {PickupDelay:40s,Item:{id:"redstone",Count:1b},Tags:["blue.tr.checked","blue.tr.untrim_temp"]}
-execute if data storage blue:trims item.Item.tag.Trim{material:"minecraft:lapis"} run summon item ~ ~ ~ {PickupDelay:40s,Item:{id:"lapis_lazuli",Count:1b},Tags:["blue.tr.checked","blue.tr.untrim_temp"]}
-execute if data storage blue:trims item.Item.tag.Trim{material:"minecraft:copper"} run summon item ~ ~ ~ {PickupDelay:40s,Item:{id:"copper_ingot",Count:1b},Tags:["blue.tr.checked","blue.tr.untrim_temp"]}
-execute if data storage blue:trims item.Item.tag.Trim{material:"minecraft:amethyst"} run summon item ~ ~ ~ {PickupDelay:40s,Item:{id:"amethyst_shard",Count:1b},Tags:["blue.tr.checked","blue.tr.untrim_temp"]}
-execute if data storage blue:trims item.Item.tag.Trim{material:"minecraft:netherite"} run summon item ~ ~ ~ {PickupDelay:40s,Item:{id:"netherite_ingot",Count:1b},Tags:["blue.tr.checked","blue.tr.untrim_temp"]}
+summon item ~ ~ ~ {PickupDelay:40s,Item:{id:"blue_dye",Count:1b},Tags:["blue.tr.untrim_temp","blue.tr.untrim_item"]}
+data modify entity @e[tag=blue.tr.untrim_temp,distance=..9,type=item,limit=1] Item set from entity b163102f-0-0-0-100000000 HandItems[0]
+execute if data storage blue:trims item.Item.tag.Trim{material:"minecraft:quartz"} run summon item ~ ~0.5 ~ {PickupDelay:40s,Item:{id:"quartz",Count:1b},Tags:["blue.tr.untrim_temp","blue.tr.checked"]}
+execute if data storage blue:trims item.Item.tag.Trim{material:"minecraft:iron"} run summon item ~ ~0.5 ~ {PickupDelay:40s,Item:{id:"iron_ingot",Count:1b},Tags:["blue.tr.untrim_temp","blue.tr.checked"]}
+execute if data storage blue:trims item.Item.tag.Trim{material:"minecraft:gold"} run summon item ~ ~0.5 ~ {PickupDelay:40s,Item:{id:"gold_ingot",Count:1b},Tags:["blue.tr.untrim_temp","blue.tr.checked"]}
+execute if data storage blue:trims item.Item.tag.Trim{material:"minecraft:emerald"} run summon item ~ ~0.5 ~ {PickupDelay:40s,Item:{id:"emerald",Count:1b},Tags:["blue.tr.untrim_temp","blue.tr.checked"]}
+execute if data storage blue:trims item.Item.tag.Trim{material:"minecraft:diamond"} run summon item ~ ~0.5 ~ {PickupDelay:40s,Item:{id:"diamond",Count:1b},Tags:["blue.tr.untrim_temp","blue.tr.checked"]}
+execute if data storage blue:trims item.Item.tag.Trim{material:"minecraft:redstone"} run summon item ~ ~0.5 ~ {PickupDelay:40s,Item:{id:"redstone",Count:1b},Tags:["blue.tr.untrim_temp","blue.tr.checked"]}
+execute if data storage blue:trims item.Item.tag.Trim{material:"minecraft:lapis"} run summon item ~ ~0.5 ~ {PickupDelay:40s,Item:{id:"lapis_lazuli",Count:1b},Tags:["blue.tr.untrim_temp","blue.tr.checked"]}
+execute if data storage blue:trims item.Item.tag.Trim{material:"minecraft:copper"} run summon item ~ ~0.5 ~ {PickupDelay:40s,Item:{id:"copper_ingot",Count:1b},Tags:["blue.tr.untrim_temp","blue.tr.checked"]}
+execute if data storage blue:trims item.Item.tag.Trim{material:"minecraft:amethyst"} run summon item ~ ~0.5 ~ {PickupDelay:40s,Item:{id:"amethyst_shard",Count:1b},Tags:["blue.tr.untrim_temp","blue.tr.checked"]}
+execute if data storage blue:trims item.Item.tag.Trim{material:"minecraft:netherite"} run summon item ~ ~0.5 ~ {PickupDelay:40s,Item:{id:"netherite_ingot",Count:1b},Tags:["blue.tr.untrim_temp","blue.tr.checked"]}
 data remove entity @s Item.tag.Trim
-execute as @e[tag=blue.tr.untrim_temp,type=item,limit=2] run data modify entity @s Motion set from storage blue:trims item.Motion
-tag @e[tag=blue.tr.untrim_temp,type=item,limit=2] remove blue.tr.untrim_temp
+execute as @e[tag=blue.tr.untrim_temp,distance=..9,type=item,limit=2] run data modify entity @s Motion set from storage blue:trims item.Motion
+tag @e[tag=blue.tr.untrim_temp,distance=..9,type=item,limit=2] remove blue.tr.untrim_temp

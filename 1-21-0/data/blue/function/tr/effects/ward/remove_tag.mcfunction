@@ -1,0 +1,1 @@
+tag @e[tag=blue.tr.ward_trophy] remove blue.tr.ward_trophy

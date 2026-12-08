@@ -1,5 +1,5 @@
 scoreboard players operation #.temp blue.misc = @s blue.tr.combat
-execute if score #.temp blue.tr.combat matches -1.. run return fail
+execute if score #.temp blue.misc matches -1.. run return fail
 effect give @s slow_falling 1 0 true
 effect give @s resistance 1 0 true
 effect give @s weakness 1 10 true

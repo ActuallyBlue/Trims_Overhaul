@@ -1,7 +1,7 @@
 execute if entity @s[advancements={blue:tr/tags={trusted_self=false}}] run function blue:tr/delayed/cmd/trust/define/auto_self
 advancement grant @s[advancements={blue:tr/display/guides/trust=false}] only blue:tr/display/guides/trust
 function blue:tr/delayed/cmd/trust/define/main
-execute unless score @s Trims_Menu.BLUE matches 1000 store result storage blue:trims temp.click int 1 run scoreboard players get @s Trims_Menu.BLUE
+execute unless score @s Trims_Menu.BLUE matches 1000 store result storage blue:trims temp.int int 1 run scoreboard players get @s Trims_Menu.BLUE
 execute unless score @s Trims_Menu.BLUE matches 1000 store result score #.link blue.id run scoreboard players remove @s Trims_Menu.BLUE 1000
 execute unless score @s Trims_Menu.BLUE matches 1000 as @a[predicate=blue:shared/id_link,limit=1] run function blue:tr/delayed/cmd/trust/change with storage blue:trims temp
 execute unless score @s Trims_Menu.BLUE matches 1000 run tag @a[tag=blue.tr.trusted_player] remove blue.tr.trusted_player

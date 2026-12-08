@@ -15,7 +15,10 @@
               }
             ],
             "direct_entity": {
-              "type": "tnt"
+              "type": [
+                "tnt_minecart",
+                "tnt"
+              ]
             }
           }
         },

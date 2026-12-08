@@ -1,0 +1,7 @@
+execute store success score #.temp blue.misc if entity @s[advancements={blue:tr/tags={prefer_chat=true}}]
+execute if score #.temp blue.misc matches 1 run tellraw @s [{"translate":"blue.tr.prefer_chat","fallback":"Prefer Chat Menu","color":"gray","clickEvent":{"action":"run_command","value":"/trigger Trims_Menu.BLUE set 102"},"hoverEvent":{"action":"show_text","contents":{"translate":"blue.tr.prefer_chat.hover","fallback":"On 1.21.6+, menus will instead be through chat like usual instead of mostly dialog screens","color":"gray"}}},{"text":": ","color":"dark_gray"},{"translate":"options.off","color":"dark_red"}]
+execute if score #.temp blue.misc matches 1 run advancement revoke @s only blue:tr/tags prefer_chat
+execute if score #.temp blue.misc matches 1 run playsound block.lever.click player @s ~ ~ ~ 1 0.8
+execute if score #.temp blue.misc matches 0 run tellraw @s [{"translate":"blue.tr.prefer_chat","fallback":"Prefer Chat Menu","color":"gray","clickEvent":{"action":"run_command","value":"/trigger Trims_Menu.BLUE set 102"},"hoverEvent":{"action":"show_text","contents":{"translate":"blue.tr.prefer_chat.hover","fallback":"On 1.21.6+, menus will instead be through chat like usual instead of mostly dialog screens","color":"gray"}}},{"text":": ","color":"dark_gray"},{"translate":"options.on","color":"dark_green"}]
+execute if score #.temp blue.misc matches 0 run advancement grant @s only blue:tr/tags prefer_chat
+execute if score #.temp blue.misc matches 0 run playsound block.lever.click player @s ~ ~ ~ 1 1.2

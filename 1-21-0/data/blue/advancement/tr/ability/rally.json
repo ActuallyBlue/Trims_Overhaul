@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "req": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:goat_horn"
+        },
+        "player": {
+          "type_specific": {
+            "type": "player",
+            "advancements": {
+              "blue:tr/ability/rally": {
+                "location": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "location": {
+      "trigger": "location"
+    }
+  },
+  "rewards": {
+    "function": "blue:tr/effects/sentry/rally"
+  }
+}

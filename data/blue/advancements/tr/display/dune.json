@@ -5,7 +5,7 @@
          "id": "dune_armor_trim_smithing_template"
       },
       "title": {"translate":"trim_pattern.minecraft.dune"},
-      "description": {"translate":"blue.tr.adv.dune.desc","fallback":"Deserts burn strength into those who endure their storms and shifting ground"},
+      "description": {"translate":"blue.tr.adv.dune_description","fallback":"Beneath irregular sands the desert claimed its horde, dunes and blocks shifting to the hand of their new owner."},
       "announce_to_chat": false,
       "show_toast": false
   },

@@ -1,0 +1,3 @@
+loot replace block 200600 2 200600 container.10 loot blue:tr/z/head
+data modify storage blue:trims dialog.screen.actions[3].action.dialog.actions[6].action.dialog.inputs[2].options append value {id:""}
+data modify storage blue:trims dialog.screen.actions[3].action.dialog.actions[6].action.dialog.inputs[2].options[-1].id set from block 200600 2 200600 Items[{Slot:10b}].components."minecraft:profile".name

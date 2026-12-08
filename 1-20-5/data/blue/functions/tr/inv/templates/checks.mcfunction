@@ -1,3 +1,5 @@
+execute if items entity @s container.* #blue:tr/templates[custom_data~{blue:{trim:true}}] run function blue:tr/inv/templates/update_data
+scoreboard players set #.objective_temp blue.misc 2
 execute if items entity @s container.* wayfinder_armor_trim_smithing_template run function blue:tr/inv/templates/macro {trim:wayfinder}
 execute if items entity @s weapon.offhand wayfinder_armor_trim_smithing_template run function blue:tr/inv/templates/macro {trim:wayfinder}
 execute if items entity @s container.* silence_armor_trim_smithing_template run function blue:tr/inv/templates/macro {trim:silence}
@@ -30,7 +32,8 @@ execute if items entity @s container.* rib_armor_trim_smithing_template run func
 execute if items entity @s weapon.offhand rib_armor_trim_smithing_template run function blue:tr/inv/templates/macro {trim:rib}
 execute if items entity @s container.* vex_armor_trim_smithing_template run function blue:tr/inv/templates/macro {trim:vex}
 execute if items entity @s weapon.offhand vex_armor_trim_smithing_template run function blue:tr/inv/templates/macro {trim:vex}
-execute if score #.tr.template_clearing blue.config matches 1 run clear @s #blue:tr/templates[!custom_data~{blue:{trim:1b}}]
+scoreboard players set #.objective_temp blue.misc 0
+execute if score #.tr.template_clearing blue.config matches 1 run clear @s #blue:tr/templates[!custom_data~{blue:{tr:{template:1b}}}]
 execute unless score #.tr.template_clearing blue.config matches 2 run return run advancement revoke @s only blue:tr/has_template req
 clear @s[tag=!blue.tr.wayfinder] wayfinder_armor_trim_smithing_template
 clear @s[tag=!blue.tr.silence] silence_armor_trim_smithing_template

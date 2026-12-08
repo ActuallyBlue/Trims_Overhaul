@@ -1,6 +1,6 @@
-execute unless entity @s[tag=blue.tr.wild.placing] run particle spore_blossom_air ~ ~0.9 ~ 0.1 0.3 0.1 0 1 normal @a[scores={blue.particles=2..}]
+execute if entity @s[tag=!blue.tr.wild.placing] run particle spore_blossom_air ~ ~0.9 ~ 0.1 0.3 0.1 0 1 normal @a[scores={blue.particles=2..}]
 scoreboard players set #.temp blue.misc 0
-execute as @e[scores={blue.misc=-721},distance=0.01..16] on owner if entity @s[tag=blue.tr.current_tick] run scoreboard players add #.temp blue.misc 1
+execute as @e[tag=blue.tr.wild.tamed,distance=0.01..16] on owner if entity @s[tag=blue.tr.current_tick] run scoreboard players add #.temp blue.misc 1
 execute if biome ~ ~ ~ jungle run scoreboard players add #.temp blue.misc 3
 execute if score #.temp blue.misc matches 1.. run effect clear @s poison
 execute if score #.temp blue.misc matches 2.. run effect clear @s hunger

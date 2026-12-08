@@ -1,10 +1,11 @@
 execute if score @s blue.tr.primary_data matches ..-1 run scoreboard players operation @s blue.tr.primary_cooldown = @s blue.tr.primary_data
-execute if score @s blue.tr.primary_data matches ..-1 run scoreboard players operation @s[scores={blue.tr.primary_cooldown=..-1}] blue.tr.primary_cooldown *= #-1 blue.misc
-execute if score @s blue.tr.primary_data matches ..-1 run function blue:tr/effects/display_primary_cooldown
-execute if score @s blue.tr.primary_data matches ..-1 run return 0
+execute if score @s blue.tr.primary_data matches ..-1 run scoreboard players operation @s blue.tr.primary_cooldown *= #-1 blue.misc
+execute if score @s[type=!minecart] blue.tr.primary_cooldown matches 1.. unless score @s blue.tr.primary_data matches ..-3000 run function blue:tr/effects/display_primary_cooldown
+execute if score @s[type=!minecart] blue.tr.primary_cooldown matches 1.. run return 0
 scoreboard players reset #.temp0 blue.misc
 scoreboard players reset #.cast blue.misc
 scoreboard players add @s blue.tr.primary_data 1
+scoreboard players set @s[type=minecart] blue.tr.primary_data 70
 execute if score @s blue.tr.primary_data matches ..70 run scoreboard players remove @s blue.tr.secondary_data 10
 execute unless score @s blue.tr.primary_data matches ..70 run scoreboard players remove @s blue.tr.secondary_data 9
 execute if score @s blue.tr.primary_data matches 10..69 run particle enchant ~ ~1 ~ 0.1 0.1 0.1 3 2

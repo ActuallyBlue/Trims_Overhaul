@@ -1,0 +1,1 @@
+particle shriek{delay:0}

@@ -1,0 +1,1 @@
+execute if entity @s[tag=blue.tr.sentry] run function blue:tr/debug/revoke/z/main {trim:"sentry","log":{"translate":"Sentry","color":"#4B885B"}}

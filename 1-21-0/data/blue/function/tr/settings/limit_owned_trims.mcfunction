@@ -1,3 +1,4 @@
+execute unless score #.temp blue.misc matches -123 run function blue:tr/debug/console/setting {msg:"changed limit_owned_trims"}
 execute unless score #.temp blue.misc matches -123 run scoreboard players operation #.temp blue.misc = #.tr.limit_owned_trims blue.config
 execute if score #.temp blue.misc matches 4 run scoreboard players set #.tr.limit_owned_trims blue.config 0
 execute if score #.temp blue.misc matches 4 run playsound block.note_block.chime player @s ~ ~ ~ 0.8 0.5

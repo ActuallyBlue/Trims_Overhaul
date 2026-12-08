@@ -1,6 +1,8 @@
 tag @s remove blue.tr.coast.delay
 tag @s remove blue.tr.vex.vulnerable
 tag @s remove blue.tr.coast.delay_strong
+tag @s[tag=blue.tr.eye.scared] remove blue.tr.eye.scared
+tag @s[tag=blue.tr.ward_trophy] remove blue.tr.ward_trophy
 advancement revoke @s only blue:tr/inv_checks
 advancement revoke @s only blue:tr/has_template
 advancement revoke @s only blue:tr/ability/vulnerability
@@ -43,22 +45,3 @@ execute if score #.tr.flow_completed blue.config matches 0 run advancement revok
 execute if score #.tr.eye_completed blue.config matches 0 run advancement revoke @s[advancements={blue:tr/display/eye=true}] only blue:tr/display/eye
 execute if score #.tr.rib_completed blue.config matches 0 run advancement revoke @s[advancements={blue:tr/display/rib=true}] only blue:tr/display/rib
 execute if score #.tr.vex_completed blue.config matches 0 run advancement revoke @s[advancements={blue:tr/display/vex=true}] only blue:tr/display/vex
-execute if entity @s[tag=!blue.tr.wayfinder,tag=!blue.tr.silence,tag=!blue.tr.shaper,tag=!blue.tr.raiser,tag=!blue.tr.sentry,tag=!blue.tr.flow,tag=!blue.tr.bolt,tag=!blue.tr.spire,tag=!blue.tr.coast,tag=!blue.tr.snout,tag=!blue.tr.ward,tag=!blue.tr.dune,tag=!blue.tr.wild,tag=!blue.tr.tide,tag=!blue.tr.host,tag=!blue.tr.eye,tag=!blue.tr.rib,tag=!blue.tr.vex] run return fail
-execute if score #.wayfinder_stored blue.misc matches 1.. if entity @s[tag=blue.tr.wayfinder] run function blue:tr/delayed/return {trim:"wayfinder",translate:"Wayfinder",color:"#F1FFC8"}
-execute if score #.silence_stored blue.misc matches 1.. if entity @s[tag=blue.tr.silence] run function blue:tr/delayed/return {trim:"silence",translate:"Silence",color:"#3842Cf"}
-execute if score #.shaper_stored blue.misc matches 1.. if entity @s[tag=blue.tr.shaper] run function blue:tr/delayed/return {trim:"shaper",translate:"Raiser",color:"#95B623"}
-execute if score #.raiser_stored blue.misc matches 1.. if entity @s[tag=blue.tr.raiser] run function blue:tr/delayed/return {trim:"raiser",translate:"Shaper",color:"#8F8F8F"}
-execute if score #.sentry_stored blue.misc matches 1.. if entity @s[tag=blue.tr.sentry] run function blue:tr/delayed/return {trim:"sentry",translate:"Sentry",color:"#4B885B"}
-execute if score #.spire_stored blue.misc matches 1.. if entity @s[tag=blue.tr.spire] run function blue:tr/delayed/return {trim:"spire",translate:"Spire",color:"#BE20C7"}
-execute if score #.coast_stored blue.misc matches 1.. if entity @s[tag=blue.tr.coast] run function blue:tr/delayed/return {trim:"coast",translate:"Coast",color:"#C1C888"}
-execute if score #.snout_stored blue.misc matches 1.. if entity @s[tag=blue.tr.snout] run function blue:tr/delayed/return {trim:"snout",translate:"Snout",color:"#F2B01A"}
-execute if score #.ward_stored blue.misc matches 1.. if entity @s[tag=blue.tr.ward] run function blue:tr/delayed/return {trim:"ward",translate:"Ward",color:"#5C70AE"}
-execute if score #.bolt_stored blue.misc matches 1.. if entity @s[tag=blue.tr.bolt] run function blue:tr/delayed/return {trim:"bolt",translate:"Bolt",color:"#B65D1A"}
-execute if score #.flow_stored blue.misc matches 1.. if entity @s[tag=blue.tr.flow] run function blue:tr/delayed/return {trim:"flow",translate:"Flow",color:"#85B2C5"}
-execute if score #.dune_stored blue.misc matches 1.. if entity @s[tag=blue.tr.dune] run function blue:tr/delayed/return {trim:"dune",translate:"Dune",color:"#E7C547"}
-execute if score #.wild_stored blue.misc matches 1.. if entity @s[tag=blue.tr.wild] run function blue:tr/delayed/return {trim:"wild",translate:"Wild",color:"#00D529"}
-execute if score #.tide_stored blue.misc matches 1.. if entity @s[tag=blue.tr.tide] run function blue:tr/delayed/return {trim:"tide",translate:"Tide",color:"#199ADD"}
-execute if score #.host_stored blue.misc matches 1.. if entity @s[tag=blue.tr.host] run function blue:tr/delayed/return {trim:"host",translate:"Host",color:"#A34646"}
-execute if score #.eye_stored blue.misc matches 1.. if entity @s[tag=blue.tr.eye] run function blue:tr/delayed/return {trim:"eye",translate:"Eye",color:"#1F8A46"}
-execute if score #.rib_stored blue.misc matches 1.. if entity @s[tag=blue.tr.rib] run function blue:tr/delayed/return {trim:"rib",translate:"Rib",color:"#E6484B"}
-execute if score #.vex_stored blue.misc matches 1.. if entity @s[tag=blue.tr.vex] run function blue:tr/delayed/return {trim:"vex",translate:"Vex",color:"#CFC6A5"}

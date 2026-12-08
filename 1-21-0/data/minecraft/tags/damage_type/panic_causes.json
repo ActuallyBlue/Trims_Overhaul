@@ -1,16 +1,5 @@
 {
  "values": [
-    "blue:tr/pufferfish",
-    "blue:tr/no_impact",
-    "blue:tr/ballista",
-    "blue:tr/piercer",
-    "blue:tr/lunge",
-    "blue:tr/vortex",
-    "blue:tr/skull",
-    "blue:tr/fish",
-    "blue:tr/poke",
-    "blue:tr/tide",
-    "blue:tr/trap",
-    "blue:tr/raw"
+   "#blue:tr/all_damages"
  ]
 }

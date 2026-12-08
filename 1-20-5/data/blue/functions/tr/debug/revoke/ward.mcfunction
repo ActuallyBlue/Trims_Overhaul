@@ -1,0 +1,1 @@
+execute if entity @s[tag=blue.tr.ward] run function blue:tr/debug/revoke/z/main {trim:"ward","log":{"translate":"Ward","color":"#5C70AE"}}

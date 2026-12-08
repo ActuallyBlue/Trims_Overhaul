@@ -1,2 +1,3 @@
 execute store result storage blue:trims temp.float float 0.1 run scoreboard players get #.bolt.placement_range blue.config
-execute on origin if entity @s[tag=blue.tr.current_tick] run return 1
+execute on origin if entity @s[tag=blue.tr.current_tick] unless score #.bolt.placement_range blue.config matches -1 run return 1
+execute if score #.bolt.placement_range blue.config matches -1 on origin run title @s actionbar [{"translate":"blue.tr.placement_name","fallback":"Placement","color":"#d1610b"},{"translate":"blue.tr.is_disabled","fallback":" is disabled on this server","color":"gray"}]

@@ -4,7 +4,7 @@
           "id": "tide_armor_trim_smithing_template"
       },
       "title": {"translate":"trim_pattern.minecraft.tide"},
-      "description": {"translate":"blue.tr.adv.tide.desc","fallback":"Conquering the oceans brings forth its tidal mastery, empowering itself in any similar territory"},
+      "description": {"translate":"blue.tr.adv.tide_description","fallback":"The tides answer those who have slain its rarest creatures, their tidal mastery deepened within all familiar waters."},
       "announce_to_chat": false,
       "show_toast": false
   },

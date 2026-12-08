@@ -22,10 +22,13 @@
     "C": "minecraft:conduit"
   },
   "result": {
-    "id": "minecraft:coast_armor_trim_smithing_template",
+    "id": "minecraft:blue_dye",
     "components": {
-      "minecraft:enchantment_glint_override": true,
-      "minecraft:lore": ['{"translate":"blue.tr.coast_quest_description","fallback":"Crafting without proper conditions will have no benefit","color":"gold"}']
+      "enchantment_glint_override": true,
+      "item_model": "coast_armor_trim_smithing_template",
+      "custom_data": {"blue":{"tr":{"coast_quest":true}}},
+      "item_name": '{"translate":"item.minecraft.coast_armor_trim_smithing_template","extra":[{"translate":" [%s]","color":"gold","bold":true,"with":[{"translate":"blue.tr.Objective","fallback":"Objective"}]}]}',
+      "lore": ['{"translate":"blue.tr.coast_quest_description","fallback":"Crafting without proper conditions will have no benefit","color":"gray"}']
     }
   },
   "show_notification": true

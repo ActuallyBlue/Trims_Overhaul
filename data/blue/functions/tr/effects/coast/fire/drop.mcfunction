@@ -7,7 +7,7 @@ scoreboard players reset #.temp0 blue.misc
 execute on origin run scoreboard players operation #.temp blue.misc = @s blue.tr.primary_cooldown
 execute if score #.temp blue.misc matches 1.. on origin run function blue:tr/effects/display_primary_cooldown
 execute if score #.temp blue.misc matches 1.. run function blue:tr/inv/item/quick_return
-execute if score #.temp blue.misc matches 1 run return 0
+execute if score #.temp blue.misc matches 1.. run return 0
 execute on origin if predicate blue:tr/pirate run scoreboard players set #.temp0 blue.misc -597
 execute summon area_effect_cloud run data modify storage blue:shared Pos set from entity @s Pos
 execute store result score #x blue.misc run data get storage blue:shared Pos[0] 1000

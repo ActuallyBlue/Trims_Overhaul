@@ -1,0 +1,9 @@
+execute if score @s Trims_Menu.BLUE matches 1001.. run function blue:tr/delayed/cmd/trust
+execute if entity @s[advancements={blue:tr/tags={trusted_self=false}}] run function blue:tr/delayed/cmd/trust/define/auto_self
+advancement grant @s[advancements={blue:tr/display/guides/trust=false}] only blue:tr/display/guides/trust
+function blue:tr/delayed/cmd/trust/define/main
+data modify storage blue:trims dialog set value {screen:{type:"notice",pause:false,after_action:"none",title:["",{"text":"✦ ","color":"#2f8a57"},{"translate":"blue.tr.trims_overhaul","fallback":"Trims Overhaul","color":"#3aa56a","bold":true},{"text":"  ›  ","color":"#2f8a57"},{"translate":"blue.tr.menu.trust","fallback":"[Trust]","color":"#a5d6a7","underlined":true}],body:[{type:"item",item:{id:"shield"},show_decorations:false,show_tooltip:false,description:{contents:{"translate":"blue.tr.trust.description","fallback":"Abilities with the %s badge will treat trusted players differently\nClick a name to grant or remove trust for that player; green means trusted.\nNearby players are sorted based on distance.","hover_event":{"action":"show_text","value":{"translate":"blue.tr.menu.trust_compact","fallback":"Edit Trust List (Compact)","extra":[{"text":" ↗","bold":true}],"color":"dark_gray"}},"click_event":{"action":"run_command","command":"/trigger Trims_Menu.BLUE set 999"},"with":[{"text":"⛨","color":"white"}],"color":"gray"},width:250}}],action:{label:["",{"text":"← ","color":"#5ad18a"},{"translate":"gui.back"}],action:{type:"run_command",command:"trigger Trims_Menu.BLUE set 1"}}}}
+execute as @a[distance=..16,sort=nearest] run function blue:tr/delayed/cmd/dialog/trust_player
+execute as @a unless entity @s[distance=..16] run function blue:tr/delayed/cmd/dialog/trust_player
+tag @a[tag=blue.tr.trusted_player] remove blue.tr.trusted_player
+function blue:tr/delayed/cmd/dialog/show with storage blue:trims dialog

@@ -1,5 +1,5 @@
-execute unless entity @s[tag=blue.tr.wayfinder.grapple] run function blue:tr/effects/wayfinder/unchecked
-execute unless entity @s[tag=blue.tr.wayfinder.grapple] run return 0
+execute if entity @s[tag=!blue.tr.wayfinder.grapple] run function blue:tr/effects/wayfinder/unchecked
+execute if entity @s[tag=!blue.tr.wayfinder.grapple] run return 0
 scoreboard players operation #.link blue.id = @s blue.id
 execute unless entity @a[tag=blue.tr.current_tick,predicate=blue:shared/id_link,limit=1] run return 0
 particle enchant

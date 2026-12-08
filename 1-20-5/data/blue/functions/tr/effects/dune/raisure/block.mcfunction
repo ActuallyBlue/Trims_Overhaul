@@ -1,10 +1,11 @@
 execute store result entity @s Air byte 1 run scoreboard players get #.20 blue.misc
-particle falling_dust{block_state:{Name:sand}} ~ ~0.5 ~ 0.25 0.2 0.25 0 1
-particle falling_dust{block_state:{Name:sand}} ~ ~0.5 ~ 0.25 0.2 0.25 0 1 normal @a[scores={blue.particles=1..}]
+particle falling_dust{block_state:sand} ~ ~0.5 ~ 0.25 0.2 0.25 0 1
+particle falling_dust{block_state:sand} ~ ~0.5 ~ 0.25 0.2 0.25 0 1 normal @a[scores={blue.particles=1..}]
 scoreboard players add @s blue.misc 1
 execute unless score @s blue.misc matches 10.. run return fail
 execute store success score #.temp blue.misc if entity @s[tag=blue.tr.dune.no_sandstorm,tag=!blue.tr.dune.tossed]
 execute if score #.temp blue.misc matches 1 if score @s blue.misc matches 25.. run kill
+execute if biome ~ ~ ~ #blue:shared/sandy if predicate blue:r/25c run scoreboard players add @s blue.tr.combat 1
 execute store result score #.temp0 blue.misc run scoreboard players add @s blue.tr.combat 1
 scoreboard players operation #.link blue.id = @s blue.id
 execute positioned ~-0.5 ~-0.25 ~-0.5 as @a[dx=0,gamemode=!spectator,gamemode=!creative] run function blue:tr/effects/dune/raisure/hit

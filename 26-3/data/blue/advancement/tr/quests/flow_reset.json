@@ -1,9 +1,12 @@
 {
   "criteria": {
-    "hit": {
-      "trigger": "entity_hurt_player",
+    "ground": {
+      "trigger": "tick",
       "conditions": {
         "player": {"type":"entity_properties","entity":"this","predicate":{
+          "flags": {
+            "is_on_ground": true
+          },
           "type_specific/player": {
             "advancements": {
               "blue:tr/quests/flow_kills": {
@@ -14,47 +17,8 @@
           }
         }}
       }
-    },
-    "block": {
-      "trigger": "location",
-      "conditions": {
-        "player": {"type":"all_of","terms":[
-          {
-            "type": "entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type_specific/player": {
-                "advancements": {
-                  "blue:tr/quests/flow_kills": {
-                    "1": true,
-                    "7": false
-                  }
-                }
-              }
-            }
-          },
-          {
-            "type": "inverted",
-            "term": {
-              "type": "location_check",
-              "offsetY": -1,
-              "predicate": {
-                "block": {
-                  "blocks": "#blue:shared/passable"
-                }
-              }
-            }
-          }
-        ]}
-      }
     }
   },
-  "requirements": [
-    [
-      "hit",
-      "block"
-    ]
-  ],
   "rewards": {
     "function": "blue:tr/quests/flow_reset"
   }

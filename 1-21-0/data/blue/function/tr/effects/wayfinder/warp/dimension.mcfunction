@@ -1,0 +1,1 @@
+$execute in $(dimension) summon marker run function blue:tr/effects/wayfinder/warp/marker

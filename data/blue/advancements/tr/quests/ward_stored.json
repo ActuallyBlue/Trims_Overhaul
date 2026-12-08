@@ -30,6 +30,9 @@
     "slime":{"trigger":"impossible"},
     "ravager":{"trigger":"impossible"},
     "stray":{"trigger":"impossible"},
+    "phantom":{"trigger":"impossible"},
+    "ghast":{"trigger":"impossible"},
+    "shulker":{"trigger":"impossible"},
     "unknown":{"trigger":"impossible"}
   }
 }

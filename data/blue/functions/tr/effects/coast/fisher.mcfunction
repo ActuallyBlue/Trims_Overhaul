@@ -5,7 +5,7 @@ execute store result score #.temp0 blue.misc run time query day
 execute unless score #.temp0 blue.misc = @s blue.tr.third_data run tag @s add blue.tr.coast.propel
 execute unless score #.temp0 blue.misc = @s blue.tr.third_data run scoreboard players operation @s blue.tr.primary_data = @s blue.tr.secondary_data
 execute unless score #.temp0 blue.misc = @s blue.tr.third_data unless score @s blue.tr.secondary_data matches 2000.. run scoreboard players add @s blue.tr.secondary_data 20
-execute unless score #.temp0 blue.misc = @s blue.tr.third_data run scoreboard players operation #.temp blue.misc += @s blue.tr.secondary_data
-execute unless score #.temp0 blue.misc = @s blue.tr.third_data run scoreboard players add #.temp blue.misc 100
+execute unless score #.temp0 blue.misc = @s blue.tr.third_data unless score @s blue.tr.secondary_data matches 20 run scoreboard players operation #.temp blue.misc += @s blue.tr.secondary_data
+execute unless score #.temp0 blue.misc = @s blue.tr.third_data unless score @s blue.tr.secondary_data matches 20 run scoreboard players add #.temp blue.misc 100
 scoreboard players operation @s blue.tr.third_data = #.temp0 blue.misc
 loot spawn ~ ~0.5 ~ fish blue:tr/z/fish ~ ~ ~

@@ -1,0 +1,11 @@
+execute if score #.tr.repeat_objective_completion blue.config matches 1 if score #.tr.snout_completed blue.config matches 1.. run scoreboard players operation #.tr.snout_completed blue.config = #.tr.objective_completion blue.config
+execute unless score #.tr.snout_completed blue.config matches 1.. run scoreboard players operation #.tr.snout_completed blue.config = #.tr.objective_completion blue.config
+playsound entity.villager.work_toolsmith player @a[distance=..40] ~ ~ ~ 2 0.5
+particle block gold_block ~ ~1.5 ~ 2 1 2 0.2 100
+particle wax_on ~ ~1.5 ~ 2 1 2 0 100 force
+scoreboard players operation #.link blue.id = @s blue.id
+summon text_display ^ ^ ^ {Tags:["blue.tr.completion.root","blue.tr.completion.entity","blue.tr.completion.snout"],brightness:{block:13,sky:13},view_range:10,interpolation_duration:8,teleport_duration:8,text:'{"text":"?","color":"#F2B01A","bold":true}',billboard:"vertical",background:0,shadow:1b,alignment:"center",transformation:{left_rotation:[0,0,0,1],right_rotation:[0,0,0,1],translation:[0,0,0],scale:[0.1f,0.1f,0.1f]}}
+summon text_display ^2.6 ^ ^ {Tags:["blue.tr.completion.entity","blue.tr.completion.snout","blue.tr.completion.snout.left"],brightness:{block:13,sky:13},view_range:10,interpolation_duration:8,teleport_duration:8,text:'{"text":"?","color":"#F2B01A","bold":true}',billboard:"vertical",background:0,shadow:1b,alignment:"center",transformation:{left_rotation:[0,0,0,1],right_rotation:[0,0,0,1],translation:[0,0,0],scale:[0.1f,0.1f,0.1f]}}
+summon text_display ^-2.6 ^ ^ {Tags:["blue.tr.completion.entity","blue.tr.completion.snout","blue.tr.completion.snout.right"],brightness:{block:13,sky:13},view_range:10,interpolation_duration:8,teleport_duration:8,text:'{"text":"?","color":"#F2B01A","bold":true}',billboard:"vertical",background:0,shadow:1b,alignment:"center",transformation:{left_rotation:[0,0,0,1],right_rotation:[0,0,0,1],translation:[0,0,0],scale:[0.1f,0.1f,0.1f]}}
+execute as @e[tag=blue.tr.completion.snout,distance=..24,type=text_display] unless score @s blue.id matches 1.. run scoreboard players operation @s blue.id = #.link blue.id
+schedule function blue:tr/completion/z/loop 1t

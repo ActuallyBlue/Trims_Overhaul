@@ -10,7 +10,7 @@ execute if score #.temp blue.misc matches 17..20 run return run playsound ambien
 execute if score #.temp blue.misc matches 21..24 run return run playsound entity.player.big_fall player @s ^2 ^3 ^-7 1.5 1
 execute if score #.temp blue.misc matches 25..28 run return run function blue:tr/effects/eye/fear/blocks
 execute if score #.temp blue.misc matches 29..32 run return run function blue:tr/effects/eye/fear/float_weak
-execute if score #.temp blue.misc matches 33..35 run return run tp @s ~ ~ ~ ~30 ~
-execute if score #.temp blue.misc matches 36..38 run return run tp @s ~ ~ ~ ~ ~20
+execute if score #.temp blue.misc matches 33..35 run return run tp @s[tag=!global.no_rotate] ~ ~ ~ ~30 ~
+execute if score #.temp blue.misc matches 36..38 run return run tp @s[tag=!global.no_rotate] ~ ~ ~ ~ ~20
 execute if score #.temp blue.misc matches 39..41 run return run effect give @s darkness 5 0
 execute if score #.temp blue.misc matches 42..44 run effect give @s blindness 4 0

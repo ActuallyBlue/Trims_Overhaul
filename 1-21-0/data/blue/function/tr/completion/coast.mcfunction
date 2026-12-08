@@ -1,18 +1,19 @@
 tag @s add blue.tr.coast
 advancement grant @a only blue:tr/display/coast
-scoreboard players set @s blue.tr.items_fished 0
-execute if score #.tr.objective_completion blue.config matches 1 run scoreboard players set #.tr.coast_completed blue.config 1
-data modify storage blue:trims logs.append.trim set value {"translate":"Coast","color":"#C1C888"}
+execute if score #.tr.objective_announcements blue.config matches 1 run playsound entity.puffer_fish.death player @a[distance=16..] 0 -100 0 0 1.3 0.5
+execute if score #.tr.repeat_objective_completion blue.config matches 1 if score #.tr.coast_completed blue.config matches 1.. run scoreboard players operation #.tr.coast_completed blue.config = #.tr.objective_completion blue.config
+execute unless score #.tr.coast_completed blue.config matches 1.. run scoreboard players operation #.tr.coast_completed blue.config = #.tr.objective_completion blue.config
+data modify storage blue:trims logs.append set value {trim:{"translate":"Coast","color":"#C1C888"}}
 scoreboard players set #.temp blue.misc 1
 data modify storage blue:trims temp.list set from storage blue:trims owners.coast
 function blue:tr/completion/z/setup
 data modify storage blue:trims owners.coast set from storage blue:trims temp.list
-loot give @s loot blue:tr/coast
-execute store result score #.temp blue.misc run clear @s coast_armor_trim_smithing_template 0
-execute if score #.temp blue.misc matches 0 run scoreboard players set #.coast_stored blue.misc 4
+execute store result score #.temp blue.misc run loot give @s loot blue:tr/coast
+execute if score #.temp blue.misc matches 0 run data modify storage blue:trims stored_items append value {id:"minecraft:coast_armor_trim_smithing_template",count:4}
+execute if score #.temp blue.misc matches 0 store result storage blue:trims stored_items[-1].player_id int 1 run scoreboard players get @s blue.id
 scoreboard players set #.template_loot blue.misc 1
-particle white_ash ~ ~1 ~ 2 2.25 2 0 1800
-playsound item.brush.brushing.sand.complete player @a[distance=..40] ~ ~ ~ 2 0.5
+scoreboard players set @s blue.tr.items_fished 0
+execute if score #.objective_temp blue.misc matches 2 run return fail
 playsound entity.puffer_fish.death player @a[distance=..20] ~ ~ ~ 0.8 1.5
 playsound entity.cod.death player @a[distance=..20] ~ ~ ~ 1 1.5
-playsound entity.vex.hurt player @a[distance=..20] ~ ~ ~ 0.75 0.8
+particle white_ash ~ ~1 ~ 2 2.25 2 0 900 force

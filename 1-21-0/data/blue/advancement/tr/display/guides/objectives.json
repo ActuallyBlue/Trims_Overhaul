@@ -4,7 +4,7 @@
          "id": "knowledge_book"
       },
       "title": [{"translate":"blue.tr.adv.objectives.title","fallback":"Objectives"}," ⚑     "],
-      "description": {"translate":"blue.tr.adv.objectives.desc","fallback":"Be the first one to find the templates and complete its objective before anyone else to obtain usable templates alongside ownership over it."},
+      "description": {"translate":"blue.tr.adv.objectives.desc","fallback":"Be one of the few, if not the first one to find the trim's templates and complete its objective to obtain usable templates alongside ownership over it."},
       "announce_to_chat": false
   },
   "parent": "blue:tr/display/guides/setting_note",

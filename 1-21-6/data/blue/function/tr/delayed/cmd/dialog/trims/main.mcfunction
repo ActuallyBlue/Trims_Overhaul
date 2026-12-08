@@ -1,0 +1,36 @@
+execute if score @s blue.tr.current_trim matches 1 run data modify storage blue:trims dialog.screen.body.description.contents[1] set value {"translate":"blue.tr.coast_title","fallback":"Coast Trim • The Angler","color":"#C1C888"}
+execute if score @s blue.tr.current_trim matches 1 run return run data modify storage blue:trims dialog.screen.body.item.id set value "coast_armor_trim_smithing_template"
+execute if score @s blue.tr.current_trim matches 2 run data modify storage blue:trims dialog.screen.body.description.contents[1] set value {"translate":"blue.tr.dune_title","fallback":"Dune Trim • The Deserted","color":"#E7C547"}
+execute if score @s blue.tr.current_trim matches 2 run return run data modify storage blue:trims dialog.screen.body.item.id set value "dune_armor_trim_smithing_template"
+execute if score @s blue.tr.current_trim matches 3 run data modify storage blue:trims dialog.screen.body.description.contents[1] set value {"translate":"blue.tr.eye_title","fallback":"Eye Trim • The Watcher","color":"#1F8A46"}
+execute if score @s blue.tr.current_trim matches 3 run return run data modify storage blue:trims dialog.screen.body.item.id set value "eye_armor_trim_smithing_template"
+execute if score @s blue.tr.current_trim matches 4 run data modify storage blue:trims dialog.screen.body.description.contents[1] set value {"translate":"blue.tr.host_title","fallback":"Host Trim • The Guardian","color":"#A34646"}
+execute if score @s blue.tr.current_trim matches 4 run return run data modify storage blue:trims dialog.screen.body.item.id set value "host_armor_trim_smithing_template"
+execute if score @s blue.tr.current_trim matches 5 run data modify storage blue:trims dialog.screen.body.description.contents[1] set value {"translate":"blue.tr.raiser_title","fallback":"Raiser Trim • The Experienced","color":"#95B623"}
+execute if score @s blue.tr.current_trim matches 5 run return run data modify storage blue:trims dialog.screen.body.item.id set value "raiser_armor_trim_smithing_template"
+execute if score @s blue.tr.current_trim matches 6 run data modify storage blue:trims dialog.screen.body.description.contents[1] set value {"translate":"blue.tr.rib_title","fallback":"Rib Trim • The Ashen","color":"#E6484B"}
+execute if score @s blue.tr.current_trim matches 6 run return run data modify storage blue:trims dialog.screen.body.item.id set value "rib_armor_trim_smithing_template"
+execute if score @s blue.tr.current_trim matches 7 run data modify storage blue:trims dialog.screen.body.description.contents[1] set value {"translate":"blue.tr.sentry_title","fallback":"Sentry Trim • The Sentinel","color":"#4B885B"}
+execute if score @s blue.tr.current_trim matches 7 run return run data modify storage blue:trims dialog.screen.body.item.id set value "sentry_armor_trim_smithing_template"
+execute if score @s blue.tr.current_trim matches 8 run data modify storage blue:trims dialog.screen.body.description.contents[1] set value {"translate":"blue.tr.shaper_title","fallback":"Shaper Trim • The Demolitionist","color":"#8F8F8F"}
+execute if score @s blue.tr.current_trim matches 8 run return run data modify storage blue:trims dialog.screen.body.item.id set value "shaper_armor_trim_smithing_template"
+execute if score @s blue.tr.current_trim matches 9 run data modify storage blue:trims dialog.screen.body.description.contents[1] set value {"translate":"blue.tr.silence_title","fallback":"Silence Trim • The Darkened","color":"#3842Cf"}
+execute if score @s blue.tr.current_trim matches 9 run return run data modify storage blue:trims dialog.screen.body.item.id set value "silence_armor_trim_smithing_template"
+execute if score @s blue.tr.current_trim matches 10 run data modify storage blue:trims dialog.screen.body.description.contents[1] set value {"translate":"blue.tr.snout_title","fallback":"Snout Trim • The Gambler","color":"#F2B01A"}
+execute if score @s blue.tr.current_trim matches 10 run return run data modify storage blue:trims dialog.screen.body.item.id set value "snout_armor_trim_smithing_template"
+execute if score @s blue.tr.current_trim matches 11 run data modify storage blue:trims dialog.screen.body.description.contents[1] set value {"translate":"blue.tr.spire_title","fallback":"Spire Trim • The Draconic","color":"#BE20C7"}
+execute if score @s blue.tr.current_trim matches 11 run return run data modify storage blue:trims dialog.screen.body.item.id set value "spire_armor_trim_smithing_template"
+execute if score @s blue.tr.current_trim matches 12 run data modify storage blue:trims dialog.screen.body.description.contents[1] set value {"translate":"blue.tr.tide_title","fallback":"Tide Trim • The Tidal","color":"#199ADD"}
+execute if score @s blue.tr.current_trim matches 12 run return run data modify storage blue:trims dialog.screen.body.item.id set value "tide_armor_trim_smithing_template"
+execute if score @s blue.tr.current_trim matches 13 run data modify storage blue:trims dialog.screen.body.description.contents[1] set value {"translate":"blue.tr.vex_title","fallback":"Vex Trim • The Isolator","color":"#CFC6A5"}
+execute if score @s blue.tr.current_trim matches 13 run return run data modify storage blue:trims dialog.screen.body.item.id set value "vex_armor_trim_smithing_template"
+execute if score @s blue.tr.current_trim matches 14 run data modify storage blue:trims dialog.screen.body.description.contents[1] set value {"translate":"blue.tr.ward_title","fallback":"Ward Trim • The Aegis","color":"#5C70AE"}
+execute if score @s blue.tr.current_trim matches 14 run return run data modify storage blue:trims dialog.screen.body.item.id set value "ward_armor_trim_smithing_template"
+execute if score @s blue.tr.current_trim matches 15 run data modify storage blue:trims dialog.screen.body.description.contents[1] set value {"translate":"blue.tr.wayfinder_title","fallback":"Wayfinder Trim • The Traveler","color":"#F1FFC8"}
+execute if score @s blue.tr.current_trim matches 15 run return run data modify storage blue:trims dialog.screen.body.item.id set value "wayfinder_armor_trim_smithing_template"
+execute if score @s blue.tr.current_trim matches 16 run data modify storage blue:trims dialog.screen.body.description.contents[1] set value {"translate":"blue.tr.wild_title","fallback":"Wild Trim • The Verdant","color":"#00D529"}
+execute if score @s blue.tr.current_trim matches 16 run return run data modify storage blue:trims dialog.screen.body.item.id set value "wild_armor_trim_smithing_template"
+execute if score @s blue.tr.current_trim matches 17 run data modify storage blue:trims dialog.screen.body.description.contents[1] set value {"translate":"blue.tr.bolt_title","fallback":"Bolt Trim • The Conductive","color":"#B65D1A"}
+execute if score @s blue.tr.current_trim matches 17 run return run data modify storage blue:trims dialog.screen.body.item.id set value "bolt_armor_trim_smithing_template"
+execute if score @s blue.tr.current_trim matches 18 run data modify storage blue:trims dialog.screen.body.description.contents[1] set value {"translate":"blue.tr.flow_title","fallback":"Flow Trim • The Airborne","color":"#85B2C5"}
+execute if score @s blue.tr.current_trim matches 18 run return run data modify storage blue:trims dialog.screen.body.item.id set value "flow_armor_trim_smithing_template"

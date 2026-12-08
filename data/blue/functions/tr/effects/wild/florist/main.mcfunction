@@ -8,23 +8,24 @@ scoreboard players set @s blue.tr.secondary_cooldown 30
 kill @e[tag=blue.tr.wild.florist_hitbox,predicate=blue:shared/id_link,distance=..24,type=interaction]
 item modify entity @s[gamemode=!creative] weapon blue:shared/reduce_count
 item replace block 200600 2 200600 container.10 from entity @s weapon
-data modify storage blue:trims item set from block 200600 2 200600 Items[-1].id
-execute if data storage blue:trims {item:"minecraft:dandelion"} run effect give @s saturation 4 0
-execute if data storage blue:trims {item:"minecraft:poppy"} run effect give @s night_vision 5 0
-execute if data storage blue:trims {item:"minecraft:blue_orchid"} run effect give @s saturation 5 0
-execute if data storage blue:trims {item:"minecraft:allium"} run effect give @s fire_resistance 3 0
-execute if data storage blue:trims {item:"minecraft:azure_bluet"} run effect give @s blindness 11 0
-execute if data storage blue:trims {item:"minecraft:red_tulip"} run effect give @s weakness 7 0
-execute if data storage blue:trims {item:"minecraft:orange_tulip"} run effect give @s weakness 7 0
-execute if data storage blue:trims {item:"minecraft:white_tulip"} run effect give @s weakness 7 0
-execute if data storage blue:trims {item:"minecraft:pink_tulip"} run effect give @s weakness 7 0
-execute if data storage blue:trims {item:"minecraft:oxeye_daisy"} run effect give @s regeneration 7 0
-execute if data storage blue:trims {item:"minecraft:cornflower"} run effect give @s jump_boost 5 0
-execute if data storage blue:trims {item:"minecraft:lily_of_the_valley"} run effect give @s poison 11 0
-execute if data storage blue:trims {item:"minecraft:wither_rose"} run effect give @s night_vision 7 0
-execute if data storage blue:trims {item:"minecraft:torchflower"} run effect give @s night_vision 5 0
+data modify storage blue:trims item.Item.id set from block 200600 2 200600 Items[{Slot:10b}].id
+execute if data storage blue:trims item.Item{id:"minecraft:dandelion"} run effect give @s saturation 4 0
+execute if data storage blue:trims item.Item{id:"minecraft:poppy"} run effect give @s night_vision 5 0
+execute if data storage blue:trims item.Item{id:"minecraft:blue_orchid"} run effect give @s saturation 5 0
+execute if data storage blue:trims item.Item{id:"minecraft:allium"} run effect give @s fire_resistance 3 0
+execute if data storage blue:trims item.Item{id:"minecraft:azure_bluet"} run effect give @s blindness 11 0
+execute if data storage blue:trims item.Item{id:"minecraft:red_tulip"} run effect give @s weakness 7 0
+execute if data storage blue:trims item.Item{id:"minecraft:orange_tulip"} run effect give @s weakness 7 0
+execute if data storage blue:trims item.Item{id:"minecraft:white_tulip"} run effect give @s weakness 7 0
+execute if data storage blue:trims item.Item{id:"minecraft:pink_tulip"} run effect give @s weakness 7 0
+execute if data storage blue:trims item.Item{id:"minecraft:oxeye_daisy"} run effect give @s regeneration 7 0
+execute if data storage blue:trims item.Item{id:"minecraft:cornflower"} run effect give @s jump_boost 5 0
+execute if data storage blue:trims item.Item{id:"minecraft:lily_of_the_valley"} run effect give @s poison 11 0
+execute if data storage blue:trims item.Item{id:"minecraft:wither_rose"} run effect give @s wither 7 0
+execute if data storage blue:trims item.Item{id:"minecraft:torchflower"} run effect give @s night_vision 5 0
 effect clear @s hunger
 effect give @s saturation 2 0
+function #blue:tr/compat/florist
 playsound block.flowering_azalea.break player @a[distance=..20] ~ ~ ~ 1 0.5
 playsound entity.generic.eat player @a[distance=..20] ~ ~ ~ 0.75 1.5
 particle composter ^ ^ ^0.5 0.1 0.1 0.1 0 8

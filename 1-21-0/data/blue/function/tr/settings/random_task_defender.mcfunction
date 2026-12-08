@@ -1,3 +1,4 @@
+execute unless score #.temp blue.misc matches -123 run function blue:tr/debug/console/setting {msg:"changed random_task_defender"}
 execute unless score #.temp blue.misc matches -123 run scoreboard players operation #.temp blue.misc = #.tr.random_task_defender blue.config
 execute if score #.temp blue.misc matches 2 run scoreboard players set #.tr.random_task_defender blue.config 0
 execute if score #.temp blue.misc matches 2 run playsound block.note_block.chime player @s ~ ~ ~ 0.9 0.7

@@ -12,7 +12,13 @@
               "id": "#is_explosion",
               "expected": true
             }
-          ]
+          ],
+          "direct_entity": {
+            "entity_type": [
+              "tnt_minecart",
+              "tnt"
+            ]
+          }
         },
         "player": {"type":"all_of","terms":[
           {

@@ -1,9 +1,10 @@
+schedule function blue:tr/effects/spire/aperture/find 1t
 scoreboard players add @s blue.tr.ambient 1
 scoreboard players add @s blue.misc 1
 execute if score @s blue.tr.ambient matches 100.. store success score @s blue.tr.ambient run playsound block.portal.ambient player @a[x=0] ~ ~ ~ 17 0.5
-execute positioned ~-9 ~-1.5 ~-9 as @e[dx=18,dy=-40,dz=18,type=!marker,tag=!blue.tr.current_tick] at @s run function blue:tr/effects/spire/aperture/entity
-execute if score @s blue.misc matches 900.. run function blue:tr/effects/spire/aperture/kill
-execute unless score @s blue.misc matches ..850 run return 0
+execute positioned ~-9 ~-1.5 ~-9 as @e[dx=18,dy=-40,dz=18,type=!marker,type=!lightning_bolt,tag=!blue.tr.current_tick] at @s run function blue:tr/effects/spire/aperture/entity
+execute if score @s blue.misc matches 1200.. run function blue:tr/effects/spire/aperture/kill
+execute unless score @s blue.misc matches ..1140 run return 0
 execute in overworld positioned ~ 400 ~ run particle firework ^-10 ^4 ^ 0.2 0.1 0.2 0 2 force
 execute in overworld positioned ~ 400 ~ run particle firework ^10 ^4 ^ 0.2 0.1 0.2 0 2 force
 execute in overworld positioned ~ 400 ~ run particle firework ^ ^4 ^-10 0.2 0.1 0.2 0 2 force

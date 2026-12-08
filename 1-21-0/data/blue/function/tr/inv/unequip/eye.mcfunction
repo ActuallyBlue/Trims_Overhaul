@@ -1,4 +1,4 @@
 function blue:tr/inv/unequip/scores
 tag @s remove blue.tr.trim.eye
-tag @s remove blue.tr.eye.actionbar-2
-tag @s remove blue.tr.eye.actionbar
+tag @s[tag=blue.tr.eye.actionbar] remove blue.tr.eye.actionbar
+tag @s[tag=blue.tr.eye.actionbar-2] remove blue.tr.eye.actionbar-2

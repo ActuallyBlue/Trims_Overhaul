@@ -1,1 +1,1 @@
-advancement revoke @a[advancements={blue:tr/quests/shaper_multi={6=false}}] only blue:tr/quests/shaper_multi
+advancement revoke @a[advancements={blue:tr/quests/shaper_multi={5=false}}] only blue:tr/quests/shaper_multi

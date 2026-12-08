@@ -5,6 +5,11 @@
       "type": "entity_properties",
       "entity": "this",
       "predicate": {
+        "type_specific/player": {
+          "input": {
+            "sneak": true
+          }
+        },
         "equipment": {
           "mainhand": {
             "items": "minecraft:crossbow"
@@ -15,7 +20,6 @@
         }
       }
     },
-    "blue:shared/is_sneaking",
     {
       "type": "inverted",
       "term": {

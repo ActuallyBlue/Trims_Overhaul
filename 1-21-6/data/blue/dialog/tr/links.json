@@ -1,23 +1,19 @@
 {
   "type": "minecraft:multi_action",
-  "title": ["     ",{"translate": "blue.tr.trims_overhaul","fallback": "Trims Overhaul","color": "#3aa56a"}],
-  "external_title": {
-    "translate": "blue.tr.trims_overhaul",
-    "fallback": "Trims Overhaul",
-    "color": "#3aa56a"
-  },
+  "title": ["     ",{"translate":"blue.tr.trims_overhaul","fallback":"Trims Overhaul","color":"#3aa56a"}],
+  "external_title": {"translate":"blue.tr.trims_overhaul","fallback":"Trims Overhaul","color":"#3aa56a"},
   "body": [
     {
       "type": "minecraft:plain_message",
       "contents": [
-        {"text": "/     v4.0.1     \\\n","color":"gray"},
+        {"text": "/     v4.1.0     \\\n","color":"gray"},
         {"translate":"blue.pack_credit","fallback":"By ActuallyBlue"}
     ]
     },
     {
       "type": "minecraft:plain_message",
       "contents": [
-        {"translate": "blue.beg_for_followers","fallback": "If you've enjoyed this project, then\n please consider following on Modrinth"},
+        {"translate": "blue.beg_for_followers","fallback": "Following on Modrinth would be greatly appreciated"},
         {"text": "\n┌ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ┐","color":"gray"}
       ]
     }

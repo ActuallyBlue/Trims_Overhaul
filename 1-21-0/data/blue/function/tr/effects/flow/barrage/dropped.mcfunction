@@ -1,4 +1,4 @@
-execute if score #.flow.wind_barrage_duration blue.config matches -1 run return run title @s actionbar [{"translate":"blue.tr.wind_barrage_name","fallback":"Wind Barrage","color":"white"},{"translate":"blue.tr.is_disabled","fallback":" is disabled on this server","color":"gray"}]
+execute if score #.flow.wind_barrage_duration blue.config matches -1 run return run title @s actionbar [{"translate":"blue.tr.wind_barrage_name","fallback":"Wind Barrage","color":"#85B2C5"},{"translate":"blue.tr.is_disabled","fallback":" is disabled on this server","color":"gray"}]
 execute on origin run scoreboard players operation #.temp blue.tr.primary_cooldown = @s blue.tr.primary_cooldown
 execute unless score #.temp blue.tr.primary_cooldown matches 1.. if block ~ ~ ~ #air if block ~ ~-1 ~ #air if block ~ ~-2 ~ #air if block ~ ~-3 ~ #air if block ~ ~-4 ~ #air run return run function blue:tr/effects/flow/barrage/begin
 execute if score #.temp blue.tr.primary_cooldown matches 1.. on origin run function blue:tr/effects/display_primary_cooldown

@@ -1,0 +1,1 @@
+execute as @e[tag=blue.tr.return,type=item] at @s run function blue:tr/inv/item/store

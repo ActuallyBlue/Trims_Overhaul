@@ -2,7 +2,9 @@
   "display": {
       "icon": {
          "item": "book",
-         "id": "book"
+         "id": "book",
+         "nbt": "{Enchantments:[{binding_curse:true}]}",
+         "components": {"enchantment_glint_override":true}
       },
       "title": [{"translate":"blue.tr.adv.wiki.title","fallback":"Official Wiki"}," ℹ  "],
       "description": {"translate":"blue.tr.adv.wiki.desc","fallback":"There is a public, up to date wiki available on GitHub, with a clickable link in the [Links] menu."},

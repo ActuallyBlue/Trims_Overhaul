@@ -26,4 +26,7 @@ execute if entity @s[advancements={blue:tr/quests/ward_stored={pillager=true}}] 
 execute if entity @s[advancements={blue:tr/quests/ward_stored={slime=true}}] run scoreboard players add #.temp blue.misc 1
 execute if entity @s[advancements={blue:tr/quests/ward_stored={ravager=true}}] run scoreboard players add #.temp blue.misc 1
 execute if entity @s[advancements={blue:tr/quests/ward_stored={stray=true}}] run scoreboard players add #.temp blue.misc 1
+execute if entity @s[advancements={blue:tr/quests/ward_stored={phantom=true}}] run scoreboard players add #.temp blue.misc 1
+execute if entity @s[advancements={blue:tr/quests/ward_stored={ghast=true}}] run scoreboard players add #.temp blue.misc 1
+execute if entity @s[advancements={blue:tr/quests/ward_stored={shulker=true}}] run scoreboard players add #.temp blue.misc 1
 execute if entity @s[advancements={blue:tr/quests/ward_stored={unknown=true}}] run scoreboard players add #.temp blue.misc 1

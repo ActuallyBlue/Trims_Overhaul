@@ -169,6 +169,7 @@ execute unless data storage blue:trims display run data modify storage blue:trim
 tellraw @s [{"translate":"blue.tr.completed_objectives","fallback":"Completed Objectives","color":"gray"},{"text":": ","color":"dark_gray"},{"storage":"blue:trims","nbt":"display","interpret":true,"separator":""},"\n"]
 data remove storage blue:trims temp.d
 function blue:tr/delayed/cmd/check_owned
+tag @s remove blue.tr.relinquish_confirmation
 tellraw @s ""
 data remove storage blue:trims display
 execute if entity @s[advancements={blue:tr/blacklist={wayfinder=true}}] run data modify storage blue:trims display append value [{"translate":"Wayfinder","color":"#F1FFC8"},{"text":", ","color":"dark_gray"}]

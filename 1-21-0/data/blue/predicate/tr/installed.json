@@ -1,0 +1,5 @@
+{
+  "condition": "random_chance",
+  "type": "random_chance",
+  "chance": 1
+}

@@ -20,12 +20,15 @@ execute if entity @s[advancements={blue:tr/quests/ward_stored={piglin_brute=true
 execute if entity @s[advancements={blue:tr/quests/ward_stored={wither=true}}] run scoreboard players add #.temp blue.misc 1
 execute if entity @s[advancements={blue:tr/quests/ward_stored={vex=true}}] run scoreboard players add #.temp blue.misc 1
 execute if entity @s[advancements={blue:tr/quests/ward_stored={husk=true}}] run scoreboard players add #.temp blue.misc 1
-execute if entity @s[advancements={blue:tr/quests/ward_stored={breeze=true}}] run scoreboard players add #.temp blue.misc 1
-execute if entity @s[advancements={blue:tr/quests/ward_stored={bogged=true}}] run scoreboard players add #.temp blue.misc 1
 execute if entity @s[advancements={blue:tr/quests/ward_stored={vindicator=true}}] run scoreboard players add #.temp blue.misc 1
 execute if entity @s[advancements={blue:tr/quests/ward_stored={evoker=true}}] run scoreboard players add #.temp blue.misc 1
 execute if entity @s[advancements={blue:tr/quests/ward_stored={pillager=true}}] run scoreboard players add #.temp blue.misc 1
 execute if entity @s[advancements={blue:tr/quests/ward_stored={slime=true}}] run scoreboard players add #.temp blue.misc 1
 execute if entity @s[advancements={blue:tr/quests/ward_stored={ravager=true}}] run scoreboard players add #.temp blue.misc 1
 execute if entity @s[advancements={blue:tr/quests/ward_stored={stray=true}}] run scoreboard players add #.temp blue.misc 1
+execute if entity @s[advancements={blue:tr/quests/ward_stored={phantom=true}}] run scoreboard players add #.temp blue.misc 1
+execute if entity @s[advancements={blue:tr/quests/ward_stored={ghast=true}}] run scoreboard players add #.temp blue.misc 1
+execute if entity @s[advancements={blue:tr/quests/ward_stored={shulker=true}}] run scoreboard players add #.temp blue.misc 1
 execute if entity @s[advancements={blue:tr/quests/ward_stored={unknown=true}}] run scoreboard players add #.temp blue.misc 1
+execute if entity @s[advancements={blue:tr/quests/ward_stored={breeze=true}}] run scoreboard players add #.temp blue.misc 1
+execute if entity @s[advancements={blue:tr/quests/ward_stored={bogged=true}}] run scoreboard players add #.temp blue.misc 1

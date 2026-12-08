@@ -1,16 +1,7 @@
 {
   "type": "sequence",
   "functions": [
-    {
-      "type": "set_components",
-      "components": {
-        "custom_data": {"blue":{"trim":true},"smithed":{"ignore":{"crafting":true}}},
-        "enchantment_glint_override": true,
-        "bundle_contents": [{"id":"bow"}],
-        "damage_resistant": {"types":"#no_knockback"},
-        "consumable": {"animation":"block","consume_seconds":1000000,"has_consume_particles":false}
-      }
-    },
+    "blue:tr/template_data",
     {
       "type": "set_count",
       "count": {

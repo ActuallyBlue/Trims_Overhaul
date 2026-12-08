@@ -4,8 +4,8 @@
          "item": "raiser_armor_trim_smithing_template",
          "id": "raiser_armor_trim_smithing_template"
       },
-      "title": {"translate":"trim_pattern.minecraft.raiser"},
-      "description": {"translate":"blue.tr.adv.raiser.desc","fallback":"Mastery of experience is proven not by books, but by the foes you continue to burn down with them"},
+      "title": {"translate":"trim_pattern.minecraft.raiser","extra":["  "]},
+      "description": {"translate":"blue.tr.adv.raiser_description","fallback":"Even the humblest enchantments held lessons worth mastering. Not a single life was lost on the path to boundless power."},
       "announce_to_chat": false,
       "show_toast": false
   },

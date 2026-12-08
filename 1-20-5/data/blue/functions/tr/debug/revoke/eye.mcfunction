@@ -1,0 +1,1 @@
+execute if entity @s[tag=blue.tr.eye] run function blue:tr/debug/revoke/z/main {trim:"eye","log":{"translate":"Eye","color":"#1F8A46"}}

@@ -1,7 +1,8 @@
+execute if score @s blue.tr.secondary_cooldown matches 1.. run function blue:tr/effects/secondary_cooldown
 scoreboard players operation @s blue.tr.damage_blocked *= #3 blue.misc
 execute store success score @s blue.tr.ambient unless score @s blue.tr.ambient matches 1
 execute if score @s blue.tr.ambient matches 0 run particle dust_color_transition 0 0.2 0.5 0.65 0 0 0 ~ ~0.7 ~ 0.25 0.3 0.25 0 1 normal @a[scores={blue.particles=1..},distance=..64]
-execute if score @s blue.tr.ambient matches 1 run particle dust_color_transition 0 0.2 0.5 0.65 0 0 0 ~ ~0.7 ~ 0.25 0.3 0.25 0 1 normal @a[scores={blue.particles=1..},distance=..64]
+execute if score @s blue.tr.ambient matches 1 run particle dust_color_transition 0 0.2 0.5 0.65 0 0 0 ~ ~0.7 ~ 0.25 0.3 0.25 0 1 normal @a[scores={blue.particles=2..},distance=..64]
 scoreboard players remove @s[scores={blue.tr.fourth_data=1..},advancements={blue:tr/tags={using_shield=false}}] blue.tr.fourth_data 1
 execute if score @s blue.tr.primary_data matches 1.. if entity @s[advancements={blue:tr/tags={using_shield=false}}] anchored eyes run function blue:tr/effects/ward/kinetic/release
 execute if entity @s[advancements={blue:tr/tags={using_shield=true}}] anchored eyes run function blue:tr/effects/ward/blocking

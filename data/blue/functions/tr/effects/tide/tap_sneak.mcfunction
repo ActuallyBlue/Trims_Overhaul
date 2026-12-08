@@ -1,4 +1,4 @@
-advancement revoke @s only blue:tr/tags not_sneaking
+advancement revoke @s only blue:tr/not_sneaking req
 scoreboard players operation #.link blue.id = @s blue.id
 execute if entity @s[scores={blue.tr.third_data=1..,blue.tr.secondary_cooldown=1..}] unless score @s blue.tr.primary_cooldown matches 1.. run function blue:tr/effects/display_secondary_cooldown
 execute if entity @s[scores={blue.tr.third_data=1..,blue.tr.primary_cooldown=1..}] run function blue:tr/effects/display_primary_cooldown

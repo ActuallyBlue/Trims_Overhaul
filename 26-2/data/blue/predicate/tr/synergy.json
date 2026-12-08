@@ -1,0 +1,32 @@
+{
+  "condition": "any_of",
+  "type": "any_of",
+  "terms": [
+    {
+      "condition": "entity_properties",
+      "type": "entity_properties",
+      "entity": "this",
+      "predicate": {
+        "type_specific/player": {
+          "advancements": {
+            "blue:tr/killed_wither": true
+          }
+        }
+      }
+    },
+    {
+      "condition": "value_check",
+      "type": "int_value_check",
+      "value": {
+        "type": "score",
+        "target": {
+          "type": "fixed",
+          "name": "#.tr.synergy_condition"
+        },
+        "score": "blue.config"
+      },
+      "range": 0,
+      "test": 0
+    }
+  ]
+}

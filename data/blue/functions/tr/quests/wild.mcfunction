@@ -1,5 +1,5 @@
 advancement revoke @s only blue:tr/quests/wild req
-execute if score #.tr.wild_completed blue.config matches 2 unless entity @s[tag=blue.tr.wild] run return 0
+execute if score #.tr.wild_completed blue.config matches 2 if entity @s[tag=!blue.tr.wild] run return 0
 execute if score #.tr.wild_completed blue.config matches 3 if entity @s[tag=blue.tr.wild] run return 0
 execute if score #.tr.require_unlock blue.config matches 1 if entity @s[advancements={blue:tr/tags={unlocked_wild=false}}] run return 0
 execute if score #.tr.limit_owned_trims blue.config matches 1.. if entity @s[advancements={blue:tr/tags={trim_limit=true}}] run return 0
@@ -13,16 +13,18 @@ execute if entity @s[advancements={blue:tr/quests/wild_tames={mule=true}}] run s
 execute if entity @s[advancements={blue:tr/quests/wild_tames={camel=true}}] run scoreboard players add #.temp blue.misc 1
 execute if entity @s[advancements={blue:tr/quests/wild_tames={llama=true}}] run scoreboard players add #.temp blue.misc 1
 execute if entity @s[advancements={blue:tr/quests/wild_tames={trader_llama=true}}] run scoreboard players add #.temp blue.misc 1
-execute if entity @s[advancements={blue:tr/quests/wild_tames={skeleton_horse=true}}] run scoreboard players add #.temp blue.misc 1
 execute if entity @s[advancements={blue:tr/quests/wild_tames={zombie_horse=true}}] run scoreboard players add #.temp blue.misc 1
+execute if entity @s[advancements={blue:tr/quests/wild_tames={skeleton_horse=true}}] run scoreboard players add #.temp blue.misc 1
 execute if entity @s[advancements={blue:tr/quests/wild_tames={non_vanilla=true}}] run scoreboard players add #.temp blue.misc 1
+function #blue:tr/compat/wild_quest
 execute unless score #.temp blue.misc >= #.tr.wild_quest_tames blue.config run return 0
 execute as @e[type=#blue:shared/peaceful,distance=..12] run function blue:tr/quests/wild_tamed
-execute unless score #.temp blue.misc matches -3211 run return 0
-execute store success score #.temp blue.misc if entity @e[tag=blue.tr.tamed,distance=..14,limit=1,type=skeleton_horse]
+execute unless score #.temp blue.misc matches -3212..-3211 run return 0
+execute store success score #.temp blue.misc if entity @e[tag=blue.tr.tamed,distance=..14,limit=1,type=parrot]
+execute if score #.temp blue.misc matches 0 if data entity @s ShoulderEntityLeft run scoreboard players add #.temp blue.misc 1
+execute if entity @e[tag=blue.tr.tamed,distance=..14,limit=1,type=skeleton_horse] run scoreboard players add #.temp blue.misc 1
 execute if entity @e[tag=blue.tr.tamed,distance=..14,limit=1,type=zombie_horse] run scoreboard players add #.temp blue.misc 1
 execute if entity @e[tag=blue.tr.tamed,distance=..14,limit=1,type=trader_llama] run scoreboard players add #.temp blue.misc 1
-execute if entity @e[tag=blue.tr.tamed,distance=..14,limit=1,type=parrot] run scoreboard players add #.temp blue.misc 1
 execute if entity @e[tag=blue.tr.tamed,distance=..14,limit=1,type=donkey] run scoreboard players add #.temp blue.misc 1
 execute if entity @e[tag=blue.tr.tamed,distance=..14,limit=1,type=parrot] run scoreboard players add #.temp blue.misc 1
 execute if entity @e[tag=blue.tr.tamed,distance=..14,limit=1,type=camel] run scoreboard players add #.temp blue.misc 1
@@ -31,5 +33,6 @@ execute if entity @e[tag=blue.tr.tamed,distance=..14,limit=1,type=llama] run sco
 execute if entity @e[tag=blue.tr.tamed,distance=..14,limit=1,type=wolf] run scoreboard players add #.temp blue.misc 1
 execute if entity @e[tag=blue.tr.tamed,distance=..14,limit=1,type=mule] run scoreboard players add #.temp blue.misc 1
 execute if entity @e[tag=blue.tr.tamed,distance=..14,limit=1,type=cat] run scoreboard players add #.temp blue.misc 1
-tag @e[tag=blue.tr.tamed] remove blue.tr.tamed
-execute if score #.temp blue.misc >= #.tr.wild_quest_cave blue.config run function blue:tr/completion/wild
+function #blue:tr/compat/wild_quest_end
+tag @e[tag=blue.tr.tamed,distance=..24] remove blue.tr.tamed
+execute if score #.temp blue.misc >= #.tr.wild_quest_cave blue.config run function blue:tr/completion/z/wild/start

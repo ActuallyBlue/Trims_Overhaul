@@ -1,3 +1,4 @@
+execute unless score #.temp blue.misc matches -123 run function blue:tr/debug/console/setting {msg:"changed death_untrim"}
 execute unless score #.temp blue.misc matches -123 store success score #.tr.death_untrim blue.config unless score #.tr.death_untrim blue.config matches 1
 execute unless score #.temp blue.misc matches -123 if score #.tr.death_untrim blue.config matches 0 run playsound block.note_block.chime player @s ~ ~ ~ 0.5 0.6
 execute unless score #.temp blue.misc matches -123 if score #.tr.death_untrim blue.config matches 1 run playsound block.note_block.chime player @s ~ ~ ~ 0.5 0.9

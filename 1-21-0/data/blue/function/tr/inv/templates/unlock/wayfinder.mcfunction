@@ -6,13 +6,13 @@ scoreboard players add @s blue.tr.structures 0
 tag @s add blue.tr.no_display
 execute if score #.tr.objective_type blue.config matches 1 if entity @s[advancements={blue:tr/blacklist={wayfinder=false}}] run function blue:tr/quests/wayfinder
 tag @s remove blue.tr.no_display
+data modify storage blue:trims logs.append set value {trim:{"translate":"Wayfinder","color":"#F1FFC8"}}
 function blue:shared/get_name
-data modify storage blue:trims logs.append.trim set value {"translate":"Wayfinder","color":"#F1FFC8"}
-data modify storage blue:trims logs.unlock append from storage blue:trims logs.append
+data modify storage blue:trims logs.unlocks append from storage blue:trims logs.append
 execute if score #.tr.require_unlock blue.config matches 0 run return fail
 execute unless score #.tr.objective_type blue.config matches 1..2 run return fail
 tellraw @s [{"translate":"blue.tr.unlock_obj","fallback":"You've unlocked the objective for","color":"gray"},{"text":": ","color":"dark_gray"},{"translate":"Wayfinder","color":"#F1FFC8"}]
 playsound block.chest.locked player @s ~ ~ ~ 2 0.75
-particle enchant ~ ~1 ~ 0.4 0.7 0.4 0.5 32
-execute if score #.tr.objective_type blue.config matches 1 run tellraw @s [{"storage":"blue:trims","nbt":"unlock_text","interpret":true,"italic":true},{"translate":"blue.tr.wayfinder_quest","fallback":"Discover all the world has to offer","color":"gray"}]
-execute if score #.tr.objective_type blue.config matches 2 run tellraw @s [{"storage":"blue:trims","nbt":"unlock_text","interpret":true,"italic":true},{"translate":"blue.tr.wayfinder_task","fallback":"Adventurer","color":"gray"}]
+particle enchant ~ ~1 ~ 0.4 0.7 0.4 0.5 32 force
+execute if score #.tr.objective_type blue.config matches 1 run tellraw @s [{"storage":"blue:trims","nbt":"common_text.unlock","interpret":true,"italic":true},{"translate":"blue.tr.wayfinder.obj.quest","fallback":"Find your way through most of the world's structures","color":"gray"}]
+execute if score #.tr.objective_type blue.config matches 2 run tellraw @s [{"storage":"blue:trims","nbt":"common_text.unlock","interpret":true,"italic":true},{"translate":"blue.tr.wayfinder.obj.task","fallback":"Adventurer","color":"gray"}]

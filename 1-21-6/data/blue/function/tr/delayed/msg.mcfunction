@@ -1,0 +1,2 @@
+$execute if entity @s[advancements={blue:tr/tags={prefer_chat=false}}] if data storage blue:trims dialog run return run data modify storage blue:trims dialog.screen.body[1].contents set value $(input)
+$tellraw @s $(input)

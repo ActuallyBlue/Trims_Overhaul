@@ -1,0 +1,1 @@
+particle item{item:rib_armor_trim_smithing_template} ~ ~ ~ 0.2 0.2 0.2 0.05 3 force

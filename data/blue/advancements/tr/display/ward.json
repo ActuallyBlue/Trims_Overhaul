@@ -5,7 +5,7 @@
          "id": "ward_armor_trim_smithing_template"
       },
       "title": {"translate":"trim_pattern.minecraft.ward"},
-      "description": {"translate":"blue.tr.adv.ward.desc","fallback":"Blocking strike after strike eventually becomes second nature, turning defense into offense"},
+      "description": {"translate":"blue.tr.adv.ward_description","fallback":"In the deepest dark, all kinds of danger tested the Aegis. None could break its guard; each only made it stronger."},
       "announce_to_chat": false,
       "show_toast": false
   },

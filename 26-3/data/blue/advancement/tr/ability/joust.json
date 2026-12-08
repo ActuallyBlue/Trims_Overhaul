@@ -10,7 +10,7 @@
             "scores": {
               "blue.tr.current_trim": 15,
               "blue.tr.secondary_data": {
-                "min": 75
+                "min": 50
               }
             }
           },

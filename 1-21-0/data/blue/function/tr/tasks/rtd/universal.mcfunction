@@ -22,4 +22,5 @@ tag @s add blue.tr.rtd_cooldown
 execute store result score @s blue.tr.rtd_value run random value 1..100
 playsound entity.arrow.hit_player player @s ~ ~ ~ 3 0.5
 title @s times 10t 5s 1s
-execute if entity @s[advancements={blue:tr/tags={tutorial_defender=false}}] run function blue:tr/tasks/rtd/first
+title @s title ""
+execute if entity @s[advancements={blue:tr/tags={tutorial_defender=false}}] run function blue:tr/tasks/rtd/tutorial

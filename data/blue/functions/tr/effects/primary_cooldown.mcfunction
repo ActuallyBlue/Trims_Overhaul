@@ -1,11 +1,12 @@
 scoreboard players remove @s blue.tr.primary_cooldown 1
 execute if score @s blue.tr.primary_cooldown matches 1.. run return 0
 scoreboard players reset @s blue.tr.primary_cooldown
-playsound block.amethyst_block.step player @s[tag=!blue.tr.eye,tag=!blue.tr.trim.coast,tag=!blue.tr.trim.dune,tag=!blue.tr.trim.raiser,tag=!blue.tr.trim.shaper,tag=!blue.tr.trim.vex,tag=!blue.tr.trim.snout,tag=!blue.tr.trim.tide,tag=!blue.tr.trim.wild] ~ ~ ~ 1.1 1.9
-execute if entity @s[tag=blue.tr.trim.host] run title @s actionbar [{"translate":"blue.tr.exchange_name","fallback":"Exchange","color":"#A34646"},{"translate":"blue.tr.ability_available","fallback":" is now available","color":"gray"}]
-execute if entity @s[tag=blue.tr.trim.rib] run title @s actionbar [{"translate":"blue.tr.nether_volley_name","fallback":"Nether Volley","color":"#E6484B"},{"translate":"blue.tr.ability_available","fallback":" is now available","color":"gray"}]
-execute if entity @s[tag=blue.tr.trim.sentry] run title @s actionbar [{"translate":"blue.tr.ballista_name","fallback":"Ballista","color":"#4B885B"},{"translate":"blue.tr.ability_available","fallback":" is now available","color":"gray"}]
+playsound block.amethyst_block.step player @s[tag=!blue.tr.trim.raiser,tag=!blue.tr.trim.vex,tag=!blue.tr.trim.shaper,tag=!blue.tr.trim.tide,tag=!blue.tr.trim.coast,tag=!blue.tr.trim.wild,tag=!blue.tr.trim.snout,tag=!blue.tr.trim.dune] ~ ~ ~ 1.1 1.9
 execute if entity @s[tag=blue.tr.trim.silence] run title @s actionbar [{"translate":"blue.tr.vortex_name","fallback":"Vortex","color":"#3842Cf"},{"translate":"blue.tr.ability_available","fallback":" is now available","color":"gray"}]
 execute if entity @s[tag=blue.tr.trim.spire] run title @s actionbar [{"translate":"blue.tr.reversal_name","fallback":"Reversal","color":"#BE20C7"},{"translate":"blue.tr.ability_available","fallback":" is now available","color":"gray"}]
 execute if entity @s[tag=blue.tr.trim.ward] run title @s actionbar [{"translate":"blue.tr.kinetic_deflection_name","fallback":"Kinetic Deflection","color":"#7D91D5"},{"translate":"blue.tr.ability_available","fallback":" is now available","color":"gray"}]
+execute if entity @s[tag=blue.tr.trim.rib] run title @s actionbar [{"translate":"blue.tr.nether_volley_name","fallback":"Nether Volley","color":"#E6484B"},{"translate":"blue.tr.ability_available","fallback":" is now available","color":"gray"}]
+execute if entity @s[tag=blue.tr.trim.host] run title @s actionbar [{"translate":"blue.tr.exchange_name","fallback":"Exchange","color":"#A34646"},{"translate":"blue.tr.ability_available","fallback":" is now available","color":"gray"}]
+execute if entity @s[tag=blue.tr.trim.sentry] run title @s actionbar [{"translate":"blue.tr.ballista_name","fallback":"Ballista","color":"#4B885B"},{"translate":"blue.tr.ability_available","fallback":" is now available","color":"gray"}]
+execute if entity @s[tag=blue.tr.trim.eye] run title @s actionbar [{"translate":"blue.tr.scare","fallback":"Scare","color":"#1F8A46"},{"translate":"blue.tr.ability_available","fallback":" is now available","color":"gray"}]
 execute if entity @s[tag=blue.tr.trim.wayfinder] run title @s actionbar [{"translate":"blue.tr.warp_name","fallback":"Warp","color":"#F1FFC8"},{"translate":"blue.tr.ability_available","fallback":" is now available","color":"gray"}]

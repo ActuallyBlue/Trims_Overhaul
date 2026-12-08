@@ -5,7 +5,7 @@
          "id": "coast_armor_trim_smithing_template"
       },
       "title": {"translate":"trim_pattern.minecraft.coast"},
-      "description": {"translate":"blue.tr.adv.coast.desc","fallback":"Shipwrecks and ocean ruins hide more than treasure, they boost what you can pull from the sea"},
+      "description": {"translate":"blue.tr.adv.coast_description","fallback":"From the sea's valuable treasures, an old template was reborn, the Angler's bounty growing richer as every catch became a weapon."},
       "announce_to_chat": false,
       "show_toast": false
   },

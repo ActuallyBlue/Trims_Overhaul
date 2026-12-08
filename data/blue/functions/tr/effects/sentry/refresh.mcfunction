@@ -8,7 +8,7 @@ execute if score #.temp blue.misc matches ..30 run scoreboard players remove #.t
 execute if score #.temp0 blue.misc matches ..-1 run return 0
 execute if score #.temp blue.misc matches ..30 run scoreboard players add #.temp blue.misc 24000
 execute store result storage blue:trims merge.aec.Effects[0].Duration int 1 run scoreboard players get #.temp blue.misc
-execute store result storage blue:trims merge.aec.Effects[0].Amplifier int 1 run scoreboard players get #.temp0 blue.misc
+execute store result storage blue:trims merge.aec.Effects[0].Amplifier byte 1 run scoreboard players get #.temp0 blue.misc
 data modify storage blue:trims merge.aec.Particle set value "block air"
 data modify storage blue:trims merge.aec.Owner set from entity @s UUID
 scoreboard players operation #.link blue.id = @s blue.id

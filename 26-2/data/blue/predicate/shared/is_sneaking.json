@@ -7,9 +7,6 @@
       "input": {
         "sneak": true
       }
-    },
-    "flags": {
-      "is_sneaking": true
     }
   }
 }

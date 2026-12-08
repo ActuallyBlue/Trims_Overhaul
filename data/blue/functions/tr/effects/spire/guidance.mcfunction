@@ -1,7 +1,8 @@
 effect give @s slow_falling 1 0 true
-scoreboard players reset #.temp blue.misc
-execute if entity @s[gamemode=survival] run scoreboard players set #.temp blue.misc -1
-execute if entity @s[gamemode=adventure] run scoreboard players set #.temp blue.misc -2
+execute if score #.spire.guidance_range blue.config matches 0 run title @s actionbar [{"translate":"blue.tr.guidance_name","fallback":"Guidance","color":"#D840DF"},{"translate":"blue.tr.is_disabled","fallback":" is disabled on this server","color":"gray"}]
+execute if score #.spire.guidance_range blue.config matches 0 run return 0
+execute store success score #.gamemode_temp blue.misc if entity @s[gamemode=survival]
+execute if entity @s[gamemode=adventure] run scoreboard players set #.gamemode_temp blue.misc 2
 execute if dimension the_end run scoreboard players set @s blue.tr.secondary_cooldown 60
 execute unless dimension the_end run scoreboard players set @s blue.tr.secondary_cooldown 100
 gamemode creative
@@ -17,8 +18,8 @@ execute positioned ^ ^ ^-1 positioned ~ ~1001.2 ~ summon end_crystal run damage 
 execute if score #.spire.guidance_range blue.config matches 2.. positioned ^ ^ ^-6.5 positioned ~ ~1001.2 ~ summon end_crystal run damage @s 1
 execute if score #.spire.guidance_range blue.config matches 3.. positioned ^ ^ ^-7.5 positioned ~ ~1001.2 ~ summon end_crystal run damage @s 1
 tp @s ~ ~ ~
-execute if score #.temp blue.misc matches -1 run gamemode survival
-execute if score #.temp blue.misc matches -2 run gamemode adventure
+execute if score #.gamemode_temp blue.misc matches 1 run gamemode survival
+execute if score #.gamemode_temp blue.misc matches 2 run gamemode adventure
 playsound entity.phantom.flap player @a[distance=..16] ~ ~ ~ 2 1.5
 playsound entity.phantom.flap player @a[distance=..16] ~ ~ ~ 2 1.5
 playsound entity.phantom.flap player @a[distance=..16] ~ ~ ~ 2 1.5

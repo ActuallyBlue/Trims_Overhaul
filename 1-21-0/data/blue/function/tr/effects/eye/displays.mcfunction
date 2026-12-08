@@ -1,4 +1,4 @@
-execute unless entity @s[tag=blue.tr.eye.actionbar-2] run return run tag @s add blue.tr.eye.actionbar-2
+execute if entity @s[tag=!blue.tr.eye.actionbar-2] run return run tag @s add blue.tr.eye.actionbar-2
 tag @s remove blue.tr.eye.actionbar-2
 tag @s remove blue.tr.eye.actionbar
 title @s actionbar ""
@@ -10,7 +10,7 @@ execute if score #.temp blue.misc matches 200.. run playsound item.totem.use pla
 execute if score #.temp blue.misc matches 200.. anchored eyes positioned ^ ^ ^1.5 run function blue:tr/effects/eye/stalk/cast
 execute if score #.temp blue.misc matches 200.. run tag @a[tag=blue.tr.stalk_limit] remove blue.tr.stalk_limit
 execute store result score @s blue.tr.schedule_context run schedule function blue:tr/effects/eye/stalk/actionbar 3t append
-execute if score @s blue.tr.secondary_cooldown matches 1.. run return fail
+execute if score @s blue.tr.primary_cooldown matches 1.. run return fail
 execute unless score #.temp blue.misc matches 20.. run title @s actionbar {"text":"👁👁👁👁👁👁👁👁👁👁","color":"dark_gray","italic":true}
 execute if score #.temp blue.misc matches 20..39 run title @s actionbar ["",{"text":"👁","color":"gray","bold":true},{"text":"👁👁👁👁👁👁👁👁👁","color":"dark_gray","italic":true}]
 execute if score #.temp blue.misc matches 40..59 run title @s actionbar ["",{"text":"👁👁","color":"gray","bold":true},{"text":"👁👁👁👁👁👁👁👁","color":"dark_gray","italic":true}]

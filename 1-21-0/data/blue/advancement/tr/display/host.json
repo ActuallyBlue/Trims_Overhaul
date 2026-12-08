@@ -4,7 +4,7 @@
           "id": "host_armor_trim_smithing_template"
       },
       "title": {"translate":"trim_pattern.minecraft.host"},
-      "description": {"translate":"blue.tr.adv.host.desc","fallback":"Protection is about more than shields, but the joined effort of keeping your entire group alive"},
+      "description": {"translate":"blue.tr.adv.host_description","fallback":"All fourteen voices gathered around the Guardian in close council. Bound by its presence, every ally grew sturdier."},
       "announce_to_chat": false,
       "show_toast": false
   },

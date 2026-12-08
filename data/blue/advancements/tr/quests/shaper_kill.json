@@ -12,7 +12,10 @@
               "id": "is_explosion",
               "expected": true
             }
-          ]
+          ],
+          "direct_entity": {
+            "type": "tnt"
+          }
         },
         "player": [
           {

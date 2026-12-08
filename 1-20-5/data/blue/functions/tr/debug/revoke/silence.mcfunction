@@ -1,0 +1,1 @@
+execute if entity @s[tag=blue.tr.silence] run function blue:tr/debug/revoke/z/main {trim:"silence","log":{"translate":"Silence","color":"#3842Cf"}}
